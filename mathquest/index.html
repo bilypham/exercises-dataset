@@ -1,0 +1,71 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MathQuest • Cú Mây</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#273565,#0a132b 70%);color:#f5f7ff;min-height:100vh;font:16px/1.5 system-ui,sans-serif}main{max-width:690px;margin:auto;padding:16px}header,.row{display:flex;gap:9px;align-items:center;justify-content:space-between}header{font-size:23px;letter-spacing:-1px;font-weight:900}em,b{color:#86eed2;font-style:normal}#stars{font-size:16px;color:#ffdb84;background:#263858;border-radius:25px;padding:7px 16px}article,.panel{border:1px solid #38496e;background:#142342;border-radius:22px;padding:18px;margin:14px 0}article{background:linear-gradient(135deg,#423984,#145169);position:relative;overflow:hidden;padding:22px}svg{display:block;width:100%;max-height:210px}h1,h2,p{margin:8px 0}h1{font-size:clamp(25px,6vw,34px);line-height:1.2}h2{font-size:20px}p,small{color:#c5d4ef}small{font-size:13px}button,input{font:inherit;border:1px solid #485e88;background:#24395c;color:white;border-radius:14px;padding:12px;min-height:46px;cursor:pointer;font-weight:650}button:hover{filter:brightness(1.15)}button:disabled{opacity:.7;cursor:default}.go{background:#87efd1;color:#103649;border:0;width:100%;margin-top:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.grid button{text-align:left;font-size:21px}.grid b{font-size:14px;margin-right:12px}.grid .yes{background:#10634e;opacity:1}.grid .no{background:#774338}.tag{font-size:12px;letter-spacing:1.5px;color:#9df3e4;font-weight:800}.talk{background:#23395c;padding:14px;border-radius:16px;margin:12px 0}.bar{height:8px;border-radius:5px;background:#354770;overflow:hidden;margin:14px 0}.bar div{height:100%;background:#72ebca}input{width:0;flex:1;background:#0d1c38;font-weight:400}form{display:flex;gap:6px;margin:10px 0}.topic{border-top:1px solid #33496b;padding:13px 0}.topic button{font-size:14px}.center{text-align:center}details{margin:15px 0;color:#c5d4ef;font-size:14px}summary{cursor:pointer}.small{font-size:14px}.owl{animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){.owl{animation:none}}
+@media(max-width:430px){.panel{padding:12px}.row button{font-size:13px;padding:9px}.grid button{padding:11px}.row{gap:5px}article{padding:15px}}</style>
+<main><header><span>Math<em>Quest</em></span><span id="stars"></span></header><section id="app"></section><small id="storage"></small></main>
+<script>
+const art='<svg viewBox="0 0 480 200" aria-label="Cú Mây trên đỉnh núi"><circle cx="240" cy="93" r="91" fill="#ffe4a0" opacity=".15"/><circle cx="240" cy="93" r="77" fill="#ffe4a0"/><path d="M0 167L81 90 140 143 190 112 320 150 392 78 480 158V200H0" fill="#244474"/><path d="M0 180L100 138 209 186 345 145 480 186V200H0" fill="#132952"/><g fill="#fff0a0" font-size="22"><text x="65" y="56">✦</text><text x="357" y="44">✧</text><text x="120" y="96">✧</text><text x="425" y="86">✦</text></g><g class="owl"><ellipse cx="240" cy="179" rx="78" ry="10" fill="#0b1936"/><ellipse cx="240" cy="129" rx="53" ry="51" fill="#c66839"/><ellipse cx="240" cy="133" rx="37" ry="45" fill="#fff0ba"/><path d="M188 71L183 39 216 54Q240 48 264 54L297 39 292 71Q310 128 240 129Q170 128 188 71" fill="#ef993c"/><g fill="#fff6de"><circle cx="216" cy="88" r="26"/><circle cx="264" cy="88" r="26"/></g><g fill="#162544"><circle cx="218" cy="88" r="16"/><circle cx="262" cy="88" r="16"/></g><g fill="white"><circle cx="223" cy="82" r="5"/><circle cx="267" cy="82" r="5"/></g><path d="M231 100L240 112 249 100Z" fill="#ed763b"/><path d="M199 120Q240 141 281 120L275 135 285 158 268 161 260 139Q230 147 204 134Z" fill="#38cfb5"/><path d="M170 37L240 12 310 37 240 61Z" fill="#243563" stroke="#85aafa" stroke-width="3"/><path d="M300 40V72" stroke="#ffcf65" stroke-width="4"/></g></svg>';
+const names=['Số có dấu','Cộng phân số','Tìm x','Lũy thừa','Tỉ lệ thuận','Góc tam giác'];
+function problem(i,n){
+let a=2+(n+1)%7,b=3+(n*3)%5,c=a+b,d=2*a,p=30+n%6*5,q=50+n%4*5;
+let [title,answer,hint,step,rule,extra]=[
+['−'+a+' + '+c,c-a,'Từ âm '+a+', đi sang phải '+c+' bước.','Đi '+a+' bước tới 0. Còn '+c+' trừ '+a+' bước.','Hai số trái dấu, lấy độ lớn lớn trừ độ lớn nhỏ, giữ dấu của số có độ lớn lớn hơn.','−3 + 5 bằng 2.'],
+['1/'+a+' + 1/'+d,'3/'+d,'Các phần phải cùng kích thước. Chọn mẫu chung là '+d+'.','1/'+a+' bằng 2/'+d+'. Cộng hai tử số 2 và 1, giữ mẫu '+d+'.','Nhân cả tử và mẫu với cùng một số khác 0 thì giá trị phân số không đổi.','1/5 + 1/10 bằng 2/10 cộng 1/10, tức 3/10.'],
+['2x + '+a+' = '+(2*b+a),b,'Trừ cả hai vế cho '+a+' trước nhé.','Còn 2 lần x bằng '+(2*b)+'. Chia cả hai vế cho 2.','Hai vế như hai đĩa cân. Thực hiện cùng phép trừ rồi cùng phép chia khác 0 sẽ giữ cân bằng.','2x + 1 = 5 thì 2x = 4, nên x = 2.'],
+[a+'²',a*a,'Số 2 nhỏ ở trên là số mũ.','Nhân '+a+' với chính nó, tức '+a+' × '+a+'.','Bình phương một số là tích của hai thừa số bằng chính số đó.','9 bình phương bằng 9 nhân 9 bằng 81.'],
+['2 quyển vở giá '+d+' nghìn đồng. '+b+' quyển cùng loại giá mấy nghìn đồng?',a*b,'Tìm giá một quyển trước.','Một quyển giá '+d+' chia 2, tức '+a+' nghìn. Nhân với '+b+'.','Khi đơn giá không đổi, tổng tiền bằng đơn giá nhân số lượng.','2 bút giá 6 nghìn, 5 bút giá 3 nhân 5 bằng 15 nghìn.'],
+['Hai góc của tam giác là '+p+'° và '+q+'°. Góc còn lại bằng bao nhiêu độ?',180-p-q,'Ba góc trong một tam giác cộng lại bằng 180 độ.','Hai góc đã biết cộng được '+(p+q)+' độ. Lấy 180 trừ '+(p+q)+'.','Qua một đỉnh kẻ đường song song với cạnh đối diện. Ba góc ghép lại thành một góc bẹt.','Nếu hai góc đều là 60 độ, góc thứ ba là 180 trừ 120, bằng 60 độ.']
+][i];
+let options=i===1?[answer,'2/'+d,'1/'+d,'2/'+(a+d)]:[answer,answer+1,answer-1,answer+3];
+return {title,answer:String(answer),hint,step,rule,extra,options:options.map(String)}
+}
+function schedule(r,good,day,early){
+if(!good){r.level=0;r.misses++;r.due=day+1}
+else if(!early){r.level=Math.min(4,r.level+1);r.due=day+[1,3,7,14,30][r.level]}
+r.count++;
+}
+const $=id=>document.getElementById(id),app=$('app'),key='mq7-cumay-v1',letters='ABCD',day=()=>{let t=new Date();return Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/86400000};
+let S={stars:0,skills:names.map(()=>({level:0,due:null,misses:0,count:0})),run:null},rec,voice=false;
+try{S=JSON.parse(localStorage.getItem(key))||S}catch{}
+function save(){$('stars').textContent='★ '+S.stars;try{localStorage.setItem(key,JSON.stringify(S));$('storage').textContent='Tiến độ lưu trên trình duyệt này. Lịch ôn hiển thị khi mở game.'}catch{$('storage').textContent='Không thể lưu lâu dài. Hãy dùng trình duyệt cho phép lưu dữ liệu.'}}
+function stop(){window.speechSynthesis?.cancel();if(rec){rec.onresult=null;rec.abort();rec=null}}
+function show(x){stop();save();app.innerHTML=x;window.scrollTo(0,0)}
+function home(){
+let due=names.map((_,i)=>i).filter(i=>S.skills[i].due!==null&&S.skills[i].due<=day()).sort((a,b)=>S.skills[b].misses-S.skills[a].misses);
+let ready=S.skills.every(r=>r.count);
+let action=S.run?'<button class="go" onclick="play()">Tiếp tục câu '+(S.run.k+1)+' →</button>':!ready?'<button class="go" onclick="start([0,1,2,3,4,5],true)">Bắt đầu kiểm tra →</button>':due.length?'<button class="go" onclick="start(['+due.slice(0,3)+'])">Ôn ngay · '+Math.min(3,due.length)+' câu →</button>':'<p>Hôm nay em đã ôn đủ rồi. Hẹn gặp lại nhé!</p>';
+show('<article class="center">'+art+'<div class="tag">TOÁN 7 · HỌC VIỆN TRÊN MÂY</div><h1>'+(ready?'Lịch ôn của em':'Chào em, tớ là Cú Mây!')+'</h1><p>'+(ready?due.length+' chủ đề đến hạn ôn': 'Thử 6 câu ngắn để tìm chỗ cần ôn. Không bấm giờ. Em có thể nghỉ bất cứ lúc nào.')+'</p>'+action+'</article>'+(ready?'<div class="panel"><h2>Hành trình ghi nhớ</h2><p>Đầu vào · Tự giải đúng '+S.skills.filter(r=>r.first).length+'/6 câu. Mỗi chủ đề mới chỉ thử một câu.</p>'+names.map((name,i)=>{let r=S.skills[i];return '<div class="topic row"><div><strong>'+name+'</strong><br><small>'+(r.due<=day()?'Ôn hôm nay':'Ôn ngày '+new Date(r.due*86400000).toLocaleDateString('vi-VN',{timeZone:'UTC'}))+' · '+r.misses+' lần cần hỗ trợ</small></div>'+(!S.run?'<button onclick="start(['+i+','+i+','+i+'])">Luyện 3 câu</button>':'')+'</div>'}).join('')+'<small>Làm sai hoặc dùng gợi ý → ôn ngày mai. Tự giải đúng khi đến hạn → ôn sau 3, 7, 14 hoặc 30 ngày.</small></div>':'<div class="panel"><b>🎧 Học bằng giọng nói</b><p>Bấm Nghe để nghe đề. Bấm Mic để nói “gợi ý”, “vì sao”, “ví dụ” hoặc “đáp án A”. Em có thể gõ thay cho nói.</p></div>'))
+}
+function start(list,test=false){S.run={list,test,k:0,score:0};play()}
+function current(){let r=S.run,i=r.list[r.k];return problem(i,r.n)}
+function play(){
+let r=S.run,i=r.list[r.k];if(!r.order){r.n=S.skills[i].count;r.order=[0,1,2,3];for(let j=3;j>0;j--){let k=Math.floor(Math.random()*(j+1));[r.order[k],r.order[j]]=[r.order[j],r.order[k]]}}
+let q=current(),done=r.pick!=null;
+show('<div class="panel"><div class="row"><b>'+(r.test?'Khám phá':'Luyện tập')+' · '+(r.k+1)+'/'+r.list.length+'</b><button onclick="home()">Tạm nghỉ</button></div><div class="bar"><div style="width:'+100*(r.k+Number(done))/r.list.length+'%"></div></div><div class="tag">'+names[i].toUpperCase()+'</div><h2 style="font-size:25px">'+q.title+'</h2><div class="grid">'+r.order.map((o,j)=>'<button '+(done?'disabled class="'+(o===0?'yes':r.pick===j?'no':'')+'"':'')+' onclick="pick('+j+')"><b>'+letters[j]+'</b>'+q.options[o]+'</button>').join('')+'</div>'+(done?'<div class="talk">'+r.feedback+'</div><button class="go" onclick="advance()">'+(r.k+1===r.list.length?'Xem kết quả':'Câu tiếp theo →')+'</button>':'<div class="row"><button onclick="ask(0)">💡 Gợi ý</button><button onclick="pick(-1)">Chưa biết</button></div>')+'</div><div class="panel"><div class="row"><b>🦉 Cú Mây</b><button class="small" onclick="readQ()">▶ Nghe đề</button><button class="small" onclick="stop();voice=false">Dừng</button></div><div class="talk" id="msg" aria-live="polite">'+(r.msg||'Em có thể hỏi “Làm thế nào?”, “Vì sao?” hoặc “Cho ví dụ”.')+'</div><form onsubmit="event.preventDefault();send()"><button type="button" onclick="mic()">🎙 Mic</button><input id="input" placeholder="Hỏi Cú Mây…" maxlength="120" aria-label="Nhập câu hỏi"><button>Gửi</button></form><small id="status"></small><small>Mic chỉ bật khi em bấm. Trình duyệt có thể gửi âm thanh đi nhận dạng. Kiểm tra chữ rồi bấm Gửi. Đừng đọc thông tin riêng.</small><details><summary>Cú Mây hiểu gì?</summary>Gia sư nhận diện ý định trên máy, giải thích theo câu hiện tại, chưa trò chuyện tự do. Bấm Nghe đề để bật đọc tự động. Dừng để tắt.</details></div>');
+if(voice){if(done)speak(r.feedback);else readQ()}
+}
+function pick(j){
+let r=S.run;if(r.pick!=null)return;let i=r.list[r.k],s=S.skills[i],q=current(),right=r.order[j]===0,good=right&&!r.help;
+if(!s.count)s.first=good;
+schedule(s,good,day(),s.due>day());if(right)S.stars++;if(good)r.score++;r.pick=j;r.msg='Muốn nghe quy tắc? Em hãy hỏi “Vì sao?”.';r.feedback=(right?'Đúng rồi! +1 sao. ':'Cùng xem lại nhé. ')+q.step+' Đáp án là '+q.answer+'.';play()
+}
+function advance(){let r=S.run;if(++r.k===r.list.length){S.run=null;show('<article class="center">'+art+'<h1>Hoàn thành rồi!</h1><p>Em tự giải đúng '+r.score+'/'+r.list.length+' câu mà không cần gợi ý.</p><p>Cú Mây đã cập nhật lịch ôn cho em.</p><button class="go" onclick="home()">Xem lịch ôn →</button></article>');return}
+S.run={list:r.list,k:r.k,score:r.score,test:r.test};play()}
+function statusText(t){if($('status'))$('status').textContent=t+' '}
+function speak(t){
+if(!window.speechSynthesis){statusText('Máy chưa hỗ trợ đọc.');return}
+speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t.replaceAll('−',' âm ').replaceAll('+',' cộng ').replaceAll('/',' phần ').replaceAll('²',' bình phương ').replaceAll('°',' độ ').replaceAll('×',' nhân ').replaceAll('=',' bằng ').replaceAll('2x','hai lần ích'));u.lang='vi-VN';u.rate=.9;u.voice=speechSynthesis.getVoices().find(v=>v.lang.startsWith('vi'))||null;u.onerror=e=>{if(!['interrupted','canceled'].includes(e.error))statusText('Chưa đọc được, hãy kiểm tra giọng tiếng Việt trên máy.')};speechSynthesis.speak(u)}
+function readQ(){voice=true;let q=current();speak(q.title+'. '+S.run.order.map((o,j)=>letters[j]+'. '+q.options[o]).join('. '))}
+function mic(){stop();let R=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(!R){statusText('Máy chưa hỗ trợ mic trong web. Em dùng bàn phím nhé.');return}
+try{voice=true;let m=rec=new R();m.lang='vi-VN';m.onresult=e=>{$('input').value=e.results[0][0].transcript;statusText('Kiểm tra rồi gửi nhé.')};m.onerror=()=>statusText('Chưa nghe được. Em thử gõ nhé.');m.onend=()=>{if(rec===m){rec=null;if($('status')?.textContent.includes('Đang nghe'))statusText('Đã dừng mic.')}};m.start();statusText('Đang nghe…')}catch{statusText('Không bật được mic. Em thử gõ nhé.')}}
+function clean(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d').replace(/[^a-z0-9 ]/g,' ').trim().replace(/\s+/g,' ')}
+const train=['goi y|giup em|em khong biet lam|bat dau the nao|huong dan|em quen roi','buoc tiep theo|giai chi tiet|chua hieu|noi ro hon|chi cach tinh|lam the nao|cach lam','tai sao|vi sao|quy tac|cong thuc|giai thich|ly do','vi du|minh hoa|bai tuong tu|cho mot mau|bai mau','doc de|nghe lai|nhac lai de|doc lai','dung lai|tat tieng|im lang'];
+function classify(t){let best=.32,out=-1;let tokens=new Set(clean(t).split(' '));train.forEach((group,i)=>group.split('|').forEach(sample=>{let words=sample.split(' '),score=words.filter(w=>tokens.has(w)).length/Math.sqrt(words.length*tokens.size);if(score>best){best=score;out=i}}));return out}
+function ask(i){
+if(i===4)return readQ();if(i===5){voice=false;return stop()}
+let q=current(),r=S.run;if(i>=0){if(r.pick==null)r.help=true;if(i===0&&r.hinted)i=1;r.hinted=true}
+r.msg=[q.hint,q.step,q.rule,q.extra][i]||'Tớ chưa hiểu. Em thử nói “gợi ý”, “bước tiếp theo”, “vì sao” hoặc “ví dụ” nhé.';$('msg').textContent=r.msg;save();if(voice)speak(r.msg)}
+function send(){let t=clean($('input').value);$('input').value='';let a=t.match(/^(?:(?:em )?(?:chon |dap an )(?:la )?)?(a|b|c|d|be|xe|de)$/);if(a&&S.run.pick==null)return pick('abcd'.indexOf(({be:'b',xe:'c',de:'d'})[a[1]]||a[1]));ask(classify(t))}
+home()
+</script></html>
