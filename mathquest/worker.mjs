@@ -5,9 +5,25 @@ const rand=n=>crypto.getRandomValues(new Uint32Array(1))[0]%n
 const headers={'Cache-Control':'no-store','X-Frame-Options':'DENY','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'}
 export default {async fetch(req,env){
  let url=new URL(req.url)
+ if(req.method==='GET'&&url.pathname==='/health'){
+  try{
+   const db=env.SCHOOL.get(env.SCHOOL.idFromName('mathquest-62'))
+   const probe=await db.fetch(new Request(url.origin+'/api',{method:'POST',body:'{"op":"me"}'}))
+   if(probe.ok&&(await probe.json()).result===null)return Response.json({game:'MathQuest',version:'6.2',online:true},{headers})
+  }catch{}
+  return Response.json({game:'MathQuest',version:'6.2',online:false},{headers,status:503})
+ }
  if(['GET','HEAD'].includes(req.method)&&['/','/mathquest/','/mathquest/index.html'].includes(url.pathname))return new Response(html,{headers:{...headers,'Content-Type':'text/html; charset=utf-8'}})
- if(url.pathname!=='/api'||req.method!=='POST'||req.headers.get('Origin')!==url.origin||req.headers.get('Content-Type')!=='application/json'||!(Number(req.headers.get('content-length')||Infinity)<=2048))return new Response(null,{status:403})
- return env.SCHOOL.get(env.SCHOOL.idFromName('mathquest-62')).fetch(req)
+ if(url.pathname!=='/api'||req.method!=='POST'||req.headers.get('Origin')!==url.origin||req.headers.get('Content-Type')!=='application/json'||!req.body||Number(req.headers.get('content-length'))>2048)return new Response(null,{status:403})
+ const reader=req.body.getReader(),buf=new Uint8Array(2048)
+ let size=0
+ while(true){
+  const {done,value}=await reader.read()
+  if(done)break
+  if(size+value.length>buf.length){reader.cancel().catch(()=>{});return new Response(null,{status:413})}
+  buf.set(value,size);size+=value.length
+ }
+ return env.SCHOOL.get(env.SCHOOL.idFromName('mathquest-62')).fetch(new Request(req.url,{method:'POST',headers:req.headers,body:buf.slice(0,size)}))
 }}
 async function derive(pass,salt){
  const enc=new TextEncoder(),k=await crypto.subtle.importKey('raw',enc.encode(pass),'PBKDF2',false,['deriveBits'])
