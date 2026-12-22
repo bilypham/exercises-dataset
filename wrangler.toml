@@ -1,0 +1,17 @@
+name = "exercises-dataset"
+main = "mathquest/worker.mjs"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+[[durable_objects.bindings]]
+name = "SCHOOL"
+class_name = "School"
+
+[[migrations]]
+tag = "mq62-v1"
+new_sqlite_classes = ["School"]
