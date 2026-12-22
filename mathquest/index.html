@@ -1,10 +1,10 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7ff"><title>MathQuest 3.0 • Quần đảo trên mây</title>
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7ff"><title>MathQuest 4.0 • Quần đảo trên mây</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f7ff;color:#192951;font:16px/1.5 ui-rounded,'Nunito','Segoe UI',system-ui,sans-serif}main{width:min(1040px,93%);margin:auto;padding-bottom:28px}header,.row,.between,nav,form,.aihead{display:flex;align-items:center;gap:10px}.between,header,.aihead{justify-content:space-between}header{height:84px}.logo{font-weight:950;font-size:26px;letter-spacing:-1.4px;display:flex;align-items:center;gap:8px}.logo b{color:#5c4adb}.logo svg{width:42px}#stars{padding:7px 16px;background:#fff2bd;border:2px solid #ffda6a;color:#874800;border-radius:50px;font-weight:900}button,input,summary{font:inherit;cursor:pointer;touch-action:manipulation}button,summary{color:inherit;font-weight:750}button{background:#eef1ff;border:0;min-height:45px;border-radius:15px;padding:10px 16px;transition:transform .16s,background .16s}button:hover:enabled{transform:translateY(-2px);filter:brightness(.98)}button:active:enabled{transform:translateY(2px)}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid #1685d5;outline-offset:3px}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4.5vw,52px);font-weight:900;line-height:1.12;letter-spacing:-1.7px}h2{font-size:23px;letter-spacing:-.6px}p{color:#4a5c80}small,#storage{font-size:13px;color:#536483}#storage{display:block;text-align:center;margin-top:24px}.hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(118deg,#d6f9ff 12%,#88e4ff 56%,#6e9bff);border-radius:32px;padding:40px;box-shadow:0 7px 0 #cddff7}.copy{position:relative;width:53%}.copy p{margin:13px 0 22px;max-width:395px;font-weight:550;color:#26486a}.eyebrow{display:inline-block;font-size:12px;letter-spacing:1.2px;font-weight:900;color:#315390;background:#ffffffb8;padding:5px 11px;border-radius:30px;margin-bottom:14px}.sky{position:absolute;width:52%;height:100%;right:0;bottom:0;z-index:-1}.go{color:white;background:#5842d7;box-shadow:0 5px 0 #352193;font-size:17px;padding:14px 25px;border-radius:17px;font-weight:850}.go span{margin-left:14px}.hero .go{background:#ffcc46;box-shadow:0 5px 0 #e99332;color:#382751}.float{animation:fly 4s ease-in-out infinite}.pop{animation:pop .35s ease-out}@keyframes fly{50%{transform:translateY(-8px)}}@keyframes pop{from{transform:translateY(8px);opacity:.4}}
 nav{margin:32px 0 19px;gap:5px;flex-wrap:wrap}nav button{background:transparent;color:#596683}nav .selected,#load{background:#e5e2ff;color:#4a35bf}.worlds{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.world,.panel,.sheet,.award{background:white;border-radius:23px;border:1px solid #e0e6f4;box-shadow:0 5px 0 #dfe6f5}.world{position:relative;overflow:hidden;text-align:left;padding:0;display:block}.world svg{display:block;width:100%;height:auto}.world .info{padding:13px 17px 17px}.info small{display:block;margin-top:3px;font-weight:600}.info strong{font-size:18px;letter-spacing:-.4px}.flag{position:absolute;top:11px;left:11px;background:#fffffff2;border-radius:15px;padding:4px 10px;font-size:12px;font-weight:850}.world .symbol{position:absolute;right:13px;top:9px;font-size:23px;font-weight:900;color:#fff;text-shadow:0 2px 5px #273e7566}.next{color:#5946cd}.sheet,.panel{padding:24px}.school{max-width:760px;margin:auto}.questbar{display:flex;align-items:center;gap:14px;margin-bottom:18px}.track{display:flex;gap:5px;flex:1}.track i{background:#d8e0f4;height:11px;flex:1;border-radius:9px}.track .hit{background:#19ba92}.track .now{background:#8875f4}.sheet{text-align:center;border-top:5px solid #8371f3}.question{font-size:clamp(32px,5vw,46px);margin:14px 0 22px;font-weight:850;line-height:1.35}.long{font-size:clamp(21px,3vw,28px)}.answers{display:grid;grid-template-columns:1fr 1fr;gap:14px}.answer{display:flex;align-items:center;gap:13px;padding:15px;font-size:23px;background:#fff;border:2px solid #dce3f2;box-shadow:0 4px 0 #e0e6f5}.answer b{font-size:15px;display:grid;place-items:center;width:33px;height:33px;background:#e5e4ff;color:#5141b7;border-radius:11px}.answer:nth-child(2) b{background:#ffebcb;color:#984900}.answer:nth-child(3) b{background:#c9f6ed;color:#116551}.answer:nth-child(4) b{background:#ffe0ed;color:#932453}.answer:hover:enabled{border-color:#9281f6}.answer:disabled{opacity:1}.yes,.good{background:#ddfaec;border-color:#3bc493;color:#126142}.no,.retry{background:#fff0d8;border-color:#efaa44;color:#854513}.actions{justify-content:center;margin-top:22px}.response,#msg:not(:empty){margin-top:18px;text-align:left;border-radius:15px;padding:15px}.response b{display:block;font-size:19px;margin-bottom:5px}.sheet .go{margin-top:17px;width:100%}.panel{margin-top:18px}.panel svg{width:53px;flex-shrink:0}.panel summary{list-style:none;display:flex;align-items:center;gap:10px}.panel summary:after{content:'＋';margin-left:auto}details[open]>summary:after{content:'−'}.panel summary small{display:block;font-weight:500}#msg:not(:empty){background:#f0efff;color:#46328a}.tools{flex-wrap:wrap;margin:14px 0}input{width:0;flex:1;padding:12px;border-radius:14px;border:1px solid #ccd5ed;font-size:16px;cursor:text}.aihead,form{margin:14px 0}#chat{max-height:225px;overflow:auto;overflow-wrap:anywhere}#chat div{padding:11px;border-radius:12px;background:#eef1ff;margin:5px 0}#chat div:nth-child(even){background:#dcf6f3}#narrator,#status{color:#904c00;font-size:14px}#engine{font-size:14px}a{color:#493baa}.award{text-align:center;padding:30px}.award svg{width:min(220px,72%)}.award p{margin:12px auto 20px}.prize{font-size:34px;color:#bc6800}.badge{font-size:37px;display:block;margin:12px auto;background:#ffebac;color:#874700;width:80px;height:80px;line-height:80px;border-radius:50%;border:4px solid #ffcd54}.pending{background:#f0f3fb;color:#7789a7;border-color:#dae2ef}
 @media(max-width:720px){header{height:68px}.logo{font-size:22px}.logo svg{width:36px}.hero{padding:24px 19px 19px;border-radius:24px}.copy{width:100%}.copy h1{max-width:65%;font-size:clamp(27px,6.6vw,37px)}.copy p{width:59%;font-size:14px;margin:12px 0 18px}.sky{width:53%;height:68%;right:-6%;bottom:22%}.go{width:100%;padding:12px}.eyebrow{font-size:10px;margin-bottom:10px}.worlds{grid-template-columns:1fr 1fr;gap:13px}.world .info{padding:11px}.info strong{font-size:15px}.info small{font-size:12px}.world .flag{font-size:10px;left:6px;top:6px;padding:3px 7px}.world .symbol{font-size:17px;right:8px;top:5px}.world,.sheet,.panel{border-radius:18px}.sheet,.panel{padding:15px}.answers{gap:10px}.answer{font-size:20px;padding:11px;gap:8px}button{padding:10px 12px;font-size:14px}nav{margin:23px 0 13px;gap:3px}nav button{padding:9px;font-size:13px}.row,form{gap:6px}.panel svg{width:42px}.questbar{gap:8px}.award{padding:19px}.world svg{height:102px}.world .next{font-size:13px}.info .between{gap:3px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.1;gap:2px;min-width:1.2em;font-size:.86em}.frac span:first-child{border-bottom:2px solid;padding-bottom:2px}.sheet .question{letter-spacing:0}.islandArt svg{width:min(100%,415px);border-radius:15px}#msg{scroll-margin:12px}.world .flag{max-width:72%}.world .symbol{background:#22385b80;padding:0 6px;border-radius:8px}.hero .copy{z-index:1}.world:focus-visible{outline-offset:2px}@media(max-width:380px){.hero .sky{right:-9%;width:54%}.copy h1{font-size:25px}.copy p{font-size:13px}.logo{gap:4px}.answer{font-size:18px}}@media(min-width:721px){.hero{min-height:318px}}</style><main><header><div class="logo"><svg viewBox="0 0 44 44"><rect x="1" y="1" width="42" height="42" rx="14" fill="#5946d6"/><path d="M7 13l15 5 15-5v18l-15 5-15-5" fill="white"/><path d="M22 18v18" stroke="#907df9" stroke-width="3"/><path fill="#ffcd4a" d="M22 1l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></svg><span>Math<b>Quest</b></span><small style="letter-spacing:0">3.0</small></div><div id="stars" aria-live="polite"></div></header><section id="app"></section><small id="storage"></small></main><script>
+.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.1;gap:2px;min-width:1.2em;font-size:.86em}.frac span:first-child{border-bottom:2px solid;padding-bottom:2px}.sheet .question{letter-spacing:0}.islandArt svg{width:min(100%,415px);border-radius:15px}#msg{scroll-margin:12px}.world .flag{max-width:72%}.world .symbol{background:#22385b80;padding:0 6px;border-radius:8px}.hero .copy{z-index:1}.world:focus-visible{outline-offset:2px}@media(max-width:380px){.hero .sky{right:-9%;width:54%}.copy h1{font-size:25px}.copy p{font-size:13px}.logo{gap:4px}.answer{font-size:18px}}@media(min-width:721px){.hero{min-height:318px}}.picker,.diff{display:flex;align-items:center;gap:8px}.picker{justify-content:space-between;margin:0 0 18px;flex-wrap:wrap}.picker select{font:inherit;font-weight:800;background:white;color:#263769;padding:10px 16px;border:2px solid #d1d9ee;border-radius:14px;min-height:46px}.diff{background:#e6eafa;padding:4px;border-radius:16px;gap:2px}.diff button{background:transparent;font-size:14px}.diff [aria-pressed=true]{color:white;background:#5943cd;box-shadow:0 3px 6px #32257233}.answer{overflow-wrap:anywhere}.question{overflow-wrap:anywhere}.info strong{line-height:1.25}@media(max-width:610px){.diff{flex:1}.diff button{padding:6px 7px;font-size:13px;flex:1;white-space:nowrap}.picker select{padding:8px}.picker{margin-bottom:12px;gap:6px}.answer{font-size:17px}.answer b{flex-shrink:0}.question{font-size:26px}.question.long{font-size:20px}}@media(max-width:430px){.picker select{width:100%}}select:focus-visible{outline:3px solid #5842d7}</style><main><header><div class="logo"><svg viewBox="0 0 44 44"><rect x="1" y="1" width="42" height="42" rx="14" fill="#5946d6"/><path d="M7 13l15 5 15-5v18l-15 5-15-5" fill="white"/><path d="M22 18v18" stroke="#907df9" stroke-width="3"/><path fill="#ffcd4a" d="M22 1l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></svg><span>Math<b>Quest</b></span><small style="letter-spacing:0">4.0</small></div><div id="stars" aria-live="polite"></div></header><section id="app"></section><small id="storage"></small></main><script>
 const owl='<g transform="rotate(-7 120 112)"><path fill="#e34853" d="M164 137Q221 142 238 104L228 136 238 152Q196 173 159 151"/><ellipse cx="121" cy="146" rx="72" ry="64" fill="#994425"/><ellipse cx="121" cy="143" rx="68" ry="58" fill="#e47d35"/><path fill="#fff0c7" d="M68 166Q125 76 174 166Q164 200 120 201Q80 201 68 166"/><path fill="#c35b29" d="M72 129Q40 121 6 74Q3 121 29 142L15 142Q33 176 70 163M170 127Q204 134 230 94Q235 130 211 152L220 151Q199 177 171 161"/><path fill="#ffad39" d="M31 35L74 49Q119 28 165 48L207 30 195 83Q218 145 117 147Q22 144 43 79Z"/><path fill="#fff4d7" d="M45 85Q58 40 119 78Q181 35 194 86Q198 132 119 144Q43 132 45 85"/><g fill="#302242"><circle cx="85" cy="99" r="24"/><circle cx="155" cy="99" r="24"/></g><g fill="white"><circle cx="92" cy="90" r="9"/><circle cx="162" cy="90" r="9"/><circle cx="77" cy="108" r="4"/><circle cx="147" cy="108" r="4"/></g><path fill="#f17829" d="M107 115Q120 103 133 115L120 129Z"/><path d="M54 119h13M173 119h13" stroke="#ff9f89" stroke-width="8" stroke-linecap="round"/><path fill="#654034" d="M40 67Q54 6 119 9Q194 9 200 67L166 56 120 62 66 55Z"/><g stroke="#fbb549" stroke-width="8" fill="#334975"><rect x="57" y="21" width="54" height="37" rx="16"/><rect x="129" y="21" width="54" height="37" rx="16"/></g><path stroke="#8ae2ff" stroke-width="8" d="M71 42l13-12m60 12 13-12"/><path stroke="#ff5559" stroke-width="19" stroke-linecap="round" fill="none" d="M64 139Q120 166 177 137"/><circle cx="121" cy="150" r="15" fill="#ffcb39"/><path d="M121 138l5 12-5 12-5-12" fill="#fff"/><g fill="#ffb32f"><ellipse cx="87" cy="200" rx="18" ry="10"/><ellipse cx="152" cy="200" rx="18" ry="10"/></g></g>';
 const cloud='<path fill="white" d="M0 34Q0 15 22 18Q34 -13 56 13Q78 8 84 25Q104 21 106 34Z"/>';
 const sky='<svg class="sky" viewBox="0 0 500 320" aria-hidden="true"><circle cx="291" cy="144" r="130" fill="#fff" opacity=".24"/><circle cx="290" cy="152" r="104" fill="#fff3b0"/><g opacity=".86"><g transform="translate(16 74)">'+cloud+'</g><g transform="translate(364 102)">'+cloud+'</g><g transform="translate(45 235) scale(1.4)">'+cloud+'</g></g><path d="M1 197Q124 67 168 156T490 192" fill="none" stroke="white" stroke-width="4" stroke-dasharray="7 9"/><g fill="#ffcb38" stroke="#fff4b0" stroke-width="4"><path d="M119 60l7 17 18 4-15 12 3 18-16-10-16 8 5-17-13-14 19-1Z"/><path d="M419 176l9 17 19 3-14 13 4 19-18-9-16 9 3-19-14-13 20-3Z"/></g><g class="float"><g transform="translate(125 20) scale(1.16)">'+owl+'</g></g><g transform="translate(330 245) scale(1.65)">'+cloud+'</g></svg>';
@@ -21,8 +21,166 @@ let scene=[
 '<path d="M33 119L106 40l20 22 40-53 92 110" fill="#5067ae"/><path fill="#fff" d="M106 40l-32 35 30-9 12 11 10-15m40-53-52 69 39-25 12 20 15-21 31 12Z"/>'][i];
 return '<svg viewBox="0 0 310 126" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="310" height="126" fill="'+a+'"/><circle cx="223" cy="47" r="27" fill="#fff5bd"/><g transform="translate(22 35) scale(.77)">'+cloud+'</g><path d="M0 93Q59 37 164 93T310 63V126H0" fill="'+b+'"/>'+scene+'<path d="M0 105Q62 85 147 106T310 83V126H0" fill="'+c+'"/><path fill="'+b+'" d="M0 120Q115 88 187 120L310 107V126H0"/></svg>'
 }
-const names=['Số có dấu','Cộng phân số','Tìm x','Lũy thừa','Tỉ lệ thuận','Góc tam giác'];
-function problem(i,n){
+const levels=['Cơ bản','Vận dụng','Thử thách'];
+const topics=[
+'Số liền sau|Cộng trong 100|Trừ trong 100|Chục và đơn vị|Độ dài|Xem giờ',
+'Cộng có nhớ|Trừ có nhớ|Bảng nhân 2 và 5|Chia đều|Đề-xi-mét|Đọc số liệu',
+'Bảng nhân|Phép chia|Gấp một số|Chu vi|Diện tích|Tiền Việt Nam',
+'Số tự nhiên|Trung bình cộng|Phân số|Tìm hai số|Diện tích hình thoi|Đổi đơn vị',
+'Số thập phân|Tỉ số phần trăm|Diện tích tam giác|Hình thang|Thể tích|Vận tốc',
+'Chia hết|Số nguyên|Phân số|Phần trăm|Trung điểm|Xác suất thực nghiệm',
+'Số hữu tỉ|Cộng phân số|Biểu thức đại số|Lũy thừa|Tỉ lệ thuận|Góc tam giác',
+'Hằng đẳng thức|Đa thức|Phương trình|Hàm số bậc nhất|Định lí Pythagore|Xác suất',
+'Căn bậc hai|Hệ phương trình|Hệ thức Viète|Bất phương trình|Đường tròn|Tần số tương đối',
+'Tập hợp|Hàm bậc hai|Vectơ|Tổ hợp|Tọa độ phẳng|Trung vị',
+'Cấp số cộng|Cấp số nhân|Lôgarit|Giới hạn|Đạo hàm|Biến cố độc lập',
+'Cực trị hàm số|Nguyên hàm|Tích phân|Vectơ không gian|Mặt phẳng|Xác suất có điều kiện'
+].map(s=>s.split('|'));
+function settings(k,f){try{return localStorage.getItem(k)??f}catch{return f}}
+let grade=Number(settings('mq.g','7')),level=Number(settings('mq.d','1'));
+if(!topics[grade-1])grade=7;if(!levels[level])level=1;
+let names=topics[grade-1];
+function build(g,i,n,d){
+let u=n%5+2,v=(n*3+1+Math.floor(n/5))%5+2,a=u+4*d,b=v+2*d,k=d+2,h=d===0?2:d===1?5:10,m=2+n%3,t=u+10*d,z=d?b:0;
+if(g===9&&i===2)b=a+k;
+let Q=(title,answer,rule,step,hint=rule,unit=1)=>({title,answer,rule,step,hint,unit});
+let sum=(x,y)=>Q(x+' + '+y,x+y,'Cộng các đơn vị rồi cộng các chục.','Tách '+y+' thành '+(y-y%10)+' và '+y%10+'. Cộng lần lượt vào '+x+'.');
+let minus=(x,y)=>Q(x+' − '+y,x-y,'Trừ lần lượt từng phần của số cần bớt.','Từ '+x+' bớt '+(y-y%10)+', còn '+(x-y+y%10)+'. Bớt tiếp '+y%10+'.');
+let mult=(x,y)=>Q(x+' × '+y,x*y,'Phép nhân biểu diễn các nhóm bằng nhau.','Có '+y+' nhóm, mỗi nhóm '+x+'. Tính '+x+' × '+y+'.','Thử cộng '+x+' lặp lại '+y+' lần.');
+let percent=(x,y)=>Q(x+'% của '+y+' là bao nhiêu?',x*y/100,'Một phần trăm là một phần trong một trăm phần bằng nhau.',y+' : 100 × '+x+' = '+x*y/100+'.','Tìm 1% trước.');
+let ratio=(x,y)=>Q('Có '+x+' lần được chọn trong '+y+' lần thử. Tính tỉ lệ theo %.',x*100/y,'Chia số lần xuất hiện cho tổng số lần rồi nhân 100%.',x+' : '+y+' × 100% = '+x*100/y+'%.','Mẫu số là tổng số lần thử.');
+let f=(x,y)=>x+' × '+y;
+if(d===2)switch(g*10+i){
+case 10:return Q('Điền số còn thiếu: '+(t-1)+', …, '+(t+1)+', '+(t+2),t,'Hai số đếm liền nhau hơn kém nhau 1.','Đếm thêm 1 từ '+(t-1)+'.');
+case 11:return Q('Có '+t+' viên bi, được thêm 12 rồi thêm 1. Có mấy viên?',t+13,'Thêm vào thì cộng.','Cộng '+t+' với 12 rồi đếm thêm 1.');
+case 12:return Q('Có '+(t+13)+' bút, tặng 11 rồi tặng 2. Còn mấy bút?',t,'Bớt đi thì trừ.','Bớt 11 còn '+(t+2)+'. Bớt tiếp 2.');
+case 20:return Q('Có '+t+' vé đỏ, số vé xanh nhiều hơn 8. Tổng cộng mấy vé?',2*t+8,'Tìm số vé xanh rồi cộng với số vé đỏ.','Có '+(t+8)+' vé xanh. Cộng thêm '+t+' vé đỏ.');
+case 31:return Q('Chia đều '+(b*u+v)+' bánh vào '+u+' hộp sau khi lấy ra '+v+' bánh. Mỗi hộp mấy bánh?',b,'Bớt trước, chia sau.','Còn '+b*u+' bánh. Chia cho '+u+'.');
+case 33:return Q('Sân hình chữ nhật dài '+(a+5)+' m, rộng '+b+' m. Chừa cổng 2 m, cần mấy mét rào?',2*(a+5+b)-2,'Lấy chu vi trừ phần chừa cổng.','Chu vi là '+2*(a+5+b)+' m. Bớt 2 m.');
+case 41:return Q('Trung bình của ba số là '+t+'. Hai số đầu là '+a+' và '+b+'. Số cuối?',3*t-a-b,'Từ trung bình tìm tổng rồi trừ hai số đã biết.','Tổng là '+3*t+'. Trừ '+a+' và '+b+'.');
+case 51:return Q('Giảm 20% còn '+8*a+' nghìn đồng. Giá ban đầu mấy nghìn?',10*a,'Giá sau giảm bằng 80% giá gốc.','Lấy '+8*a+' chia cho 80 rồi nhân 100.');
+case 55:return Q('Xe đi '+a*2+' km trong 2 giờ rồi đi '+3*b+' km trong 3 giờ. Vận tốc trung bình cả chuyến (km/h) bằng bao nhiêu?',(2*a+3*b)/5,'Chia tổng quãng đường cho tổng thời gian.','Tổng quãng đường là '+(2*a+3*b)+' km. Chia cho 5 giờ.');
+case 63:return Q('Một số tăng 25% thành '+5*a+'. Tìm số đó.',4*a,'Giá trị mới bằng 125% số cũ.','Chia '+5*a+' cho 1,25.');
+case 70:return Q('Nhiệt độ là −'+a+'°C, tăng '+(a+b)+'°C rồi giảm '+(b+u)+'°C. Cuối cùng là bao nhiêu °C?',-u,'Tăng thì cộng, giảm thì trừ.','Sau khi tăng là '+b+'°C. Trừ tiếp '+(b+u)+'.');
+case 75:return Q('Tam giác có hai góc bằng nhau. Góc còn lại bằng '+2*a+'°. Mỗi góc bằng nhau có số đo bao nhiêu độ?',90-a,'Hai góc bằng nhau chia đều phần còn lại của 180°.','Lấy 180 trừ '+2*a+' rồi chia cho 2.');
+case 84:return Q('Cạnh huyền dài '+5*a+', một cạnh góc vuông dài '+3*a+'. Cạnh còn lại dài bao nhiêu?',4*a,'Lấy bình phương cạnh huyền trừ bình phương cạnh đã biết.','Hiệu hai bình phương là '+16*a*a+'. Lấy căn bậc hai số học.');
+case 92:return Q('Hai nghiệm của x² − '+(a+b)+'x + '+a*b+' = 0 có tổng bình phương bằng bao nhiêu?',a*a+b*b,'Tổng bình phương bằng bình phương của tổng trừ hai lần tích.','Theo Viète, tổng là '+(a+b)+', tích là '+a*b+'. Tính '+(a+b)+'² − 2 × '+a*b+'.');
+case 103:return Q('Từ '+(a+2)+' bạn chọn nhóm 3 có một bạn đã chỉ định. Có mấy cách?',a*(a+1)/2,'Giữ bạn đã chỉ định rồi chọn hai bạn còn lại.','Chọn 2 trong '+(a+1)+' bạn. Tính '+(a+1)+' × '+a+' : 2.');
+case 110:return Q('Cấp số cộng có u₁ = '+a+', công sai 4. Tính tổng '+b+' số hạng đầu.',b*(a+2*(b-1)),'Tổng bằng số số hạng nhân trung bình của số đầu và số cuối.','Số cuối là '+(a+4*(b-1))+'. Cộng với '+a+', chia 2 rồi nhân '+b+'.');
+case 120:return Q('Tìm giá trị cực tiểu của y = x³ − '+3*a*a+'x.',-2*a**3,'Tìm điểm đạo hàm đổi dấu từ âm sang dương, rồi thay vào hàm số.','Đạo hàm bằng 3x² − '+3*a*a+'. Cực tiểu tại x = '+a+'. Thay vào y.');
+}
+switch(g*10+i){
+case 10:return Q('Số liền sau '+(u+40*d)+' là số nào?',u+40*d+1,'Đếm thêm một để đến số liền sau.',(u+40*d)+' + 1 = '+(u+40*d+1)+'.');
+case 11:return sum(20*d+u,10*d+2);
+case 12:return minus(u+3+40*d,2+10*d);
+case 13:return Q(u+' chục và '+(d===0?0:d===1?v:9)+' đơn vị là số nào?',10*u+(d===0?0:d===1?v:9),'Một chục có mười đơn vị.',u+' chục là '+10*u+'. Cộng thêm các đơn vị.');
+case 14:return Q('Bút dài '+(t+2)+' cm, tẩy dài 2 cm. Bút dài hơn mấy cm?',t,'Muốn biết dài hơn bao nhiêu, lấy số lớn trừ số bé.',(t+2)+' − 2 = '+t+' cm.');
+case 15:return Q('Bây giờ là '+u+' giờ sáng. Sau '+(1+d)+' giờ nữa là mấy giờ?',u+1+d,'Mỗi giờ trôi qua, kim ngắn tiến thêm một số.','Đếm từ '+u+' thêm '+(1+d)+' bước.');
+case 20:return sum(8+20*d,u+1+10*d);
+case 21:return minus(11+30*d,u+10*d);
+case 22:return d===2?Q('Có '+u+' túi, mỗi túi 5 viên bi. Thêm 2 viên rời. Tổng có mấy viên?',5*u+2,'Tính số bi trong túi trước rồi cộng phần rời.',u+' × 5 + 2 = '+(5*u+2)+'.'):mult(h,u+2*d);
+case 23:{let x=d?5:2,y=u+2*d;return Q('Chia đều '+x*y+' quả cho '+x+' bạn. Mỗi bạn có mấy quả?',y,'Chia đều là tìm số phần tử trong mỗi nhóm.',x*y+' : '+x+' = '+y+'. Kiểm tra bằng phép nhân.')}
+case 24:return Q(u+' dm'+(d?' '+(v+d)+' cm':'')+' bằng bao nhiêu cm?',u*10+(d?v+d:0),'Một đề-xi-mét bằng 10 cm.','Đổi '+u+' dm thành '+u*10+' cm rồi cộng số cm còn lại.');
+case 25:return Q('Tổ A đọc '+t+' quyển, tổ B đọc '+v+' quyển.'+(d===2?' Tổ C đọc 8 quyển.':'')+' Tất cả đọc mấy quyển?',t+v+(d===2?8:0),'Tính tổng bằng cách cộng số quyển của các tổ.',t+' + '+v+(d===2?' + 8':'')+'.');
+case 30:return mult(d===2?u+12:u+2,v+d);
+case 31:return Q(((u+1)*b*10)+' : '+(u+1),10*b,'Tìm số mà khi nhân với số chia thì được số bị chia.','Lấy '+(u+1)*b*10+' rồi chia cho '+(u+1)+'.');
+case 32:return Q('Lan có '+a+' nhãn vở. An có gấp '+k+' lần Lan. '+(d===2?'Cả hai':'An')+' có bao nhiêu nhãn?',a*(k+(d===2?1:0)),'Gấp lên nhiều lần thì dùng phép nhân.','An có '+a*k+' nhãn.'+(d===2?' Cộng thêm '+a+' nhãn của Lan.':''));
+case 33:return Q('Hình chữ nhật có hai cạnh kề dài '+a+' cm và '+b+' cm. Chu vi bao nhiêu cm?',2*(a+b),'Chu vi hình chữ nhật bằng tổng hai kích thước nhân 2.','('+a+' + '+b+') × 2 = '+2*(a+b)+'.');
+case 34:return Q('Hình chữ nhật kích thước '+a+' cm × '+b+' cm. Diện tích bao nhiêu cm²?',a*b,'Diện tích bằng chiều dài nhân chiều rộng cùng đơn vị.',f(a,b)+' = '+a*b+'.');
+case 35:return Q('Mua '+a+' bút giá '+k+' nghìn đồng mỗi chiếc, đưa 100 nghìn. Nhận lại mấy nghìn?',100-a*k,'Tiền trả lại bằng tiền đưa trừ tiền mua.','Tiền mua là '+a*k+' nghìn. Lấy 100 trừ '+a*k+'.');
+case 40:return mult((100+d*1000)+a,b);
+case 41:return Q('Trung bình cộng của '+[t,t+k,t+2*k].join(', ')+' là bao nhiêu?',t+k,'Cộng các giá trị rồi chia cho số giá trị.','Tổng bằng '+3*(t+k)+'. Chia tổng cho 3.');
+case 42:return Q('Tính '+(1+d)+'/'+(a+3)+' của '+((a+3)*b)+'.',(1+d)*b,'Chia cho mẫu số rồi nhân với tử số.',(a+3)*b+' : '+(a+3)+' × '+(1+d)+'.');
+case 43:return Q('Hai số có tổng '+(2*t+b)+' và hiệu '+b+'. Tìm số bé.',t,'Số bé bằng tổng trừ hiệu rồi chia 2.','Bỏ phần hơn '+b+' thì còn '+2*t+', bằng hai lần số bé.');
+case 44:return Q('Hình thoi có hai đường chéo '+2*a+' cm và '+b+' cm. Diện tích bao nhiêu cm²?',a*b,'Diện tích hình thoi bằng nửa tích hai đường chéo.',2*a+' × '+b+' : 2 = '+a*b+'.');
+case 45:return Q(a+' m² và '+b+' dm² bằng mấy dm²?',100*a+b,'Một mét vuông bằng 100 đề-xi-mét vuông.',a+' × 100 + '+b+'.');
+case 50:return Q('Tính '+a+',5 + '+b+',5',a+b+1,'Đặt dấu phẩy thẳng cột rồi cộng.','Hai phần 0,5 tạo thành 1. Cộng '+a+' + '+b+' + 1.');
+case 51:return percent(5*k,20*a);
+case 52:return Q('Tam giác đáy '+2*a+' cm, chiều cao tương ứng '+b+' cm. Diện tích bao nhiêu cm²?',a*b,'Diện tích tam giác bằng đáy nhân chiều cao rồi chia 2.',f(2*a,b)+' : 2 = '+a*b+'.');
+case 53:return Q('Hình thang có hai đáy '+a+' m và '+(a+2*k)+' m, cao '+b+' m. Diện tích bao nhiêu m²?',(a+k)*b,'Lấy trung bình cộng hai đáy nhân chiều cao.','Trung bình hai đáy là '+(a+k)+' m. Nhân với '+b+'.');
+case 54:return Q('Hộp chữ nhật dài '+(a+5)+' cm, rộng '+b+' cm, cao '+k+' cm. Thể tích bao nhiêu cm³?',(a+5)*b*k,'Thể tích hình hộp chữ nhật bằng diện tích đáy nhân chiều cao.','Đáy có diện tích '+(a+5)*b+' cm². Nhân với '+k+'.');
+case 55:return Q('Xe đi '+((a+20)*k)+' km trong '+k+' giờ. Vận tốc trung bình bao nhiêu km/h?',a+20,'Vận tốc trung bình bằng quãng đường chia thời gian.',(a+20)*k+' : '+k+' = '+(a+20)+'.');
+case 60:return Q('Từ 1 đến '+(a*k+1)+' có bao nhiêu số chia hết cho '+k+'?',a,'Các bội dương của một số cách nhau đúng số đó.','Bội cuối là '+a*k+'. Chia số này cho '+k+'.');
+case 61:return Q('−'+a+' − '+b+' + '+(d*4),-a-b+d*4,'Trừ số dương là dịch sang trái trên trục số.','Đi từ −'+a+' sang trái '+b+' đơn vị rồi sang phải '+4*d+'.');
+case 62:return Q('Viết 1/'+a+' + '+v+'/'+(k*a)+' với mẫu '+k*a+'. Tử số là bao nhiêu?',k+v,'Quy đồng rồi cộng các tử số.','Nhân tử và mẫu phân số đầu với '+k+'. Tử mới là '+k+' + '+v+'.');
+case 63:return percent(10*k,10*a);
+case 64:return Q('M là trung điểm AB dài '+2*a+' cm. Nối dài AM qua M thêm '+z+' cm. Đoạn mới dài mấy cm?',a+z,'Trung điểm chia đoạn thẳng thành hai phần bằng nhau.','AM bằng '+a+' cm. Cộng thêm '+z+' cm.');
+case 65:return ratio(a,[20,50,100][d]);
+case 70:return Q('−'+a+' + '+(a+b)+' − '+d,b-d,'Hai số trái dấu triệt tiêu phần có cùng độ lớn.','Bù '+a+' để về 0. Còn '+b+' rồi trừ '+d+'.');
+case 71:{let den=k*a;return Q('Tính 1/'+a+' + '+(d+1)+'/'+den,(k+d+1)+'/'+den,'Quy đồng rồi cộng tử số, giữ mẫu chung.','Đổi 1/'+a+' thành '+k+'/'+den+'. Cộng '+k+' với '+(d+1)+'.','Chọn mẫu chung '+den+'.')}
+case 72:return Q('Tính '+k+'x + '+b+' khi x = '+a,k*a+b,'Thay biến bằng giá trị đã biết, thực hiện phép nhân trước.',f(k,a)+' + '+b+'.');
+case 73:return Q('Tính '+u+'²'+(d===0?'':d===1?' × '+u:' × '+u+'²'),u**k,'Khi nhân hai lũy thừa cùng cơ số, cộng các số mũ.','Nhân '+k+' thừa số cùng bằng '+u+'.');
+case 74:return Q(k+' cuốn vở giá '+k*a+' nghìn đồng. '+(k+b)+' cuốn giá mấy nghìn?',a*(k+b),'Hai đại lượng tỉ lệ thuận có tỉ số không đổi.','Mỗi cuốn giá '+a+' nghìn. Nhân với '+(k+b)+'.');
+case 75:{let p=20+a*3,q=40+b*2;return Q('Tam giác có hai góc '+p+'° và '+q+'°. Góc còn lại bao nhiêu độ?',180-p-q,'Tổng ba góc trong tam giác bằng 180°.','Hai góc đã biết cộng được '+(p+q)+'°. Lấy 180 trừ '+(p+q)+'.')}
+case 80:return Q('Trong (x + '+a+')², hệ số của x là bao nhiêu?',2*a,'Bình phương một tổng có số hạng giữa là hai lần tích.','Số hạng giữa là 2 × x × '+a+'.');
+case 81:return Q('Thu gọn '+(a+b)+'x² − '+b+'x² + '+k+'x. Hệ số của x² là bao nhiêu?',a,'Chỉ cộng trừ các đơn thức đồng dạng.','Lấy '+(a+b)+' trừ '+b+'. Số hạng chứa x không ảnh hưởng.');
+case 82:return Q('Tìm x biết '+(k+d)+'x + '+b+' = '+(d?d+'x + ':'')+(k*a+b),a,'Chuyển các hạng tử chứa x về cùng một vế.','Rút gọn được '+k+'x = '+k*a+'. Chia hai vế cho '+k+'.');
+case 83:return Q('Với y = '+k+'x − '+b+', tìm y khi x = '+a,k*a-b,'Thay hoành độ x để tìm tung độ y.',f(k,a)+' − '+b+'.');
+case 84:return Q('Tam giác vuông có hai cạnh góc vuông '+3*a+' và '+4*a+'. Cạnh huyền dài bao nhiêu?',5*a,'Bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông.','Tổng hai bình phương là '+25*a*a+'. Lấy căn bậc hai dương.');
+case 85:return Q('Rút ngẫu nhiên 1 thẻ từ các thẻ ghi 1 đến '+(a*k)+'. Xác suất gặp bội của '+a+' là 1/n. Tìm n.',a,'Khi các kết quả đồng khả năng, chia số trường hợp thuận lợi cho tổng số trường hợp.','Có '+k+' bội trong '+a*k+' thẻ. Rút gọn phân số.');
+case 90:return Q('√'+(a*a)+' + √'+(b*b),a+b,'Căn bậc hai số học là căn không âm.','Hai căn lần lượt là '+a+' và '+b+'.');
+case 91:return Q('Tìm x nếu x + y = '+(a+b)+' và '+k+'x − y = '+(k*a-b)+'.',a,'Cộng hai phương trình để khử y.','Ta được '+(k+1)+'x = '+(k+1)*a+'. Chia cho '+(k+1)+'.');
+case 92:return Q('Tích hai nghiệm của x² − '+(a+b)+'x + '+a*b+' = 0 là bao nhiêu?',a*b,'Theo Viète, tích hai nghiệm bằng hệ số tự do chia hệ số bậc hai.','Hệ số bậc hai bằng 1 nên tính '+a*b+' : 1.');
+case 93:return Q('Số nguyên nhỏ nhất thỏa '+k+'x − '+b+' > '+(k*a-b)+' là bao nhiêu?',a+1,'Chia cả hai vế cho số dương thì giữ nguyên chiều bất phương trình.','Rút gọn được x > '+a+'. Chọn số nguyên kế tiếp.');
+case 94:return Q('Đường tròn bán kính '+a+' cm có diện tích hình tròn là nπ cm². Tìm n.',a*a,'Diện tích hình tròn bằng π nhân bình phương bán kính.','Hệ số của π là '+a+'².');
+case 95:return ratio(a,[20,50,100][d]);
+case 100:return Q('A có '+(a+k)+' phần tử, B có '+(b+k)+', phần chung có '+k+'. Hợp có bao nhiêu phần tử?',a+b+k,'Cộng số phần tử hai tập rồi trừ số phần tử giao.','Phần chung được đếm hai lần. Tính '+(a+k)+' + '+(b+k)+' − '+k+'.');
+case 101:return Q('Tìm hoành độ đỉnh của y = '+k+'x² − '+(2*k*a)+'x + '+b,a,'Hoành độ đỉnh của parabol y = ax² + bx + c là −b/(2a).','Tính '+(2*k*a)+' chia cho '+(2*k)+'.');
+case 102:return Q('A('+a+'; '+b+'), B('+(a+k)+'; '+(b+u)+'). Tổng hai tọa độ của vectơ AB là bao nhiêu?',k+u,'Lấy tọa độ điểm cuối trừ tọa độ điểm đầu.','Vectơ AB có tọa độ ('+k+'; '+u+'). Cộng hai thành phần.');
+case 103:return Q('Có bao nhiêu cách chọn 2 bạn từ '+(a+1)+' bạn?',a*(a+1)/2,'Chọn 2 không xét thứ tự nên chia số cặp có thứ tự cho 2.','Có '+(a+1)+' × '+a+' cặp có thứ tự. Mỗi cặp bị đếm hai lần.');
+case 104:return Q('Khoảng cách từ O tới P('+3*a+'; '+4*a+') bằng bao nhiêu?',5*a,'Khoảng cách đến gốc bằng căn của tổng bình phương các tọa độ.','Lấy căn bậc hai số học của '+25*a*a+'.');
+case 105:return Q('Tìm trung vị của '+[a+4,a-1,a+2,a-2,a].join('; '),a,'Sắp xếp tăng dần và chọn phần tử giữa khi số quan sát lẻ.','Sau khi sắp xếp, có hai số nhỏ hơn '+a+' và hai số lớn hơn.');
+case 110:return Q('Cấp số cộng có u₁ = '+a+', công sai '+k+'. Tìm số hạng thứ '+b+'.',a+(b-1)*k,'Từ số hạng đầu tới số hạng thứ n có n − 1 bước.','Tính '+a+' + '+(b-1)+' × '+k+'.');
+case 111:return Q('Cấp số nhân có u₁ = '+a+', công bội '+k+'. Tìm số hạng thứ '+(k+1)+'.',a*k**k,'Số hạng thứ n bằng số hạng đầu nhân công bội mũ n − 1.','Nhân '+a+' với '+k+' liên tiếp '+k+' lần.');
+case 112:return Q('Tính lôgarit cơ số '+k+' của '+k**(u+d),u+d,'Lôgarit là số mũ cần tìm khi biết cơ số và kết quả.','Nhân các thừa số '+k+' cho tới khi được '+k**(u+d)+'. Đếm số thừa số.');
+case 113:return Q('Khi n tiến tới vô cực, ('+a*k+'n + '+b+') / ('+k+'n + 1) tiến tới số nào?',a,'Chia tử và mẫu cho n để xét giới hạn.','Các số hạng chứa 1/n tiến về 0. Tính '+a*k+' : '+k+'.');
+case 114:return Q('Cho f(x) = '+k+'x² + '+b+'x. Tìm f′('+a+').',2*k*a+b,'Đạo hàm của x² bằng 2x. Đạo hàm của x bằng 1.','Thay x = '+a+' vào '+2*k+'x + '+b+'.');
+case 115:return Q('Hai biến cố độc lập có xác suất '+5*a+'% và '+20*k+'%. Xác suất cả hai xảy ra bằng bao nhiêu %?',a*k,'Nhân xác suất của hai biến cố độc lập.','Tính '+5*a+' × '+20*k+' : 100 để được số phần trăm.');
+case 120:return Q('Hàm y = x³ − '+3*a*a+'x đạt cực tiểu tại x bằng bao nhiêu?',a,'Điểm cực tiểu xuất hiện khi đạo hàm đổi dấu từ âm sang dương.','Đạo hàm 3x² − '+3*a*a+' có hai nghiệm đối nhau. Chọn nghiệm dương.');
+case 121:return Q('F′(x) = '+2*k+'x, F(0) = '+b+'. Tính F('+a+').',k*a*a+b,'Nguyên hàm của 2kx có dạng kx² + C.','Từ F(0) suy ra C = '+b+'. Thay x = '+a+' vào '+k+'x² + '+b+'.');
+case 122:return Q('Tính tích phân của '+2*k+'x từ '+d+' đến '+a+'.',k*(a*a-d*d),'Lấy giá trị nguyên hàm ở cận trên trừ giá trị ở cận dưới.','Dùng nguyên hàm '+k+'x². Tính '+k+' × ('+a+'² − '+d+'²).');
+case 123:return Q('Tính tích vô hướng của ('+a+'; '+b+'; '+k+') và ('+k+'; 1; −1).',a*k+b-k,'Nhân các tọa độ tương ứng rồi cộng lại.',f(a,k)+' + '+b+' − '+k+'.');
+case 124:return Q('Khoảng cách từ O đến mặt phẳng 3x + 4y − '+5*a+' = 0 là bao nhiêu?',a,'Thế tọa độ điểm vào vế trái, lấy trị tuyệt đối và chia cho độ dài vectơ pháp tuyến.','Pháp tuyến (3; 4; 0) dài 5. Chia '+5*a+' cho 5.');
+case 125:return Q('Trong 120 học sinh, có '+[20,50,100][d]+' bạn chơi cờ, trong đó '+a+' bạn biết bơi. Chọn ngẫu nhiên một bạn biết rằng bạn đó chơi cờ. Xác suất biết bơi bằng bao nhiêu %?',a*100/[20,50,100][d],'Khi đã biết điều kiện, chỉ xét nhóm thỏa điều kiện.','Lấy '+a+' chia cho '+[20,50,100][d]+' rồi nhân 100%.');
+}}
+function fmt(n){return typeof n==='number'?String(+n.toFixed(5)).replace('.',','):String(n)}
+function problem(i,n,difficulty=level){
+let p=build(grade,i,n,difficulty),e=build(grade,i,n+1,difficulty);
+if(p.title===e.title)e=build(grade,i,n+2,difficulty);p.extra='Ví dụ khác. '+e.title+' → '+e.step+' Đáp án '+fmt(e.answer)+'.';
+let ans=p.answer,opts=[fmt(ans)],delta=Number.isInteger(ans)?1:0.2;
+for(let offset of [1,-1,2,-2,3,4]){
+if(opts.length===4)break;
+let x=typeof ans==='string'?(Number(ans.split('/')[0])+offset)+'/'+ans.split('/')[1]:fmt(ans+delta*offset);
+if(!opts.includes(x))opts.push(x)
+}
+p.answer=opts[0];p.options=opts;if(p.hint===p.rule)p.hint='Nhớ nhé. '+p.rule;return p
+}
+function stateKey(){return grade===7?'mq7-cumay-v1':'mq4-g'+grade}
+function restore(){
+let data;try{data=JSON.parse(localStorage.getItem(stateKey()))}catch{}
+if(!data||data.skills?.length!==6)data={stars:0,skills:names.map(()=>({level:0,due:null,misses:0,count:0})),run:null};
+if(!data.v4){if(data.run)data.run.legacy=true;data.v4=true}
+if(data.run&&data.run.d!=null)level=data.run.d;
+return data
+}
+function chooseClass(g){
+if(g===grade||!topics[g-1])return;
+save();grade=g;names=topics[g-1];S=restore();home()
+}
+function chooseLevel(d){
+if(!levels[d]||level===d)return;
+let r=S.run;level=d;let lesson=$('lessonTopic');
+if(r){r.d=d;if(r.pick==null){if(r.help)r.usedHint=true;delete r.order;delete r.msg;delete r.hinted;delete r.help;delete r.legacy}}
+if(lesson&&lesson.dataset?.topic!=null)visit(Number(lesson.dataset.topic));else if($('questHere')&&r)play();else home()
+}
+function picker(){
+return '<div class="picker"><select aria-label="Chọn lớp" onchange="chooseClass(Number(this.value))">'+['Tiểu học','THCS','THPT'].map((label,j)=>'<optgroup label="'+label+'">'+topics.map((_,i)=>((i<5?0:i<9?1:2)===j?'<option '+(grade===i+1?'selected':'')+' value="'+(i+1)+'">Lớp '+(i+1)+'</option>':'')).join('')+'</optgroup>').join('')+'</select><div class="diff" role="group" aria-label="Độ khó">'+levels.map((l,d)=>'<button aria-pressed="'+(level===d)+'" onclick="chooseLevel('+d+')">'+l+'</button>').join('')+'</div></div>'
+}
+function visit(i){
+let r=S.run,p=problem(i,S.skills[i].count+1);
+show('<div class="school"><button onclick="home()">← Bản đồ</button><div class="sheet" style="margin-top:14px"><div class="islandArt" id="lessonTopic" data-topic="'+i+'">'+island(i)+'</div><small>Lớp '+grade+' · '+levels[level]+'</small><h2>'+names[i]+'</h2><p>'+formula(p.rule)+'</p><div class="response good"><b>Ví dụ · '+formula(p.title)+'</b>'+formula(p.step)+' Kết quả là '+formula(p.answer)+'.</div><button class="go" onclick="'+(r?'play()':'start(['+i+','+i+','+i+'])')+'">'+(r?'Tiếp tục lượt đang học':'Luyện 3 câu')+' →</button>'+(r?'<p style="margin-top:16px">Hoàn thành lượt hiện tại để luyện riêng chủ đề này.</p>':'')+'</div></div>')
+}
+function legacy(i,n){
 let a=2+(n+1)%7,b=3+(n*3)%5,c=a+b,d=2*a,p=30+n%6*5,q=50+n%4*5;
 let [title,answer,hint,step,rule,extra]=[
 ['−'+a+' + '+c,c-a,'Từ âm '+a+', đi sang phải '+c+' bước.','Đi '+a+' bước tới 0. Còn '+c+' trừ '+a+' bước.','Hai số trái dấu, lấy độ lớn lớn trừ độ lớn nhỏ, giữ dấu của số có độ lớn lớn hơn.','−3 + 5 bằng 2.'],
@@ -41,47 +199,40 @@ else if(!early){r.level=Math.min(4,r.level+1);r.due=day+[1,3,7,14,30][r.level]}
 r.count++;
 }
 const $=id=>document.getElementById(id),app=$('app'),key='mq7-cumay-v1',letters='ABCD',day=()=>{let t=new Date();return Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/86400000};
-let S={stars:0,skills:names.map(()=>({level:0,due:null,misses:0,count:0})),run:null},rec,voice=false;
-try{S=JSON.parse(localStorage.getItem(key))||S}catch{}
-function save(){$('stars').textContent='★ '+S.stars;try{localStorage.setItem(key,JSON.stringify(S));$('storage').textContent='Tiến độ lưu trên trình duyệt này. Lịch ôn hiển thị khi mở game.'}catch{$('storage').textContent='Không thể lưu lâu dài. Hãy dùng trình duyệt cho phép lưu dữ liệu.'}}
+let S=restore(),rec,voice=false;
+function save(){$('stars').textContent='★ '+S.stars;try{localStorage.setItem(stateKey(),JSON.stringify(S));localStorage.setItem('mq.g',grade);localStorage.setItem('mq.d',level);$('storage').textContent='Tiến độ lưu riêng từng lớp trên trình duyệt này.'}catch{$('storage').textContent='Không thể lưu lâu dài. Hãy dùng trình duyệt cho phép lưu dữ liệu.'}}
 function stop(){cancelVoice();if(rec){rec.onresult=null;rec.abort();rec=null}}
-function show(x){leave();save();app.innerHTML=x;window.scrollTo(0,0);paint();voice=false}
-function start(list,test=false){S.run={list,test,k:0,score:0};play()}
-function current(){let r=S.run,i=r.list[r.k];return problem(i,r.n)}
+function show(x){leave();save();app.innerHTML=picker()+x;window.scrollTo(0,0);paint();voice=false}
+function start(list,test=false){S.run={list,test,d:level,k:0,score:0};play()}
+function current(){let r=S.run,i=r.list[r.k];return r.legacy?legacy(i,r.n):problem(i,r.n,r.answeredLevel??level)}
 function dateLabel(r){return r.due==null?'Chưa khám phá':r.due<=day()?'Đến lúc ôn':'Ôn '+new Date(r.due*86400000).toLocaleDateString('vi-VN',{timeZone:'UTC',day:'2-digit',month:'2-digit'})}
 function home(tab=0){
 let r=S.run,ready=S.skills.every(s=>s.count),due=names.map((_,i)=>i).filter(i=>S.skills[i].due!=null&&S.skills[i].due<=day()).sort((a,b)=>S.skills[b].misses-S.skills[a].misses),count=S.skills.filter(s=>s.count).length;
 let target=r?'play()':!ready?'start([0,1,2,3,4,5],true)':due.length?'start(['+due.slice(0,3)+'])':'explore()';
 let title=r?'Bay tiếp nhé!':!ready?'Quần đảo<br>trên mây':due.length?'Đến giờ ôn rồi!':'Chọn đảo yêu thích';
 let desc=r?lands[r.list[r.k]]+' · Câu '+(r.k+1)+' trong '+r.list.length+'. Cô Mây đã giữ chỗ cho em.':!ready?'Cùng Cô Mây khám phá 6 hòn đảo qua 6 câu Toán. Em cứ thong thả nhé!':due.length?due.length+' đảo đang chờ em. Mình ôn những phần dễ quên trước nhé.':'Hôm nay em đã ôn đủ. Thích thì mình luyện thêm 3 câu nhé!';
-let cta=r?'Tiếp tục':!ready?'Bắt đầu khám phá':due.length?'Ôn '+Math.min(due.length,3)+' câu':'Xem các đảo';
-let body=tab===0?'<div class="worlds">'+names.map((n,i)=>'<button class="world" onclick="visit('+i+')">'+island(i)+'<span class="flag">'+(S.skills[i].count?'✓ ':'')+lands[i]+'</span><span class="symbol">'+symbols[i]+'</span><div class="info"><div class="between"><strong>'+n+'</strong><span class="next">→</span></div><small>'+(ready?dateLabel(S.skills[i]):S.skills[i].count?'Đã khám phá':'Đảo 0'+(i+1))+'</small></div></button>').join('')+'</div>':
-tab===1?'<div class="panel"><h2>Lịch ôn của em</h2><p>'+(ready?'Em tự giải đúng '+S.skills.filter(s=>s.first).length+'/6 câu đầu vào.':'Mỗi lần đến một đảo, Cô Mây sẽ hẹn ngày ôn.')+'</p>'+names.map((n,i)=>'<div class="between" style="padding:12px 0;border-bottom:1px solid #e4e9f7"><div><b>'+n+'</b><br><small>'+dateLabel(S.skills[i])+'</small></div><button onclick="visit('+i+')">'+(ready&&!r?'Luyện 3 câu':'Xem đảo')+'</button></div>').join('')+'<small>Nếu cần gợi ý hoặc trả lời sai, em sẽ ôn lại ngày mai. Tự giải đúng khi đến hạn thì lần ôn kế tiếp cách 3, 7, 14 hoặc 30 ngày.</small></div>':
+let cta=r?'Tiếp tục':!ready?'Khảo sát 6 câu':due.length?'Ôn '+Math.min(due.length,3)+' câu':'Xem các đảo';
+let body=tab===0?'<div class="worlds">'+names.map((n,i)=>'<button class="world" onclick="visit('+i+')">'+island(i)+'<span class="flag">'+(S.skills[i].count?'✓ ':'')+lands[i]+'</span><span class="symbol">'+String(i+1).padStart(2,'0')+'</span><div class="info"><div class="between"><strong>'+n+'</strong><span class="next">→</span></div><small>'+(ready?dateLabel(S.skills[i]):S.skills[i].count?'Đã khám phá':'Đảo 0'+(i+1))+'</small></div></button>').join('')+'</div>':
+tab===1?'<div class="panel"><h2>Lịch ôn của em</h2><p>'+(ready?'Em tự giải đúng '+S.skills.filter(s=>s.first).length+'/6 chủ đề ở lần đầu.':'Mỗi lần đến một đảo, Cô Mây sẽ hẹn ngày ôn.')+'</p>'+names.map((n,i)=>'<div class="between" style="padding:12px 0;border-bottom:1px solid #e4e9f7"><div><b>'+n+'</b><br><small>'+dateLabel(S.skills[i])+'</small></div><button onclick="visit('+i+')">'+(ready&&!r?'Học và luyện':'Xem đảo')+'</button></div>').join('')+'<small>Nếu cần gợi ý hoặc trả lời sai, em sẽ ôn lại ngày mai. Tự giải đúng khi đến hạn thì lần ôn kế tiếp cách 3, 7, 14 hoặc 30 ngày.</small></div>':
 '<div class="worlds">'+[[count,1,'Nhà thám hiểm','Ghé đảo đầu tiên'],[S.stars,5,'Thợ săn sao','Thu thập 5 sao'],[count,6,'Phi công mây','Khám phá đủ 6 đảo'],[S.skills.filter(s=>s.level>=2).length,1,'Trí nhớ vàng','Đạt mức ôn 7 ngày ở 1 đảo']].map(([x,n,t,d],j)=>'<div class="award"><span class="badge '+(x<n?'pending':'')+'">'+['✦','★','✈','♛'][j]+'</span><h3>'+t+'</h3><small>'+d+'</small><div>'+(x>=n?'✓ Đã nhận':x+' / '+n)+'</div></div>').join('')+'</div>';
-show('<div class="hero">'+sky+'<div class="copy"><div class="eyebrow">TOÁN 7 · '+count+'/6 ĐẢO</div><h1>'+title+'</h1><p>'+desc+'</p><button class="go" onclick="'+target+'">'+cta+' <span>→</span></button></div></div><nav id="map">'+['Bản đồ','Lịch ôn','Huy hiệu'].map((s,i)=>'<button aria-pressed="'+(tab===i)+'" class="'+(tab===i?'selected':'')+'" onclick="home('+i+');explore()">'+s+'</button>').join('')+'</nav><div class="pop">'+body+'</div>')
+show('<div class="hero">'+sky+'<div class="copy"><div class="eyebrow">TOÁN '+grade+' · '+count+'/6 ĐẢO</div><h1>'+title+'</h1><p>'+desc+'</p><button class="go" onclick="'+target+'">'+cta+' <span>→</span></button></div></div><nav id="map">'+['Bản đồ','Lịch ôn','Huy hiệu'].map((s,i)=>'<button aria-pressed="'+(tab===i)+'" class="'+(tab===i?'selected':'')+'" onclick="home('+i+');explore()">'+s+'</button>').join('')+'</nav><div class="pop">'+body+'</div>')
 }
 function explore(){$('map').scrollIntoView({block:'start'})}
-function visit(i){
-let r=S.run,ready=S.skills.every(s=>s.count);
-if(ready&&!r)return start([i,i,i]);
-if(r&&r.list[r.k]===i)return play();
-show('<div class="school"><button onclick="home()">← Bản đồ</button><div class="sheet" style="margin-top:14px"><div class="islandArt">'+island(i)+'</div><h2>'+lands[i]+' · '+names[i]+'</h2><p>'+problem(i,0).rule+'</p><p style="margin-top:12px">'+(r?'Hoàn thành lượt đang học để chọn đảo luyện tập.':'Làm 6 câu đầu vào để mở các lượt luyện riêng.')+'</p><button class="go" onclick="'+(r?'play()':'start([0,1,2,3,4,5],true)')+'">'+(r?'Tiếp tục lượt học':'Bắt đầu 6 câu')+' →</button></div></div>')
-}
 function tutor(){return '<div id="msg" role="status"></div><details id="tutor" class="panel" ontoggle="if(!this.open){voice=false;halt()}"><summary><svg viewBox="0 0 240 220">'+owl+'</svg><div>Hỏi Cô Mây<small>Giải từng bước hoặc trò chuyện</small></div></summary><div class="row tools"><button id="step" onclick="guided()">Từng bước</button><button onclick="ask(2)">Quy tắc</button><button onclick="ask(3)">Ví dụ</button></div><div id="chat" aria-live="polite"></div><form onsubmit="event.preventDefault();send()"><button type="button" onclick="mic()">Mic</button><input id="input" aria-label="Hỏi Cô Mây" placeholder="Em chưa hiểu…" maxlength="350"><button>Gửi</button></form><div id="status"></div><div class="aihead"><span id="engine"></span><button id="load" onclick="loadAI()">Bật AI</button></div><div class="row tools"><button id="loop" onclick="loopTalk()">Trò chuyện liên tục</button><button onclick="halt();voice=false">Dừng</button></div><div id="narrator"></div><small>AI tải khoảng 650 MB, giọng trả lời khoảng 175 MB. Dùng Wi-Fi nhé. AI có thể nhầm. Trình duyệt có thể gửi âm thanh đi nhận dạng. Chế độ liên tục tự gửi từng lượt và mở lại mic sau câu trả lời. Em nhớ giữ kín thông tin riêng.</small><p><small>Giọng <a href="https://huggingface.co/letrggghieu/v-tts-onnx">V-TTS · valtecAI-team</a> (CC BY-NC 2.0), <a href="https://github.com/tronghieuit/v-tts">bộ chuyển âm V-TTS</a> (CC BY-NC 4.0), điều chỉnh nhịp và cao độ cho học tập phi thương mại.</small></p></details>'}
 function formula(t){return String(t).replace(/(\d+)\/(\d+)/g,'<span class="frac" aria-label="$1 phần $2"><span>$1</span><span>$2</span></span>')}
 function play(){
 let r=S.run,i=r.list[r.k];if(!r.order){r.n=S.skills[i].count;r.order=[0,1,2,3];for(let j=3;j>0;j--){let k=Math.floor(Math.random()*(j+1));[r.order[k],r.order[j]]=[r.order[j],r.order[k]]}}
 let q=current(),done=r.pick!=null,ok=done&&r.order[r.pick]===0;
 let answers=r.order.map((o,j)=>'<button '+(done?'disabled ':'')+'class="answer '+(done&&o===0?'yes':r.pick===j?'no':'')+'" onclick="pick('+j+')"><b>'+letters[j]+'</b>'+formula(q.options[o])+(done&&o===0?' ✓':r.pick===j?' ×':'')+'</button>').join('');
-show('<div class="school"><div class="questbar"><button onclick="home()">Ⅱ Nghỉ</button><div class="track">'+r.list.map((_,j)=>'<i class="'+(j<r.k||j===r.k&&done?'hit':j===r.k?'now':'')+'"></i>').join('')+'</div><b>'+(r.k+1)+' / '+r.list.length+'</b></div><div class="sheet" style="border-color:'+palette[i][1]+'"><small>'+lands[i]+' · '+names[i]+'</small><h1 class="question '+(q.title.length>20?'long':'')+'">'+formula(q.title)+'</h1><div class="answers">'+answers+'</div>'+(done?'<div role="status" class="response pop '+(ok?'good':'retry')+'"><b>'+(ok?'★ Chính xác! +1 sao':'Mình xem lại bước này nhé')+'</b>'+q.step+' Kết quả là '+q.answer+'.</div><button class="go" onclick="advance()">'+(r.k+1===r.list.length?'Nhận thành quả':'Câu tiếp theo')+' →</button>':'<div class="row actions"><button onclick="ask(0)">✦ Gợi ý</button><button onclick="pick(-1)">Chưa biết</button></div>')+'</div>'+tutor()+'</div>');
+show('<div class="school"><div class="questbar" id="questHere"><button onclick="home()">Ⅱ Nghỉ</button><div class="track">'+r.list.map((_,j)=>'<i class="'+(j<r.k||j===r.k&&done?'hit':j===r.k?'now':'')+'"></i>').join('')+'</div><b>'+(r.k+1)+' / '+r.list.length+'</b></div><div class="sheet" style="border-color:'+palette[i][1]+'"><small>'+lands[i]+' · '+names[i]+' · '+levels[r.answeredLevel??level]+'</small><h1 class="question '+(q.title.length>20?'long':'')+'">'+formula(q.title)+'</h1><div class="answers">'+answers+'</div>'+(done?'<div role="status" class="response pop '+(ok?'good':'retry')+'"><b>'+(ok?'★ Chính xác! +1 sao':'Mình xem lại bước này nhé')+'</b>'+formula(q.step)+' Kết quả là '+formula(q.answer)+'.</div><button class="go" onclick="advance()">'+(r.k+1===r.list.length?'Nhận thành quả':'Câu tiếp theo'+(r.answeredLevel!=null&&level!==r.answeredLevel?' · '+levels[level]:''))+' →</button>':'<div class="row actions"><button onclick="ask(0)">✦ Gợi ý</button><button onclick="pick(-1)">Chưa biết</button></div>')+'</div>'+tutor()+'</div>');
 if(!done&&r.msg)$('msg').textContent=r.msg
 }
 function advance(){let r=S.run;if(++r.k===r.list.length){S.run=null;show('<div class="award pop"><svg viewBox="0 0 240 220">'+owl+'</svg><h1>Về đích rồi!</h1><div class="prize">★ '+(r.earned||0)+' sao</div><p>Em tự giải đúng '+r.score+'/'+r.list.length+' câu. Cô Mây đã cập nhật lịch ôn.</p><button class="go" onclick="home()">Về bản đồ →</button><p><button onclick="home(2)">Xem huy hiệu</button></p></div>');return}
-S.run={list:r.list,k:r.k,score:r.score,earned:r.earned||0,test:r.test};play()}
+S.run={list:r.list,d:level,k:r.k,score:r.score,earned:r.earned||0,test:r.test};play()}
 function pick(j){
-let r=S.run;if(r.pick!=null)return;let i=r.list[r.k],s=S.skills[i],q=current(),right=r.order[j]===0,good=right&&!r.help;
+let r=S.run;if(r.pick!=null)return;let i=r.list[r.k],s=S.skills[i],q=current(),right=r.order[j]===0,good=right&&!r.help&&!r.usedHint;
 if(!s.count)s.first=good;
-schedule(s,good,day(),s.due>day());if(right){S.stars++;r.earned=(r.earned||0)+1}if(good)r.score++;r.pick=j;r.msg='Muốn nghe quy tắc? Em hãy hỏi “Vì sao?”.';r.feedback=(right?'Đúng rồi! +1 sao. ':'Cùng xem lại nhé. ')+q.step+' Đáp án là '+q.answer+'.';play()
+schedule(s,good,day(),s.due>day());if(right){S.stars++;r.earned=(r.earned||0)+1}if(good)r.score++;r.answeredLevel=level;r.pick=j;r.msg='Muốn nghe quy tắc? Em hãy hỏi “Vì sao?”.';r.feedback=(right?'Đúng rồi! +1 sao. ':'Cùng xem lại nhé. ')+q.step+' Đáp án là '+q.answer+'.';play()
 }
 function statusText(t){if($('status'))$('status').textContent=t+' '}
 function voiceWorker(){
@@ -838,7 +989,7 @@ function converse(t){
 if(busy){statusText('Chờ Cú Mây trả lời nhé.');return}
 let q=current(),r=S.run;
 if(r.pick==null)r.help=true;save();
-let context='Bạn là Cú Mây, gia sư Toán lớp 7. Chỉ trả lời bằng tiếng Việt, thân thiện, gọn 2 câu. Mỗi lượt giải thích đúng một bước rồi hỏi một câu nhỏ. Nếu em chưa hiểu, đổi ví dụ đời thường. Không yêu cầu thông tin riêng. Nếu ngoài bài học hãy nhẹ nhàng quay lại Toán. Đề: '+q.title+'. Dữ kiện chuẩn: '+q.rule+' '+q.step+' Đáp số: '+q.answer+'. '+(r.pick==null?'Chưa nói đáp số ngay.':'Em vừa chọn '+(r.pick===-1?'chưa biết':q.options[r.order[r.pick]])+'. Giúp em hiểu lời giải.');
+let context='Bạn là Cú Mây, gia sư Toán lớp '+grade+', mức '+levels[r.answeredLevel??level]+'. Chỉ trả lời bằng tiếng Việt, thân thiện, gọn 2 câu. Mỗi lượt giải thích đúng một bước rồi hỏi một câu nhỏ. Nếu em chưa hiểu, đổi ví dụ đời thường. Không yêu cầu thông tin riêng. Nếu ngoài bài học hãy nhẹ nhàng quay lại Toán. Đề: '+q.title+'. Dữ kiện chuẩn: '+q.rule+' '+q.step+' Đáp số: '+q.answer+'. '+(r.pick==null?'Chưa nói đáp số ngay.':'Em vừa chọn '+(r.pick===-1?'chưa biết':q.options[r.order[r.pick]])+'. Giúp em hiểu lời giải.');
 historyAI.push({role:'user',content:t.slice(0,350)});busy=true;paint();$('msg').textContent='Cú Mây đang nghĩ…';let id=++seq;
 worker.postMessage({id,messages:[{role:'system',content:context},...historyAI.slice(-7)]});
 clearTimeout(watch);watch=setTimeout(()=>{if(id===seq&&busy){closeAI('Máy phản hồi quá lâu · Gợi ý có sẵn');$('msg').textContent='Em thử nút Từng bước nhé.'}},120000)
