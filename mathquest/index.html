@@ -1,8 +1,8 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MathQuest 2.1 • Cú Mây</title>
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MathQuest 2.2 • Cú Mây</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#273565,#0a132b 70%);color:#f5f7ff;min-height:100vh;font:16px/1.5 system-ui,sans-serif}main{max-width:690px;margin:auto;padding:16px}header,.row{display:flex;gap:9px;align-items:center;justify-content:space-between}header{font-size:23px;letter-spacing:-1px;font-weight:900}em,b{color:#86eed2;font-style:normal}#stars{font-size:16px;color:#ffdb84;background:#263858;border-radius:25px;padding:7px 16px}article,.panel{border:1px solid #38496e;background:#142342;border-radius:22px;padding:18px;margin:14px 0}article{background:linear-gradient(135deg,#423984,#145169);position:relative;overflow:hidden;padding:22px}svg{display:block;width:100%;max-height:210px}h1,h2,p{margin:8px 0}h1{font-size:clamp(25px,6vw,34px);line-height:1.2}h2{font-size:20px}p,small{color:#c5d4ef}small{font-size:13px}button,input{font:inherit;border:1px solid #485e88;background:#24395c;color:white;border-radius:14px;padding:12px;min-height:46px;cursor:pointer;font-weight:650}button:hover{filter:brightness(1.15)}button:disabled{opacity:.7;cursor:default}.go{background:#87efd1;color:#103649;border:0;width:100%;margin-top:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.grid button{text-align:left;font-size:21px}.grid b{font-size:14px;margin-right:12px}.grid .yes{background:#10634e;opacity:1}.grid .no{background:#774338}.tag{font-size:12px;letter-spacing:1.5px;color:#9df3e4;font-weight:800}.talk{background:#23395c;padding:14px;border-radius:16px;margin:12px 0}.bar{height:8px;border-radius:5px;background:#354770;overflow:hidden;margin:14px 0}.bar div{height:100%;background:#72ebca}input{width:0;flex:1;background:#0d1c38;font-weight:400}form{display:flex;gap:6px;margin:10px 0}.topic{border-top:1px solid #33496b;padding:13px 0}.topic button{font-size:14px}.center{text-align:center}details{margin:15px 0;color:#c5d4ef;font-size:14px}summary{cursor:pointer}.small{font-size:14px}.owl{animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){.owl{animation:none}}
 @media(max-width:430px){.panel{padding:12px}.row button{font-size:13px;padding:9px}.grid button{padding:11px}.row{gap:5px}article{padding:15px}}.aihead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 5px}#engine{color:#89f3d6;font-weight:700}#load{background:#84eaca;color:#15314a;white-space:nowrap}#chat{max-height:230px;overflow:auto;overflow-wrap:anywhere;margin:12px 0}#chat div{background:#24416a;padding:11px;border-radius:14px;margin:6px 0;white-space:pre-wrap}#chat div:nth-child(even){background:#155052}#loop{flex:1}#loop:disabled{opacity:.5}#status{display:block;color:#ffe188}</style>
-<main><header><span>Math<em>Quest</em> <small>2.1</small></span><span id="stars"></span></header><section id="app"></section><small id="storage"></small></main>
+<main><header><span>Math<em>Quest</em> <small>2.2</small></span><span id="stars"></span></header><section id="app"></section><small id="storage"></small></main>
 <script>
 const art='<svg viewBox="0 0 480 200" aria-label="Cú Mây trên đỉnh núi"><circle cx="240" cy="93" r="91" fill="#ffe4a0" opacity=".15"/><circle cx="240" cy="93" r="77" fill="#ffe4a0"/><path d="M0 167L81 90 140 143 190 112 320 150 392 78 480 158V200H0" fill="#244474"/><path d="M0 180L100 138 209 186 345 145 480 186V200H0" fill="#132952"/><g fill="#fff0a0" font-size="22"><text x="65" y="56">✦</text><text x="357" y="44">✧</text><text x="120" y="96">✧</text><text x="425" y="86">✦</text></g><g class="owl"><ellipse cx="240" cy="179" rx="78" ry="10" fill="#0b1936"/><ellipse cx="240" cy="129" rx="53" ry="51" fill="#c66839"/><ellipse cx="240" cy="133" rx="37" ry="45" fill="#fff0ba"/><path d="M188 71L183 39 216 54Q240 48 264 54L297 39 292 71Q310 128 240 129Q170 128 188 71" fill="#ef993c"/><g fill="#fff6de"><circle cx="216" cy="88" r="26"/><circle cx="264" cy="88" r="26"/></g><g fill="#162544"><circle cx="218" cy="88" r="16"/><circle cx="262" cy="88" r="16"/></g><g fill="white"><circle cx="223" cy="82" r="5"/><circle cx="267" cy="82" r="5"/></g><path d="M231 100L240 112 249 100Z" fill="#ed763b"/><path d="M199 120Q240 141 281 120L275 135 285 158 268 161 260 139Q230 147 204 134Z" fill="#38cfb5"/><path d="M170 37L240 12 310 37 240 61Z" fill="#243563" stroke="#85aafa" stroke-width="3"/><path d="M300 40V72" stroke="#ffcf65" stroke-width="4"/></g></svg>';
 const names=['Số có dấu','Cộng phân số','Tìm x','Lũy thừa','Tỉ lệ thuận','Góc tam giác'];
@@ -41,7 +41,7 @@ function current(){let r=S.run,i=r.list[r.k];return problem(i,r.n)}
 function play(){
 let r=S.run,i=r.list[r.k];if(!r.order){r.n=S.skills[i].count;r.order=[0,1,2,3];for(let j=3;j>0;j--){let k=Math.floor(Math.random()*(j+1));[r.order[k],r.order[j]]=[r.order[j],r.order[k]]}}
 let q=current(),done=r.pick!=null;
-show('<div class="panel"><div class="row"><b>'+(r.test?'Khám phá':'Luyện tập')+' · '+(r.k+1)+'/'+r.list.length+'</b><button onclick="home()">Tạm nghỉ</button></div><div class="bar"><div style="width:'+100*(r.k+Number(done))/r.list.length+'%"></div></div><div class="tag">'+names[i].toUpperCase()+'</div><h2 style="font-size:25px">'+q.title+'</h2><div class="grid">'+r.order.map((o,j)=>'<button '+(done?'disabled class="'+(o===0?'yes':r.pick===j?'no':'')+'"':'')+' onclick="pick('+j+')"><b>'+letters[j]+'</b>'+q.options[o]+'</button>').join('')+'</div>'+(done?'<div class="talk">'+r.feedback+'</div><button class="go" onclick="advance()">'+(r.k+1===r.list.length?'Xem kết quả':'Câu tiếp theo →')+'</button>':'<div class="row"><button onclick="ask(0)">💡 Gợi ý</button><button onclick="pick(-1)">Chưa biết</button></div>')+'</div><div class="panel"><div class="row"><b>🦉 Cú Mây</b><button class="small" onclick="readQ()">▶ Nghe đề</button><button class="small" onclick="halt();voice=false">Dừng</button></div><details id="voiceSettings"><summary id="voiceLabel">Giọng đọc tiếng Việt</summary><p>Ưu tiên giọng nữ, tốc độ chậm và âm trầm. Nếu giọng chưa phù hợp, em có thể chọn lại và nghe thử.</p><select style="width:100%;font:inherit;padding:10px;border-radius:10px;margin-bottom:8px" aria-label="Giọng đọc tiếng Việt" id="voiceMenu" onchange="chooseVoice(this.value)"></select><button onclick="previewVoice()">♪ Nghe thử</button></details><div class="aihead"><small id="engine"></small><button id="load" onclick="loadAI()">Bật AI</button></div><small>Lần đầu tải khoảng 650 MB qua Wi-Fi. Hội thoại AI chạy trên máy, có thể trả lời sai.</small><div id="chat" aria-live="polite"></div><div class="row"><button id="loop" onclick="loopTalk()">🎙 Trò chuyện liên tục</button><button id="step" onclick="guided()">Từng bước</button></div><div class="talk" id="msg" aria-live="polite">'+(r.msg||'Em có thể hỏi “Làm thế nào?”, “Vì sao?” hoặc “Cho ví dụ”.')+'</div><form onsubmit="event.preventDefault();send()"><button type="button" onclick="mic()">🎙 Mic</button><input id="input" placeholder="Hỏi Cú Mây…" maxlength="350" aria-label="Nhập câu hỏi"><button>Gửi</button></form><small id="status"></small><small>Mic đơn cho phép sửa trước khi gửi. Trò chuyện liên tục tự gửi sau mỗi lượt nói và bật lại mic sau lời đáp. Bấm Dừng để kết thúc. Trình duyệt có thể gửi âm thanh đi nhận dạng. Không nói thông tin riêng.<details><summary>Cách học với Cú Mây</summary>Hỏi về bài đang học bằng lời của em. AI nhớ vài lượt gần nhất trong câu này. Khi đổi câu, hội thoại được xóa. Chọn đáp án bằng cách chạm. Dùng gợi ý hoặc hỏi AI sẽ đưa bài vào lịch ôn ngày mai.</details></div>');
+show('<div class="panel"><div class="row"><b>'+(r.test?'Khám phá':'Luyện tập')+' · '+(r.k+1)+'/'+r.list.length+'</b><button onclick="home()">Tạm nghỉ</button></div><div class="bar"><div style="width:'+100*(r.k+Number(done))/r.list.length+'%"></div></div><div class="tag">'+names[i].toUpperCase()+'</div><h2 style="font-size:25px">'+q.title+'</h2><div class="grid">'+r.order.map((o,j)=>'<button '+(done?'disabled class="'+(o===0?'yes':r.pick===j?'no':'')+'"':'')+' onclick="pick('+j+')"><b>'+letters[j]+'</b>'+q.options[o]+'</button>').join('')+'</div>'+(done?'<div class="talk">'+r.feedback+'</div><button class="go" onclick="advance()">'+(r.k+1===r.list.length?'Xem kết quả':'Câu tiếp theo →')+'</button>':'<div class="row"><button onclick="ask(0)">💡 Gợi ý</button><button onclick="pick(-1)">Chưa biết</button></div>')+'</div><div class="panel"><div class="row"><b>🦉 Cú Mây</b><button class="small" onclick="readQ()">▶ Nghe đề</button><button class="small" onclick="halt();voice=false">Dừng</button></div><details id="voiceSettings"><summary id="voiceLabel">Giọng Cô Mây</summary><select id="voiceMenu" aria-label="Chọn giọng Cô Mây" onchange="chooseVoice(this.value)" style="width:100%;padding:12px;font:inherit;border-radius:12px;margin:10px 0"><option value="0">Nữ miền Bắc · Trầm ấm</option><option value="1">Nữ miền Nam · Dịu dàng</option></select><button onclick="previewVoice()">♪ Nghe thử</button><p>Giọng được tạo ngay trong trình duyệt. Bấm Dừng để ngắt lời đọc.</p><small>Giọng <a style="color:#92e6dc" href="https://huggingface.co/letrggghieu/v-tts-onnx">V-TTS · valtecAI-team</a> (CC BY-NC 2.0), bộ chuyển âm <a style="color:#92e6dc" href="https://github.com/tronghieuit/v-tts">V-TTS</a> (CC BY-NC 4.0). Đã điều chỉnh nhịp và cao độ cho học tập phi thương mại.</small></details><small>Giọng riêng · Tải khoảng 175 MB lần đầu, nên dùng Wi-Fi. Không cần bật AI.</small><div role="status" id="narrator" style="color:#ffd981"></div><div class="aihead"><small id="engine"></small><button id="load" onclick="loadAI()">Bật AI</button></div><small>Lần đầu tải khoảng 650 MB qua Wi-Fi. Hội thoại AI chạy trên máy, có thể trả lời sai.</small><div id="chat" aria-live="polite"></div><div class="row"><button id="loop" onclick="loopTalk()">🎙 Trò chuyện liên tục</button><button id="step" onclick="guided()">Từng bước</button></div><div class="talk" id="msg" aria-live="polite">'+(r.msg||'Em có thể hỏi “Làm thế nào?”, “Vì sao?” hoặc “Cho ví dụ”.')+'</div><form onsubmit="event.preventDefault();send()"><button type="button" onclick="mic()">🎙 Mic</button><input id="input" placeholder="Hỏi Cú Mây…" maxlength="350" aria-label="Nhập câu hỏi"><button>Gửi</button></form><small id="status"></small><small>Mic đơn cho phép sửa trước khi gửi. Trò chuyện liên tục tự gửi sau mỗi lượt nói và bật lại mic sau lời đáp. Bấm Dừng để kết thúc. Trình duyệt có thể gửi âm thanh đi nhận dạng. Không nói thông tin riêng.<details><summary>Cách học với Cú Mây</summary>Hỏi về bài đang học bằng lời của em. AI nhớ vài lượt gần nhất trong câu này. Khi đổi câu, hội thoại được xóa. Chọn đáp án bằng cách chạm. Dùng gợi ý hoặc hỏi AI sẽ đưa bài vào lịch ôn ngày mai.</details></div>');
 if(voice){if(done)speak(r.feedback);else readQ()}
 }
 function pick(j){
@@ -52,55 +52,688 @@ schedule(s,good,day(),s.due>day());if(right)S.stars++;if(good)r.score++;r.pick=j
 function advance(){let r=S.run;if(++r.k===r.list.length){S.run=null;show('<article class="center">'+art+'<h1>Hoàn thành rồi!</h1><p>Em tự giải đúng '+r.score+'/'+r.list.length+' câu mà không cần gợi ý.</p><p>Cú Mây đã cập nhật lịch ôn cho em.</p><button class="go" onclick="home()">Xem lịch ôn →</button></article>');return}
 S.run={list:r.list,k:r.k,score:r.score,test:r.test};play()}
 function statusText(t){if($('status'))$('status').textContent=t+' '}
-const synth=window.speechSynthesis,voiceKey='mathquest.vi.voice';
-let preferred='',speechId=0,retryVoice,activeUtterance;
-try{preferred=localStorage.getItem(voiceKey)||''}catch{}
-const viId=v=>v.voiceURI||v.name;
-function rankVoice(v){
-let n=v.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-if(/nam\s*minh|\bmale\b|giong nam/.test(n))return -10;
-return (/hoai\s*my|\blinh\b|\ban\b|\bfemale\b|giong nu/.test(n)?20:0)+(/premium|enhanced|natural|neural/.test(n)?2:0)
+function voiceWorker(){
+// G2P from https://github.com/tronghieuit/v-tts/blob/dev/deployments/web/vietnamese_g2p.js
+// Wrapped inside a Worker for MathQuest. Noncommercial education.
+/*
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2024 V-TTS
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format
+- Adapt: remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution: You must give appropriate credit, provide a link to the license, 
+  and indicate if changes were made.
+- NonCommercial: You may not use the material for commercial purposes.
+
+No additional restrictions: You may not apply legal terms or technological measures 
+that legally restrict others from doing anything the license permits.
+
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+*/
+/**
+ * Vietnamese Grapheme-to-Phoneme (G2P) Converter for Browser
+ * Ported from viphoneme library (https://github.com/v-nhandt21/Viphoneme)
+ * 
+ * This implements the full Vietnamese phonemizer logic including:
+ * - Onset detection (trigraphs like 'ngh', digraphs like 'ng', 'nh', 'ch')
+ * - Nucleus (vowel) conversion with diphthongs
+ * - Coda (final consonant) handling
+ * - Tone extraction from diacritics
+ * - Onglides, offglides combinations
+ */
+
+// ============================================================
+// PHONEME MAPPINGS (from viphoneme T2IPA.py - Cus_* dictionaries)
+// ============================================================
+
+// Onset consonants
+const Cus_onsets = {
+    'b': 'b', 't': 't', 'th': 'tʰ', 'đ': 'd', 'ch': 'c',
+    'kh': 'x', 'g': 'ɣ', 'l': 'l', 'm': 'm', 'n': 'n',
+    'ngh': 'ŋ', 'nh': 'ɲ', 'ng': 'ŋ', 'ph': 'f', 'v': 'v',
+    'x': 's', 'd': 'z', 'h': 'h', 'p': 'p', 'qu': 'kw',
+    'gi': 'j', 'tr': 'ʈ', 'k': 'k', 'c': 'k', 'gh': 'ɣ',
+    'r': 'ʐ', 's': 'ʂ'
+};
+
+// Nuclei (vowels and diphthongs)
+const Cus_nuclei = {
+    // Single vowels
+    'a': 'a', 'á': 'a', 'à': 'a', 'ả': 'a', 'ã': 'a', 'ạ': 'a',
+    'â': 'ɤ̆', 'ấ': 'ɤ̆', 'ầ': 'ɤ̆', 'ẩ': 'ɤ̆', 'ẫ': 'ɤ̆', 'ậ': 'ɤ̆',
+    'ă': 'ă', 'ắ': 'ă', 'ằ': 'ă', 'ẳ': 'ă', 'ẵ': 'ă', 'ặ': 'ă',
+    'e': 'ɛ', 'é': 'ɛ', 'è': 'ɛ', 'ẻ': 'ɛ', 'ẽ': 'ɛ', 'ẹ': 'ɛ',
+    'ê': 'e', 'ế': 'e', 'ề': 'e', 'ể': 'e', 'ễ': 'e', 'ệ': 'e',
+    'i': 'i', 'í': 'i', 'ì': 'i', 'ỉ': 'i', 'ĩ': 'i', 'ị': 'i',
+    'o': 'ɔ', 'ó': 'ɔ', 'ò': 'ɔ', 'ỏ': 'ɔ', 'õ': 'ɔ', 'ọ': 'ɔ',
+    'ô': 'o', 'ố': 'o', 'ồ': 'o', 'ổ': 'o', 'ỗ': 'o', 'ộ': 'o',
+    'ơ': 'ɤ', 'ớ': 'ɤ', 'ờ': 'ɤ', 'ở': 'ɤ', 'ỡ': 'ɤ', 'ợ': 'ɤ',
+    'u': 'u', 'ú': 'u', 'ù': 'u', 'ủ': 'u', 'ũ': 'u', 'ụ': 'u',
+    'ư': 'ɯ', 'ứ': 'ɯ', 'ừ': 'ɯ', 'ử': 'ɯ', 'ữ': 'ɯ', 'ự': 'ɯ',
+    'y': 'i', 'ý': 'i', 'ỳ': 'i', 'ỷ': 'i', 'ỹ': 'i', 'ỵ': 'i',
+
+    // Diphthongs
+    'eo': 'eo', 'éo': 'eo', 'èo': 'eo', 'ẻo': 'eo', 'ẽo': 'eo', 'ẹo': 'eo',
+    'êu': 'ɛu', 'ếu': 'ɛu', 'ều': 'ɛu', 'ểu': 'ɛu', 'ễu': 'ɛu', 'ệu': 'ɛu',
+    'ia': 'iə', 'ía': 'iə', 'ìa': 'iə', 'ỉa': 'iə', 'ĩa': 'iə', 'ịa': 'iə',
+    'iá': 'iə', 'ià': 'iə', 'iả': 'iə', 'iã': 'iə', 'iạ': 'iə',
+    'iê': 'iə', 'iế': 'iə', 'iề': 'iə', 'iể': 'iə', 'iễ': 'iə', 'iệ': 'iə',
+    'oo': 'ɔ', 'óo': 'ɔ', 'òo': 'ɔ', 'ỏo': 'ɔ', 'õo': 'ɔ', 'ọo': 'ɔ',
+    'oó': 'ɔ', 'oò': 'ɔ', 'oỏ': 'ɔ', 'oõ': 'ɔ', 'oọ': 'ɔ',
+    'ua': 'uə', 'úa': 'uə', 'ùa': 'uə', 'ủa': 'uə', 'ũa': 'uə', 'ụa': 'uə',
+    'uô': 'uə', 'uố': 'uə', 'uồ': 'uə', 'uổ': 'uə', 'uỗ': 'uə', 'uộ': 'uə',
+    'ưa': 'ɯə', 'ứa': 'ɯə', 'ừa': 'ɯə', 'ửa': 'ɯə', 'ữa': 'ɯə', 'ựa': 'ɯə',
+    'ươ': 'ɯə', 'ướ': 'ɯə', 'ườ': 'ɯə', 'ưở': 'ɯə', 'ưỡ': 'ɯə', 'ượ': 'ɯə',
+    'yê': 'iɛ', 'yế': 'iɛ', 'yề': 'iɛ', 'yể': 'iɛ', 'yễ': 'iɛ', 'yệ': 'iɛ',
+    'uơ': 'uə', 'uở': 'uə', 'uờ': 'uə', 'uỡ': 'uə', 'uợ': 'uə',
+};
+
+// Offglides
+const Cus_offglides = {
+    'ai': 'aj', 'ái': 'aj', 'ài': 'aj', 'ải': 'aj', 'ãi': 'aj', 'ại': 'aj',
+    'ay': 'ăj', 'áy': 'ăj', 'ày': 'ăj', 'ảy': 'ăj', 'ãy': 'ăj', 'ạy': 'ăj',
+    'ao': 'aw', 'áo': 'aw', 'ào': 'aw', 'ảo': 'aw', 'ão': 'aw', 'ạo': 'aw',
+    'au': 'ăw', 'áu': 'ăw', 'àu': 'ăw', 'ảu': 'ăw', 'ãu': 'ăw', 'ạu': 'ăw',
+    'ây': 'ɤ̆j', 'ấy': 'ɤ̆j', 'ầy': 'ɤ̆j', 'ẩy': 'ɤ̆j', 'ẫy': 'ɤ̆j', 'ậy': 'ɤ̆j',
+    'âu': 'ɤ̆w', 'ấu': 'ɤ̆w', 'ầu': 'ɤ̆w', 'ẩu': 'ɤ̆w', 'ẫu': 'ɤ̆w', 'ậu': 'ɤ̆w',
+    'eo': 'ew', 'éo': 'ew', 'èo': 'ew', 'ẻo': 'ew', 'ẽo': 'ew', 'ẹo': 'ew',
+    'iu': 'iw', 'íu': 'iw', 'ìu': 'iw', 'ỉu': 'iw', 'ĩu': 'iw', 'ịu': 'iw',
+    'oi': 'ɔj', 'ói': 'ɔj', 'òi': 'ɔj', 'ỏi': 'ɔj', 'õi': 'ɔj', 'ọi': 'ɔj',
+    'ôi': 'oj', 'ối': 'oj', 'ồi': 'oj', 'ổi': 'oj', 'ỗi': 'oj', 'ội': 'oj',
+    'ui': 'uj', 'úi': 'uj', 'ùi': 'uj', 'ủi': 'uj', 'ũi': 'uj', 'ụi': 'uj',
+    'uy': 'ʷi', 'úy': 'uj', 'ùy': 'uj', 'ủy': 'uj', 'ũy': 'uj', 'ụy': 'uj',
+    'uý': 'ʷi', 'uỳ': 'ʷi', 'uỷ': 'ʷi', 'uỹ': 'ʷi', 'uỵ': 'ʷi',
+    'ơi': 'ɤj', 'ới': 'ɤj', 'ời': 'ɤj', 'ởi': 'ɤj', 'ỡi': 'ɤj', 'ợi': 'ɤj',
+    'ưi': 'ɯj', 'ứi': 'ɯj', 'ừi': 'ɯj', 'ửi': 'ɯj', 'ữi': 'ɯj', 'ựi': 'ɯj',
+    'ưu': 'ɯw', 'ứu': 'ɯw', 'ừu': 'ɯw', 'ửu': 'ɯw', 'ữu': 'ɯw', 'ựu': 'ɯw',
+
+    // Triphthongs
+    'iêu': 'iəw', 'iếu': 'iəw', 'iều': 'iəw', 'iểu': 'iəw', 'iễu': 'iəw', 'iệu': 'iəw',
+    'yêu': 'iəw', 'yếu': 'iəw', 'yều': 'iəw', 'yểu': 'iəw', 'yễu': 'iəw', 'yệu': 'iəw',
+    'uôi': 'uəj', 'uối': 'uəj', 'uồi': 'uəj', 'uổi': 'uəj', 'uỗi': 'uəj', 'uội': 'uəj',
+    'ươi': 'ɯəj', 'ưới': 'ɯəj', 'ười': 'ɯəj', 'ưởi': 'ɯəj', 'ưỡi': 'ɯəj', 'ượi': 'ɯəj',
+    'ươu': 'ɯəw', 'ướu': 'ɯəw', 'ườu': 'ɯəw', 'ưởu': 'ɯəw', 'ưỡu': 'ɯəw', 'ượu': 'ɯəw',
+};
+
+// Onglides (labialized consonants)
+const Cus_onglides = {
+    'oa': 'ʷa', 'oá': 'ʷa', 'oà': 'ʷa', 'oả': 'ʷa', 'oã': 'ʷa', 'oạ': 'ʷa',
+    'óa': 'ʷa', 'òa': 'ʷa', 'ỏa': 'ʷa', 'õa': 'ʷa', 'ọa': 'ʷa',
+    'oă': 'ʷă', 'oắ': 'ʷă', 'oằ': 'ʷă', 'oẳ': 'ʷă', 'oẵ': 'ʷă', 'oặ': 'ʷă',
+    'oe': 'ʷɛ', 'oé': 'ʷɛ', 'oè': 'ʷɛ', 'oẻ': 'ʷɛ', 'oẽ': 'ʷɛ', 'oẹ': 'ʷɛ',
+    'óe': 'ʷɛ', 'òe': 'ʷɛ', 'ỏe': 'ʷɛ', 'õe': 'ʷɛ', 'ọe': 'ʷɛ',
+    'ua': 'ʷa', 'uá': 'ʷa', 'uà': 'ʷa', 'uả': 'ʷa', 'uã': 'ʷa', 'uạ': 'ʷa',
+    'uă': 'ʷă', 'uắ': 'ʷă', 'uằ': 'ʷă', 'uẳ': 'ʷă', 'uẵ': 'ʷă', 'uặ': 'ʷă',
+    'uâ': 'ʷɤ̆', 'uấ': 'ʷɤ̆', 'uầ': 'ʷɤ̆', 'uẩ': 'ʷɤ̆', 'uẫ': 'ʷɤ̆', 'uậ': 'ʷɤ̆',
+    'ue': 'ʷɛ', 'ué': 'ʷɛ', 'uè': 'ʷɛ', 'uẻ': 'ʷɛ', 'uẽ': 'ʷɛ', 'uẹ': 'ʷɛ',
+    'uê': 'ʷe', 'uế': 'ʷe', 'uề': 'ʷe', 'uể': 'ʷe', 'uễ': 'ʷe', 'uệ': 'ʷe',
+    'uơ': 'ʷɤ', 'uớ': 'ʷɤ', 'uờ': 'ʷɤ', 'uở': 'ʷɤ', 'uỡ': 'ʷɤ', 'uợ': 'ʷɤ',
+    'uy': 'ʷi', 'uý': 'ʷi', 'uỳ': 'ʷi', 'uỷ': 'ʷi', 'uỹ': 'ʷi', 'uỵ': 'ʷi',
+    'uya': 'ʷiə', 'uyá': 'ʷiə', 'uyà': 'ʷiə', 'uyả': 'ʷiə', 'uyã': 'ʷiə', 'uyạ': 'ʷiə',
+    'uyê': 'ʷiə', 'uyế': 'ʷiə', 'uyề': 'ʷiə', 'uyể': 'ʷiə', 'uyễ': 'ʷiə', 'uyệ': 'ʷiə',
+    // uớ needs special handling - it's w + ʷɔ (labialized)
+    'uớ': 'ʷɔ', 'uờ': 'ʷɔ', 'uở': 'ʷɔ', 'uỡ': 'ʷɔ', 'uợ': 'ʷɔ',
+};
+
+// Onoff glides
+const Cus_onoffglides = {
+    'oai': 'aj', 'oái': 'aj', 'oài': 'aj', 'oải': 'aj', 'oãi': 'aj', 'oại': 'aj',
+    'oay': 'ăj', 'oáy': 'ăj', 'oày': 'ăj', 'oảy': 'ăj', 'oãy': 'ăj', 'oạy': 'ăj',
+    'oao': 'aw', 'oáo': 'aw', 'oào': 'aw', 'oảo': 'aw', 'oão': 'aw', 'oạo': 'aw',
+    'oeo': 'ew', 'oéo': 'ew', 'oèo': 'ew', 'oẻo': 'ew', 'oẽo': 'ew', 'oẹo': 'ew',
+    'uai': 'aj', 'uái': 'aj', 'uài': 'aj', 'uải': 'aj', 'uãi': 'aj', 'uại': 'aj',
+    'uay': 'ăj', 'uáy': 'ăj', 'uày': 'ăj', 'uảy': 'ăj', 'uãy': 'ăj', 'uạy': 'ăj',
+    'uây': 'ɤ̆j', 'uấy': 'ɤ̆j', 'uầy': 'ɤ̆j', 'uẩy': 'ɤ̆j', 'uẫy': 'ɤ̆j', 'uậy': 'ɤ̆j',
+};
+
+// Coda consonants
+const Cus_codas = {
+    'p': 'p', 't': 't', 'c': 'k', 'm': 'm', 'n': 'n', 'ng': 'ŋ', 'nh': 'ɲ', 'ch': 'tʃ'
+};
+
+// Tone markers (diacritics to tone numbers)
+const Cus_tones_p = {
+    'á': 5, 'à': 2, 'ả': 4, 'ã': 3, 'ạ': 6,
+    'ấ': 5, 'ầ': 2, 'ẩ': 4, 'ẫ': 3, 'ậ': 6,
+    'ắ': 5, 'ằ': 2, 'ẳ': 4, 'ẵ': 3, 'ặ': 6,
+    'é': 5, 'è': 2, 'ẻ': 4, 'ẽ': 3, 'ẹ': 6,
+    'ế': 5, 'ề': 2, 'ể': 4, 'ễ': 3, 'ệ': 6,
+    'í': 5, 'ì': 2, 'ỉ': 4, 'ĩ': 3, 'ị': 6,
+    'ó': 5, 'ò': 2, 'ỏ': 4, 'õ': 3, 'ọ': 6,
+    'ố': 5, 'ồ': 2, 'ổ': 4, 'ỗ': 3, 'ộ': 6,
+    'ớ': 5, 'ờ': 2, 'ở': 4, 'ỡ': 3, 'ợ': 6,
+    'ú': 5, 'ù': 2, 'ủ': 4, 'ũ': 3, 'ụ': 6,
+    'ứ': 5, 'ừ': 2, 'ử': 4, 'ữ': 3, 'ự': 6,
+    'ý': 5, 'ỳ': 2, 'ỷ': 4, 'ỹ': 3, 'ỵ': 6,
+};
+
+// Special cases
+const Cus_gi = {
+    'gi': 'zi', 'gí': 'zi', 'gì': 'zi', 'gỉ': 'zi', 'gĩ': 'zi', 'gị': 'zi',
+};
+// Extended gi patterns - full word matches
+const Cus_gi_extended = {
+    'giáng': 'jaŋ', 'giàng': 'jaŋ', 'giảng': 'jaŋ', 'giãng': 'jaŋ', 'giạng': 'jaŋ',
+    'giá': 'ja', 'già': 'ja', 'giả': 'ja', 'giã': 'ja', 'giạ': 'ja',
+};
+const Cus_qu = {
+    'quy': 'kwi', 'qúy': 'kwi', 'qùy': 'kwi', 'qủy': 'kwi', 'qũy': 'kwi', 'qụy': 'kwi'
+};
+
+// ============================================================
+// CORE FUNCTIONS
+// ============================================================
+
+/**
+ * Transcribe a Vietnamese word to IPA with tone
+ * @param {string} word - Vietnamese word
+ * @returns {object} - {ons, nuc, cod, ton}
+ */
+function trans(word) {
+    word = word.toLowerCase();
+
+    let ons = '';
+    let nuc = '';
+    let cod = '';
+    let ton = 1; // default tone (ngang)
+    let oOffset = 0;
+    let cOffset = 0;
+    const l = word.length;
+
+    if (l === 0) return { ons, nuc, cod, ton };
+
+    // Detect onset
+    if (word.substring(0, 3) in Cus_onsets) {
+        ons = Cus_onsets[word.substring(0, 3)];
+        oOffset = 3;
+    } else if (word.substring(0, 2) in Cus_onsets) {
+        ons = Cus_onsets[word.substring(0, 2)];
+        oOffset = 2;
+    } else if (word[0] in Cus_onsets) {
+        ons = Cus_onsets[word[0]];
+        oOffset = 1;
+    }
+
+    // Detect coda
+    if (word.substring(l - 2) in Cus_codas) {
+        cod = Cus_codas[word.substring(l - 2)];
+        cOffset = 2;
+    } else if (word[l - 1] in Cus_codas) {
+        cod = Cus_codas[word[l - 1]];
+        cOffset = 1;
+    }
+
+    // Get nucleus
+    let nucl = word.substring(oOffset, l - cOffset);
+
+    // Handle special 'gi' case based on Python viphoneme analysis:
+    // - 'gi' standalone → 'z' onset (Cus_gi handles this)
+    // - 'gì', 'gí', 'gĩ', 'gị' standalone → 'ɣ' onset (handled by Cus_onsets 'g')
+    // - 'gim', 'gít', 'gìn', 'gín', 'gĩn', 'gịn' (3 chars, gi+coda, i NOT ỉ) → 'z' onset
+    // - 'gỉm', 'gỉt', 'gỉn' (g + ỉ + coda) → 'ɣ' onset (ỉ tone breaks special case)
+    // - 'giểm', 'giám' (gi + other vowel + coda) → 'j' onset (via Cus_onsets 'gi')
+    const iVariantsExceptHoi = 'iíìĩị'; // All i variants except ỉ (tone hỏi)
+    if (word[0] === 'g' && word.length === 3 && iVariantsExceptHoi.includes(word[1]) && cod) {
+        // gi + coda (exactly 3 chars) like 'gim', 'gít', 'gịn' → z + i + coda
+        nucl = 'i';
+        ons = 'z';
+    }
+
+    // Try to match nucleus
+    if (nucl in Cus_nuclei) {
+        nuc = Cus_nuclei[nucl];
+    } else if (nucl in Cus_onglides && ons !== 'kw') {
+        nuc = Cus_onglides[nucl];
+        if (ons) {
+            ons = ons + 'w';
+        } else {
+            ons = 'w';
+        }
+    } else if (nucl in Cus_onglides && ons === 'kw') {
+        nuc = Cus_onglides[nucl];
+    } else if (nucl in Cus_onoffglides) {
+        const glide = Cus_onoffglides[nucl];
+        cod = glide[glide.length - 1];
+        nuc = glide.substring(0, glide.length - 1);
+        if (ons !== 'kw') {
+            if (ons) {
+                ons = ons + 'w';
+            } else {
+                ons = 'w';
+            }
+        }
+    } else if (nucl in Cus_offglides) {
+        const glide = Cus_offglides[nucl];
+        cod = glide[glide.length - 1];
+        nuc = glide.substring(0, glide.length - 1);
+    } else if (word in Cus_gi) {
+        ons = Cus_gi[word][0];
+        nuc = Cus_gi[word][1];
+    } else if (word in Cus_qu) {
+        const qu = Cus_qu[word];
+        ons = qu.substring(0, qu.length - 1);
+        nuc = qu[qu.length - 1];
+    } else {
+        // Non-Vietnamese word, return as-is
+        return { ons: '', nuc: word, cod: '', ton: 1, isOOV: true };
+    }
+
+    // Extract tone from word
+    for (let i = 0; i < l; i++) {
+        if (word[i] in Cus_tones_p) {
+            ton = Cus_tones_p[word[i]];
+            break;
+        }
+    }
+
+    // Velar Fronting (Northern dialect)
+    // When coda is 'nh' (ɲ) and nucleus is 'a', change nucleus to 'ɛ'
+    if (nuc === 'a' && cod === 'ɲ') {
+        nuc = 'ɛ';
+    }
+    // When coda is 'ch' (from 'ach') and nucleus is 'a', change to 'ɛ' (for 'ch' ending)
+    if (nuc === 'a' && cod === 'k' && cOffset === 2) {
+        nuc = 'ɛ';
+    }
+
+    // Labialized allophony
+    if (nuc in { 'u': 1, 'o': 1, 'ɔ': 1 }) {
+        if (cod === 'ŋ') cod = 'ŋ͡m';
+        if (cod === 'k') cod = 'k͡p';
+    }
+
+    return { ons, nuc, cod, ton };
 }
-function vietnamese(){
-return (synth?.getVoices()||[]).filter(v=>/^vi(?:[-_]|$)/i.test(v.lang.trim())).sort((a,b)=>rankVoice(b)-rankVoice(a))
+
+/**
+ * Convert a word to IPA string
+ * @param {string} word 
+ * @returns {string} IPA representation with tone
+ */
+function wordToIPA(word) {
+    const { ons, nuc, cod, ton, isOOV } = trans(word);
+    if (isOOV) {
+        return '[' + word + ']';
+    }
+    return [ons, nuc, cod].filter(x => x).join('') + ton;
 }
-function selectedVoice(list){return list.find(v=>viId(v)===preferred)||list.find(v=>rankVoice(v)>=0)}
+
+
+/**
+ * Tokenize an IPA string into symbol IDs
+ * Handles multi-character IPA symbols and diacritics
+ * @param {string} ipa - IPA string to tokenize
+ * @param {object} symbolToId - Symbol to ID mapping
+ * @returns {number[]} - Array of symbol IDs
+ */
+function tokenizeIPA(ipa, symbolToId) {
+    const tokens = [];
+    let i = 0;
+
+    while (i < ipa.length) {
+        let matched = false;
+
+        // Try matching longest possible substring first (up to 4 chars for symbols like 'ŋ͡m')
+        for (let len = Math.min(4, ipa.length - i); len > 0; len--) {
+            const substr = ipa.substring(i, i + len);
+            if (symbolToId[substr] !== undefined) {
+                tokens.push(symbolToId[substr]);
+                i += len;
+                matched = true;
+                break;
+            }
+        }
+
+        if (!matched) {
+            // Fallback: try single character
+            const ch = ipa[i];
+            if (symbolToId[ch] !== undefined) {
+                tokens.push(symbolToId[ch]);
+            } else {
+                // Use UNK for unknown symbols
+                tokens.push(symbolToId['UNK'] || 305);
+            }
+            i++;
+        }
+    }
+
+    return tokens;
+}
+
+/**
+ * Check if character is a Unicode combining mark
+ */
+function isCombiningMark(char) {
+    const code = char.charCodeAt(0);
+    // Main combining diacritical marks range
+    return (code >= 0x0300 && code <= 0x036F) ||
+        // Additional combining marks
+        (code >= 0x1AB0 && code <= 0x1AFF) ||
+        (code >= 0x1DC0 && code <= 0x1DFF) ||
+        (code >= 0x20D0 && code <= 0x20FF) ||
+        (code >= 0xFE20 && code <= 0xFE2F);
+}
+
+/**
+ * Convert Vietnamese text to IPA phonemes for TTS
+ * @param {string} text - Vietnamese text
+ * @param {object} symbolToId - Symbol to ID mapping
+ * @param {number} viLangId - Vietnamese language ID
+ * @returns {object} - {phonemes, tones, languages}
+ */
+function textToPhonemes(text, symbolToId, viLangId) {
+    const phonemes = [];
+    const tones = [];
+    const languages = [];
+
+    // viphoneme tone mapping: 1=ngang, 2=huyền, 3=ngã, 4=hỏi, 5=sắc, 6=nặng
+    // Python internal: 0=ngang, 1=sắc, 2=huyền, 3=ngã, 4=hỏi, 5=nặng
+    const VIPHONEME_TONE_MAP = { 1: 0, 2: 2, 3: 3, 4: 4, 5: 1, 6: 5 };
+
+    const words = text.split(/\s+/);
+
+    for (const word of words) {
+        if (!word) continue;
+
+        // Separate punctuation
+        let cleanWord = word;
+        const trailingPunct = [];
+
+        // Remove trailing punctuation
+        while (cleanWord && /[,.!?;:'"()\[\]{}]/.test(cleanWord[cleanWord.length - 1])) {
+            trailingPunct.unshift(cleanWord[cleanWord.length - 1]);
+            cleanWord = cleanWord.substring(0, cleanWord.length - 1);
+        }
+
+        // Process word
+        if (cleanWord) {
+            const { ons, nuc, cod, ton, isOOV } = trans(cleanWord);
+
+            if (isOOV) {
+                // OOV word - use UNK or pass through
+                const id = symbolToId['UNK'] || 305;
+                phonemes.push(id);
+                tones.push(0); // tone 0 for OOV
+                languages.push(viLangId);
+            } else {
+                // Combine IPA parts and tokenize char-by-char like Python
+                const ipaStr = [ons, nuc, cod].filter(x => x).join('');
+
+                // Map viphoneme tone (1-6) to internal tone (0-5)
+                const internalTone = VIPHONEME_TONE_MAP[ton] || 0;
+
+                // Tokenize character-by-character, matching Python phonemizer behavior
+                const syllablePhones = [];
+                let i = 0;
+
+                while (i < ipaStr.length) {
+                    const char = ipaStr[i];
+
+                    // Skip combining marks (they modify previous char)
+                    if (isCombiningMark(char)) {
+                        i++;
+                        continue;
+                    }
+
+                    // Modifier letters - append to previous phoneme if exists
+                    if (char === 'ʷ' || char === 'ʰ' || char === 'ː') {
+                        if (syllablePhones.length > 0) {
+                            syllablePhones[syllablePhones.length - 1] += char;
+                        }
+                        i++;
+                        continue;
+                    }
+
+                    // Tie bars - skip
+                    if (char === '\u0361' || char === '\u035c') {
+                        i++;
+                        continue;
+                    }
+
+                    // Regular phoneme character
+                    syllablePhones.push(char);
+                    i++;
+                }
+
+                // Map to IDs
+                for (const ph of syllablePhones) {
+                    let id = symbolToId[ph];
+                    if (id === undefined) {
+                        // Use UNK for unknown symbols
+                        id = symbolToId['UNK'] || 305;
+                    }
+                    phonemes.push(id);
+                    tones.push(internalTone);
+                    languages.push(viLangId);
+                }
+            }
+        }
+
+        // Add trailing punctuation
+        for (const p of trailingPunct) {
+            const id = symbolToId[p] !== undefined ? symbolToId[p] : symbolToId['UNK'] || 305;
+            phonemes.push(id);
+            tones.push(0);
+            languages.push(viLangId);
+        }
+    }
+
+    // Add boundary tokens at start and end (like Python phonemizer)
+    const boundaryId = symbolToId['_'] || 0;
+    phonemes.unshift(boundaryId);
+    phonemes.push(boundaryId);
+    tones.unshift(0);
+    tones.push(0);
+    languages.unshift(viLangId);
+    languages.push(viLangId);
+
+    // Add Vietnamese tone offset (like Python's cleaned_text_to_sequence)
+    // VI tone_start = 16 (from language_tone_start_map)
+    const VI_TONE_OFFSET = 16;
+    const tonesWithOffset = tones.map(t => t + VI_TONE_OFFSET);
+
+    return { phonemes, tones: tonesWithOffset, languages };
+}
+
+/**
+ * Add blanks between phonemes (required for TTS model)
+ */
+function addBlanks(input, viLangId) {
+    const { phonemes, tones, languages } = input;
+    const withBlanks = [];
+    const tonesWithBlanks = [];
+    const langsWithBlanks = [];
+
+    for (let i = 0; i < phonemes.length; i++) {
+        withBlanks.push(0);
+        tonesWithBlanks.push(0);
+        langsWithBlanks.push(viLangId);
+
+        withBlanks.push(phonemes[i]);
+        tonesWithBlanks.push(tones[i]);
+        langsWithBlanks.push(languages[i]);
+    }
+
+    withBlanks.push(0);
+    tonesWithBlanks.push(0);
+    langsWithBlanks.push(viLangId);
+
+    return {
+        phonemes: withBlanks,
+        tones: tonesWithBlanks,
+        languages: langsWithBlanks
+    };
+}
+
+/**
+ * Test function
+ */
+function testG2P() {
+    const tests = [
+        'xin', 'chào', 'Việt', 'Nam', 'tiếng', 'nói',
+        'được', 'viết', 'người', 'trường', 'nghiệp'
+    ];
+
+    console.log('=== Vietnamese G2P Test ===');
+    for (const word of tests) {
+        const result = wordToIPA(word);
+        console.log(`${word} -> ${result}`);
+    }
+}
+
+// Export for browser
+if (typeof window !== 'undefined') {
+    window.VietnameseG2P = {
+        textToPhonemes,
+        addBlanks,
+        wordToIPA,
+        trans,
+        testG2P
+    };
+}
+
+// Export for Node.js
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { textToPhonemes, addBlanks, wordToIPA, trans, testG2P };
+}
+
+const base='https://huggingface.co/letrggghieu/v-tts-onnx/resolve/main/',cdn='https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.0/dist/';
+let loaded,config,net=[],last=0,work=Promise.resolve();
+async function asset(file){
+let url=base+file,cache,resp;
+try{cache=await caches.open('mq-vtts-1');resp=await cache.match(url)}catch{}
+if(!resp){
+resp=await fetch(url,{credentials:'omit'});if(!resp.ok)throw Error(file);
+if(cache)try{cache.put(url,resp.clone()).catch(()=>{})}catch{}
+}
+return resp
+}
+async function loadVoice(){
+importScripts(cdn+'ort.min.js');
+ort.env.wasm.wasmPaths=cdn;ort.env.wasm.numThreads=1;ort.env.wasm.proxy=false;
+config=await (await asset('tts_config.json')).json();
+for(let name of ['text_encoder','duration_predictor','flow','decoder']){
+postMessage({progress:net.length+1});
+let bytes=new Uint8Array(await (await asset(name+'.onnx')).arrayBuffer());
+net.push(await ort.InferenceSession.create(bytes,{executionProviders:['wasm'],enableCpuMemArena:false,enableMemPattern:false,graphOptimizationLevel:'basic'}))
+}
+}
+async function renderLine(line,speaker){
+const lang=config.language_id_map.VI,ids=addBlanks(textToPhonemes(line,config.symbol_to_id,lang),lang);
+let n=ids.phonemes.length;
+const ints=(a,d=[1,n])=>new ort.Tensor('int64',BigInt64Array.from(a,BigInt),d);
+const matrix=(c,len=n,values=new Float32Array(c*len))=>new ort.Tensor('float32',values,[1,c,len]);
+const enc=await net[0].run({phone_ids:ints(ids.phonemes),phone_lengths:ints([n],[1]),tone_ids:ints(ids.tones),language_ids:ints(ids.languages),speaker_id:ints([speaker],[1]),bert:matrix(1024),ja_bert:matrix(768)});
+let {g,x_mask,m_p,logs_p}=enc;
+const pred=await net[1].run({x:enc.x_encoded,x_mask,g});
+const durations=Array.from(pred.logw.data,(l,i)=>Math.ceil(Math.exp(l)*x_mask.data[i]*1.05));
+let frames=durations.reduce((s,d)=>s+d,0),channels=m_p.dims[1];
+if(!(frames>0&&frames<1800))throw Error('duration');
+let latent=matrix(channels,frames),mask=matrix(1,frames);mask.data.fill(1);
+for(let c=0;c<channels;c++){
+let k=c*frames;
+for(let i=0;i<n;i++){
+let j=c*n+i,amp=.50*Math.exp(logs_p.data[j]);
+for(let f=0;f<durations[i];f++)latent.data[k++]=m_p.data[j]+amp*(Math.random()*2-1)
+}}
+let {z}=await net[2].run({z_p:latent,y_mask:mask,g}),{audio}=await net[3].run({z,g});
+let samples=audio.data.slice();if(!samples.length||!samples.some(x=>Math.abs(x)>.001))throw Error('silent');return samples
+}
+self.onmessage=({data:d})=>{
+last=d.token;if(!d.lines)return;
+work=work.then(async()=>{
+if(last!==d.token)return;
+await (loaded||=loadVoice());
+for(let i=0;i<d.lines.length&&last===d.token;i++){
+let samples=await renderLine(d.lines[i],d.speaker);
+if(last===d.token)postMessage({samples,rate:config.sample_rate,token:d.token,final:i===d.lines.length-1},[samples.buffer])
+}
+}).catch(e=>postMessage({failure:true,token:d.token}))
+}
+}
+const voiceKey='mq-vtts-speaker';
+let speaker=0,audioCtx,reader,speechId=0,scheduled=0,tracks=new Set(),voiceTimer,reading=false;
+try{speaker=localStorage.getItem(voiceKey)==='1'?1:0}catch{}
 function refreshVoices(){
-let menu=$('voiceMenu');if(!menu)return;
-let list=vietnamese(),v=selectedVoice(list);
-menu.replaceChildren(new Option('Tự chọn · Ưu tiên giọng nữ',''));
-for(let item of list)menu.add(new Option(item.name,viId(item)));
-menu.value=list.some(i=>viId(i)===preferred)?preferred:'';
-$('voiceLabel').textContent=v?'Tiếng Việt · '+v.name:'Chưa có giọng phù hợp · Chọn giọng';
+if(!$('voiceMenu'))return;
+$('voiceMenu').value=String(speaker);
+$('voiceLabel').textContent='Cô Mây · Nữ miền '+(speaker?'Nam':'Bắc')+' · Đổi giọng';
 }
-function chooseVoice(value){
-preferred=value;try{localStorage.setItem(voiceKey,value)}catch{}
-refreshVoices();previewVoice()
-}
+function chooseVoice(v){speaker=Number(v)===1?1:0;try{localStorage.setItem(voiceKey,String(speaker))}catch{}refreshVoices();previewVoice()}
 function previewVoice(){halt();speak('Chào em, cô là Cú Mây. Mình cùng đọc đề chậm rãi nhé. Một phần hai, cộng một phần tư, bằng bao nhiêu?')}
-function viMath(t){
-return t.replace(/(\d)\s*[−-]\s*(?=\d)/g,'$1 trừ ').replace(/[−-](?=\d)/g,' âm ').replace(/(\d+)\s*\/\s*(\d+)/g,'$1 phần $2').replace(/(\d)\s*x(?!\p{L})/giu,'$1 nhân ích').replace(/(?<!\p{L})x(?!\p{L})/giu,' ích ').replaceAll('+',' cộng ').replaceAll('²',' bình phương ').replaceAll('°',' độ ').replaceAll('×',' nhân ').replaceAll('÷',' chia ').replaceAll('=',' bằng ').replace(/\s+/g,' ').replace(/\s+([.,?])/g,'$1').replaceAll('?.','?').trim()
+function sayNumber(s){
+const units='không một hai ba bốn năm sáu bảy tám chín'.split(' '),n=Number(s);
+if(s.length>3)return [...s].map(x=>units[x]).join(' ');
+if(n<10)return units[n];
+let h=Math.floor(n/100),d=Math.floor(n/10)%10,u=n%10;
+return [h?units[h]+' trăm':'',d>1?units[d]+' mươi':d===1?'mười':u?'lẻ':'',u===1&&d>1?'mốt':u===5&&d?'lăm':u?units[u]:''].filter(Boolean).join(' ')
 }
-function cancelVoice(){speechId++;clearTimeout(retryVoice);if(activeUtterance){activeUtterance.onend=activeUtterance.onerror=null;activeUtterance=null}synth?.cancel()}
+function voiceLines(t){
+let words=viMath(t).normalize('NFC').toLowerCase().replace(/(\d)\s*[:]\s*(\d)/g,'$1 chia $2').replace(/\d+/g,sayNumber).replace(/[^\p{L}\s,.!?]/gu,' ').trim().split(/\s+/);
+let lines=[],line='';
+for(let w of words){
+if(!w)continue;
+if(line.length+w.length>73){lines.push(line);line=''}
+line+=(line?' ':'')+w;
+if(/[.!?]$/.test(w)||(/,$/.test(w)&&line.length>39)){lines.push(line);line=''}
+}
+if(line)lines.push(line);
+return lines.filter(x=>/\p{L}/u.test(x))
+}
+function unlock(){
+let AC=window.AudioContext||window.webkitAudioContext;if(!AC)return false;
+try{
+if(!audioCtx||audioCtx.state==='closed')audioCtx=new AC();
+if(audioCtx.state!=='running')audioCtx.resume().catch(()=>{});
+let pulse=audioCtx.createBufferSource();pulse.buffer=audioCtx.createBuffer(1,1,audioCtx.sampleRate);pulse.connect(audioCtx.destination);pulse.start(0);return true
+}catch{return false}
+}
+function voiceInfo(t){if($('narrator'))$('narrator').textContent=t}
+function cancelVoice(){
+speechId++;reading=false;clearTimeout(voiceTimer);reader?.postMessage({token:speechId});
+for(let s of tracks){s.onended=null;try{s.stop();s.disconnect()}catch{}}
+tracks.clear();scheduled=0;voiceInfo('')
+}
+function readerFail(msg){
+reader?.terminate();reader=null;halt();voice=false;voiceInfo(msg);if($('voiceSettings'))$('voiceSettings').open=true
+}
+function watchVoice(){clearTimeout(voiceTimer);voiceTimer=setTimeout(()=>readerFail('Tải giọng quá lâu. Kiểm tra Wi-Fi rồi bấm Nghe đề lại.'),240000)}
+function voiceData({data:d}){
+if(!reading)return;
+if(d.progress){watchVoice();voiceInfo('Đang tải giọng nữ · phần '+d.progress+'/4…');return}
+if(d.token!==speechId)return;
+if(d.failure)return readerFail('Không tải hoặc tạo được giọng. Hãy thử lại với Wi-Fi và tắt AI trò chuyện nếu máy thiếu bộ nhớ.');
+if(audioCtx.state!=='running'){halt();voiceInfo('Chạm Nghe đề lần nữa để mở âm thanh trên máy.');return}
+try{
+let b=audioCtx.createBuffer(1,d.samples.length,d.rate);b.getChannelData(0).set(d.samples);
+let s=audioCtx.createBufferSource();s.buffer=b;s.playbackRate.value=.965;s.connect(audioCtx.destination);tracks.add(s);
+let at=Math.max(audioCtx.currentTime+.025,scheduled);scheduled=at+b.duration/.965+.19;
+s.onended=()=>{tracks.delete(s);s.disconnect();if(d.final&&d.token===speechId){reading=false;voiceInfo('');nextMic()}};
+s.start(at);voiceInfo('Cô Mây đang đọc…');if(d.final)clearTimeout(voiceTimer);else watchVoice()
+}catch{readerFail('Không phát được tiếng. Bấm Nghe thử để thử lại.')}
+}
 function speak(t){
-cancelVoice();clearTimeout(listenTimer);let id=speechId;
-function fail(message){if(id!==speechId)return;hands=false;voice=false;paint();statusText(message);if($('voiceSettings'))$('voiceSettings').open=true}
-function begin(n){
-if(id!==speechId)return;
-let list=vietnamese(),v=selectedVoice(list);
-if(!v){
-if(synth&&n<16){statusText('Đang tìm giọng tiếng Việt…');retryVoice=setTimeout(()=>begin(n+1),180);return}
-fail('Chưa tìm được giọng nữ tiếng Việt. Hãy thêm giọng tiếng Việt trên máy hoặc chọn giọng Việt khác rồi bấm Nghe thử.');return}
-refreshVoices();statusText('');
-let u=activeUtterance=new SpeechSynthesisUtterance(viMath(t));u.voice=v;u.lang='vi-VN';u.rate=.88;u.pitch=.91;u.volume=1;
-u.onend=()=>{if(id!==speechId)return;activeUtterance=null;nextMic()};
-u.onerror=()=>fail('Không đọc được bằng giọng này. Hãy chọn giọng tiếng Việt khác rồi nghe thử.');
-try{synth.speak(u)}catch{u.onerror()}
+cancelVoice();clearTimeout(listenTimer);
+if(!unlock())return readerFail('Trình duyệt chưa mở được âm thanh. Hãy thử bằng Safari.');
+let lines=voiceLines(t);if(!lines.length)return;
+try{
+if(!reader){
+const url=URL.createObjectURL(new Blob(['('+voiceWorker.toString()+')()'],{type:'text/javascript'}));
+reader=new Worker(url);URL.revokeObjectURL(url);reader.onmessage=voiceData;
+reader.onerror=()=>readerFail('Chưa khởi động được giọng Việt. Mở trang trực tiếp bằng Safari và kiểm tra mạng.')
 }
-begin(0)
+reading=true;voiceInfo('Đang chuẩn bị giọng Cô Mây…');watchVoice();reader.postMessage({lines,speaker,token:speechId})
+}catch{readerFail('Máy không mở được bộ đọc. Hãy thử Safari bản mới.')}
+}
+function viMath(t){
+return t.replace(/(\d)\s*[−-]\s*(?=\d)/g,'$1 trừ ').replace(/[−-](?=\d)/g,' âm ').replace(/(\d+)\s*\/\s*(\d+)/g,'$1 phần $2').replace(/(\d)\s*x(?!\p{L})/giu,'$1 nhân ích').replace(/(^|[^\p{L}])x(?!\p{L})/giu,'$1 ích ').replaceAll('+',' cộng ').replaceAll('²',' bình phương ').replaceAll('°',' độ ').replaceAll('×',' nhân ').replaceAll('÷',' chia ').replaceAll('=',' bằng ').replace(/\s+/g,' ').replace(/\s+([.,?])/g,'$1').replaceAll('?.','?').trim()
 }
 function readQ(){halt();voice=true;let q=current();speak(q.title+'. '+S.run.order.map((o,j)=>'Phương án '+['a','bê','xê','đê'][j]+', '+q.options[o]).join('. ')+'.')}
-synth?.addEventListener?.('voiceschanged',refreshVoices);
 function clean(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d').replace(/[^a-z0-9 ]/g,' ').trim().replace(/\s+/g,' ')}
 const train=['goi y|giup em|em khong biet lam|bat dau the nao|huong dan|em quen roi','buoc tiep theo|giai chi tiet|chua hieu|noi ro hon|chi cach tinh|lam the nao|cach lam','tai sao|vi sao|quy tac|cong thuc|giai thich|ly do','vi du|minh hoa|bai tuong tu|cho mot mau|bai mau','doc de|nghe lai|nhac lai de|doc lai','dung lai|tat tieng|im lang'];
 function classify(t){let best=.32,out=-1;let tokens=new Set(clean(t).split(' '));train.forEach((group,i)=>group.split('|').forEach(sample=>{let words=sample.split(' '),score=words.filter(w=>tokens.has(w)).length/Math.sqrt(words.length*tokens.size);if(score>best){best=score;out=i}}));return out}
@@ -181,9 +814,9 @@ historyAI.push({role:'user',content:t.slice(0,350)});busy=true;paint();$('msg').
 worker.postMessage({id,messages:[{role:'system',content:context},...historyAI.slice(-7)]});
 clearTimeout(watch);watch=setTimeout(()=>{if(id===seq&&busy){closeAI('Máy phản hồi quá lâu · Gợi ý có sẵn');$('msg').textContent='Em thử nút Từng bước nhé.'}},120000)
 }
-function loopTalk(){if(hands){voice=false;return halt()}if(!ready||busy)return;hands=true;voice=true;paint();mic()}
+function loopTalk(){unlock();if(hands){voice=false;return halt()}if(!ready||busy)return;hands=true;voice=true;paint();mic()}
 function nextMic(){clearTimeout(listenTimer);if(hands&&!busy)listenTimer=setTimeout(()=>{if(hands&&!busy&&!rec)mic()},500)}
-function mic(){
+function mic(){unlock();
 if(busy)return;stop();let R=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(!R){halt();statusText('Không có nhận dạng giọng nói. Hãy dùng bàn phím.');return}
 try{voice=true;let m=rec=new R(),heard=false;m.lang='vi-VN';m.maxAlternatives=1;
