@@ -9,9 +9,9 @@ export default {async fetch(req,env){
   try{
    const db=env.SCHOOL.get(env.SCHOOL.idFromName('mathquest-62'))
    const probe=await db.fetch(new Request(url.origin+'/api',{method:'POST',body:'{"op":"me"}'}))
-   if(probe.ok&&(await probe.json()).result===null)return Response.json({game:'MathQuest',version:'6.2',online:true},{headers})
+   if(probe.ok&&(await probe.json()).result===null)return Response.json({game:'MathQuest',version:'6.3',online:true},{headers})
   }catch{}
-  return Response.json({game:'MathQuest',version:'6.2',online:false},{headers,status:503})
+  return Response.json({game:'MathQuest',version:'6.3',online:false},{headers,status:503})
  }
  if(['GET','HEAD'].includes(req.method)&&['/','/mathquest/','/mathquest/index.html'].includes(url.pathname))return new Response(html,{headers:{...headers,'Content-Type':'text/html; charset=utf-8'}})
  if(url.pathname!=='/api'||req.method!=='POST'||req.headers.get('Origin')!==url.origin||req.headers.get('Content-Type')!=='application/json'||!req.body||Number(req.headers.get('content-length'))>2048)return new Response(null,{status:403})
