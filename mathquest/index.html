@@ -1,4 +1,4 @@
-<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f7ff"><title>MathQuest 6.4 • 12 thế giới Toán học</title>
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffaee"><title>MathQuest 7.0 • 12 thế giới Toán học</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f7ff;color:#192951;font:16px/1.5 ui-rounded,'Nunito','Segoe UI',system-ui,sans-serif}main{width:min(1040px,93%);margin:auto;padding-bottom:28px}header,.row,.between,nav,form,.aihead{display:flex;align-items:center;gap:10px}.between,header,.aihead{justify-content:space-between}header{height:84px}.logo{font-weight:950;font-size:26px;letter-spacing:-1.4px;display:flex;align-items:center;gap:8px}.logo b{color:#5c4adb}.logo svg{width:42px}#stars{padding:7px 16px;background:#fff2bd;border:2px solid #ffda6a;color:#874800;border-radius:50px;font-weight:900}button,input,summary{font:inherit;cursor:pointer;touch-action:manipulation}button,summary{color:inherit;font-weight:750}button{background:#eef1ff;border:0;min-height:45px;border-radius:15px;padding:10px 16px;transition:transform .16s,background .16s}button:hover:enabled{transform:translateY(-2px);filter:brightness(.98)}button:active:enabled{transform:translateY(2px)}button:disabled{opacity:.55;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid #1685d5;outline-offset:3px}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,4.5vw,52px);font-weight:900;line-height:1.12;letter-spacing:-1.7px}h2{font-size:23px;letter-spacing:-.6px}p{color:#4a5c80}small,#storage{font-size:13px;color:#536483}#storage{display:block;text-align:center;margin-top:24px}.hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(118deg,#d6f9ff 12%,#88e4ff 56%,#6e9bff);border-radius:32px;padding:40px;box-shadow:0 7px 0 #cddff7}.copy{position:relative;width:53%}.copy p{margin:13px 0 22px;max-width:395px;font-weight:550;color:#26486a}.eyebrow{display:inline-block;font-size:12px;letter-spacing:1.2px;font-weight:900;color:#315390;background:#ffffffb8;padding:5px 11px;border-radius:30px;margin-bottom:14px}.sky{position:absolute;width:52%;height:100%;right:0;bottom:0;z-index:-1}.go{color:white;background:#5842d7;box-shadow:0 5px 0 #352193;font-size:17px;padding:14px 25px;border-radius:17px;font-weight:850}.go span{margin-left:14px}.hero .go{background:#ffcc46;box-shadow:0 5px 0 #e99332;color:#382751}.float{animation:fly 4s ease-in-out infinite}.pop{animation:pop .35s ease-out}@keyframes fly{50%{transform:translateY(-8px)}}@keyframes pop{from{transform:translateY(8px);opacity:.4}}
@@ -74,7 +74,65 @@ body #pins6 .done64{background:#008160}body #pins6 #pin6_6{background:#9f3d59;co
 body .arena6 canvas,body #canvas62{background:linear-gradient(#85dff4,#fff0c3 64%,#85dccc);border-radius:16px;height:clamp(200px,29vh,320px)}
 body .arena6{background:#164c56}body #status6{color:#174f51}
 @media(max-width:630px){body .scene6{height:clamp(400px,56svh,555px);margin:9px -6px}body #pins6 button{min-width:23px;min-height:23px;font-size:11px}body .arena6 canvas{height:clamp(155px,24svh,218px)}body .expedition{padding:9px}body #tip6{font-size:11px}body #zoom64{font-size:12px}}
-</style><main><header><div class="logo"><span id="brand63" aria-hidden="true"></span><span>Math<b>Quest</b></span><small style="letter-spacing:0">6.4</small></div><div id="stars" aria-live="polite"></div></header><section id="app"></section><small id="storage"></small></main><script>
+</style><style>
+body:has(.harbor70){background:#fffaee;color:#193e41}
+body:has(.harbor70) main{width:min(94%,960px);padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+body:has(.harbor70) header{height:70px;border-bottom:1px solid #21594a14}
+.harbor70{--night:#202040;--mint:#076658;--muted:#537171;--sand:#ffe9c7;padding:4px 1px}
+.harbor70 :is(h1,h2,h3){font-family:ui-rounded,Nunito,"Avenir Next",system-ui,sans-serif;line-height:1.17;letter-spacing:-.7px;margin:0;color:var(--night);font-weight:900}
+.harbor70 h1{font-size:clamp(24px,4.4vw,35px)}.harbor70 h2{font-size:clamp(21px,3.5vw,26px)}
+.harbor70 small,.harbor70 b{display:block}.harbor70 small{font-size:14px;font-weight:620;color:var(--muted);margin-top:3px}
+.top70,.bar70,.line70,.adjust70,.aids70{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top70{margin:18px 0 16px}.top70 small,.meta70{font-size:12px;letter-spacing:1.4px;color:var(--mint);font-weight:900;margin:0 0 5px}
+.harbor70 .top70 button,.bar70 button,.aids70 button,.harbor70 .old70{background:#dff2e9;color:#06584c;display:inline-flex;align-items:center;gap:6px;border-radius:22px;font-size:15px;font-weight:850}
+.harbor70 .top70 button{white-space:nowrap}.top70 button svg{width:18px}
+.harbor70 .old70{display:flex;justify-content:center;width:100%;margin:14px 0}
+.sky70,.picture70{isolation:isolate;position:relative;overflow:hidden;border-radius:30px;color:white;background:#302453;box-shadow:0 6px 0 #30245319}
+.vista70,.shade70{position:absolute;inset:0;z-index:-1}
+.vista70 svg,.picture70 svg{width:100%;height:100%;display:block}
+.shade70{background:linear-gradient(90deg,#241b46 0%,#2a214ce8 26%,#28204544 55%,transparent 79%)}
+.guide70{position:absolute;width:19%;right:9%;bottom:9%;filter:drop-shadow(0 8px 0 #201d493d)}
+.guide70 svg{display:block;width:100%;overflow:visible}
+.words70{padding:38px 36px;max-width:65%}
+.words70 span{border:1px solid #ffcd7466;display:inline-block;font-weight:850;font-size:14px;color:#ffe394;border-radius:22px;padding:6px 12px;background:#31224991}
+.harbor70 .words70 h2{font-size:clamp(30px,4.8vw,44px);letter-spacing:-1.5px;color:#fff5dd;margin-top:23px;text-wrap:balance}
+.words70 p{margin:8px 0 26px;color:#fff4e2;font-weight:650}
+.harbor70 .gold70,.harbor70 .primary70{background:linear-gradient(#ffe79a,#ffc852);color:#492440;box-shadow:0 5px 0 #dc8635;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:30px;padding:13px 26px;font-size:18px;min-height:54px;font-weight:900}
+.harbor70 .primary70{width:100%;color:#fff;background:#07685b;box-shadow:0 4px 0 #06493f;margin:14px 0}
+.harbor70 .note70,.harbor70 .stop70,.routes70 button{display:flex;width:100%;align-items:center;gap:16px;text-align:left;border-radius:23px;color:var(--night);background:#fff1c7;padding:14px 19px;margin:19px 0 24px}
+.harbor70 .note70>svg:first-child{width:72px;flex:none}
+.harbor70 .note70>svg:last-child,.harbor70 .stop70>svg:last-child,.routes70 button>svg:last-child{width:20px;margin-left:auto;flex:none}
+.note70 b,.routes70 b,.stop70 b{font-size:18px;font-weight:900}
+.routes70{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.routes70 button{background:#d6eeff;margin:0;padding:0 12px 0 0;gap:12px;overflow:hidden}.routes70 button:nth-child(2){background:#ffe3db}.routes70 button:nth-child(3){background:#daf3e2}
+.routes70 button>svg:first-child{width:31%;min-height:98px;flex:none;background:#ffffff45}
+.routes70 button b{font-size:16px}.routes70 button small{font-size:13px}
+.harbor70 .stop70{margin:10px 0;background:white;border:1px solid #e3e5d6}
+.harbor70 .stop70:nth-of-type(3n+1){background:#ecf6ff}.harbor70 .stop70:nth-of-type(3n+2){background:#fff0dd}
+.harbor70 .stop70>svg:first-child{width:46px;flex:none}
+.line70{padding:12px 0;border-bottom:1px solid #14543c21}
+.study70{margin:auto;max-width:680px}.bar70{margin:12px 0}.bar70>div{display:flex;gap:6px;flex:1}.bar70 i{background:#e7dfca;height:10px;flex:1;border-radius:8px}.bar70 .focus70{background:#ffb343}.bar70 .filled70{background:#17ac87}
+.task70,.end70{padding:clamp(16px,4vw,32px);background:#fff;border-radius:26px;border:1px solid #eae5d5;box-shadow:0 4px 0 #dbe5d8}
+.challenge70{font-size:clamp(18px,2.9vw,22px);margin:18px 0;color:#252647;font-weight:740;line-height:1.55}
+.harbor70 form.math70{display:block;margin:0}.type70{display:flex;gap:6px}.type70 input{min-width:0;flex:1;border:2px solid #9ecfc5;font-weight:800;border-radius:16px;padding:13px;font-size:18px;color:#193e41}
+.type70 button,.adjust70 button{min-width:48px;font-size:22px;color:#174846;background:#dcf4eb}
+#model70{background:linear-gradient(165deg,#ddf5ff,#fff3cd);border-radius:22px;padding:7px 12px 12px}
+#model70 svg{display:block;width:100%;max-height:175px}.adjust70{max-width:335px;margin:auto}.adjust70 strong{font-weight:900}
+#alert70:not(:empty),.harbor70 #msg:not(:empty){background:#fff1cf;color:#734522;padding:14px;border-radius:16px;margin:12px 0;font-weight:700}
+.aids70 button{padding:8px 10px;font-size:14px}.aids70 button:last-child{background:transparent;color:#545477}
+.result70{padding:18px;border-radius:20px;background:#dcf6e7}.later70{background:#fff2cf}.end70{text-align:center}.picture70{height:180px;margin:0 0 22px}
+body:has(.study70) main{padding-bottom:38px}
+@media(max-width:820px){.routes70{grid-template-columns:1fr}.routes70 button>svg:first-child{width:92px;min-height:88px}.routes70 button b{font-size:18px}.routes70 button small{font-size:14px}.routes70 button{padding-right:18px;gap:17px}}
+@media(max-width:600px){
+body:has(.harbor70) main{width:calc(100% - 28px)}.harbor70 .top70 button{font-size:14px;padding:9px 12px}
+.sky70{border-radius:24px}.vista70{height:68%;width:135%;left:-35%}.shade70{background:linear-gradient(0deg,#261e47 0%,#261e47 35%,#261e4700 68%)}
+.words70{padding:153px 18px 20px;max-width:none}.words70 span{position:absolute;top:14px;left:13px;font-size:12px}
+.harbor70 .words70 h2{font-size:clamp(24px,6.6vw,31px);margin:10px 0 5px;max-width:73%;min-height:34px;display:flex;align-items:flex-end}
+.words70 p{font-size:14px;margin:5px 0 17px}.guide70{right:2%;bottom:37%;width:30%}.harbor70 .gold70{width:100%;font-size:17px;min-height:49px;padding:10px 14px}
+.harbor70 .note70{gap:10px;padding:12px 11px;margin:16px 0 20px}.note70 b{font-size:16px}.harbor70 small{font-size:13px}.top70 small{font-size:11px}.harbor70 .note70>svg:first-child{width:58px}
+.harbor70 .stop70{gap:11px;padding:12px}.task70{padding:16px}.challenge70{margin:12px 0}.bar70 button{font-size:14px}.aids70 button{font-size:13px;padding:7px}.aids70{gap:3px}.harbor70 #tutor{padding:13px}.harbor70 #tutor input{min-width:0}
+}
+@media(prefers-reduced-motion:no-preference){.boat70{animation:drift70 7s ease-in-out infinite alternate}.spark70{animation:star70 3s ease-in-out infinite alternate}@keyframes drift70{to{transform:translate(32px,-4px)}}@keyframes star70{to{opacity:.22}}}
+</style><main><header><div class="logo"><span id="brand63" aria-hidden="true"></span><span>Math<b>Quest</b></span><small style="letter-spacing:0">7.0</small></div><div id="stars" aria-live="polite"></div></header><section id="app"></section><small id="storage"></small></main><script>
 const owl='<g transform="rotate(-7 120 112)"><path fill="#e34853" d="M164 137Q221 142 238 104L228 136 238 152Q196 173 159 151"/><ellipse cx="121" cy="146" rx="72" ry="64" fill="#994425"/><ellipse cx="121" cy="143" rx="68" ry="58" fill="#e47d35"/><path fill="#fff0c7" d="M68 166Q125 76 174 166Q164 200 120 201Q80 201 68 166"/><path fill="#c35b29" d="M72 129Q40 121 6 74Q3 121 29 142L15 142Q33 176 70 163M170 127Q204 134 230 94Q235 130 211 152L220 151Q199 177 171 161"/><path fill="#ffad39" d="M31 35L74 49Q119 28 165 48L207 30 195 83Q218 145 117 147Q22 144 43 79Z"/><path fill="#fff4d7" d="M45 85Q58 40 119 78Q181 35 194 86Q198 132 119 144Q43 132 45 85"/><g fill="#302242"><circle cx="85" cy="99" r="24"/><circle cx="155" cy="99" r="24"/></g><g fill="white"><circle cx="92" cy="90" r="9"/><circle cx="162" cy="90" r="9"/><circle cx="77" cy="108" r="4"/><circle cx="147" cy="108" r="4"/></g><path fill="#f17829" d="M107 115Q120 103 133 115L120 129Z"/><path d="M54 119h13M173 119h13" stroke="#ff9f89" stroke-width="8" stroke-linecap="round"/><path fill="#654034" d="M40 67Q54 6 119 9Q194 9 200 67L166 56 120 62 66 55Z"/><g stroke="#fbb549" stroke-width="8" fill="#334975"><rect x="57" y="21" width="54" height="37" rx="16"/><rect x="129" y="21" width="54" height="37" rx="16"/></g><path stroke="#8ae2ff" stroke-width="8" d="M71 42l13-12m60 12 13-12"/><path stroke="#ff5559" stroke-width="19" stroke-linecap="round" fill="none" d="M64 139Q120 166 177 137"/><circle cx="121" cy="150" r="15" fill="#ffcb39"/><path d="M121 138l5 12-5 12-5-12" fill="#fff"/><g fill="#ffb32f"><ellipse cx="87" cy="200" rx="18" ry="10"/><ellipse cx="152" cy="200" rx="18" ry="10"/></g></g>';
 const cloud='<path fill="white" d="M0 34Q0 15 22 18Q34 -13 56 13Q78 8 84 25Q104 21 106 34Z"/>';
 const realms=[
@@ -94,7 +152,7 @@ const realms=[
 let lands,theme,ink,colors;
 function setTheme(){
 theme=realms[grade-1];lands=theme[6].split('|');colors=theme[5].split(' ').map(x=>'#'+x);ink=colors[3];
-document.title='MathQuest 6.4 · '+theme[0];if(document.body){document.body.className='age'+(grade<=3?1:grade<=5?2:grade<=9?3:4)+' g'+grade;['paper','start','end','accent','deep','gem'].forEach((k,j)=>document.body.style.setProperty('--'+k,colors[j]))}
+document.title='MathQuest 7.0 · '+theme[0];if(document.body){document.body.className='age'+(grade<=3?1:grade<=5?2:grade<=9?3:4)+' g'+grade;['paper','start','end','accent','deep','gem'].forEach((k,j)=>document.body.style.setProperty('--'+k,colors[j]))}
 }
 const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
 const group=(x,y,s,d)=>'<g transform="translate('+x+' '+y+') scale('+s+')">'+d+'</g>';
@@ -327,7 +385,7 @@ function chooseClass(g){
 if(g===grade||!topics[g-1])return;
 save();grade=g;workA=3;workB=grade===7?4:2;names=topics[g-1];S=restore();home()
 }
-function chooseLevel(d){
+function chooseLevel(d){if(grade===7&&document.getElementById("opts63")&&levels[d]){level=d;let a=S.harbor70?.active;if(a&&!a.done&&!a.draft&&!a.tries&&!a.help&&!a.value)a.d=d;save();home();return}
 if(!levels[d]||level===d)return;
 let r=S.run;level=d;let lesson=$('lessonTopic');
 if(r){r.d=d;if(r.pick==null){if(r.help)r.usedHint=true;delete r.order;delete r.msg;delete r.hinted;delete r.help;delete r.legacy;delete r.sure;delete r.mark}}
@@ -364,7 +422,7 @@ function save(){$('stars').textContent='★ '+S.stars;try{localStorage.setItem(s
 function stop(){cancelVoice();if(rec){rec.onresult=null;rec.abort();rec=null}}
 function show(x){$("brand63").innerHTML=art63(4);stop62?.();if(close6)close6();travelling=false;setTheme();leave();save();app.innerHTML=picker()+x;window.scrollTo(0,0);paint();voice=false}
 function start(list,test=false){S.run={list,test,d:level,k:0,score:0};play()}
-function current(){let r=S.run,i=r.list[r.k];return r.legacy?legacy(i,r.n):problem(i,r.n,r.answeredLevel??level)}
+function current(){if(active70())return task70();let r=S.run,i=r.list[r.k];return r.legacy?legacy(i,r.n):problem(i,r.n,r.answeredLevel??level)}
 function dateLabel(r){return r.due==null?'Chưa khám phá':r.due<=day()?'Đến lúc ôn':'Ôn '+new Date(r.due*86400000).toLocaleDateString('vi-VN',{timeZone:'UTC',day:'2-digit',month:'2-digit'})}
 function geometry6(type){
 let data=[],tri=(a,b,c)=>{let u=b.map((x,i)=>x-a[i]),v=c.map((x,i)=>x-a[i]),n=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]],len=Math.hypot(...n);
@@ -575,7 +633,7 @@ async function lobby62(){
  panel62('Đang kết nối…')
  try{
  me62=await rpc62('me');if(!$('err62'))return
- if(!me62)return panel62('<div class="banner62"><small>MATHQUEST 6.4</small><h2>Đấu trường 1 đấu 1</h2>Giải toán để nạp năng lượng. Né đòn và tung chiêu!</div><p>Đăng ký cùng phụ huynh. Tránh dùng tên thật. Game tự tạo biệt danh cho bảng xếp hạng.</p><form onsubmit="event.preventDefault();auth62(event.submitter?.value||&quot;login&quot;)"><input id="login62" placeholder="Tên đăng nhập" pattern="[a-zA-Z0-9_]{4,24}" required autocomplete="username"><input id="pw62" type="password" required minlength="10" maxlength="100" placeholder="Mật khẩu từ 10 ký tự"><button class="go" value="login">Đăng nhập</button><button value="register">Đăng ký</button></form>')
+ if(!me62)return panel62('<div class="banner62"><small>MATHQUEST 7.0</small><h2>Đấu trường 1 đấu 1</h2>Giải toán để nạp năng lượng. Né đòn và tung chiêu!</div><p>Đăng ký cùng phụ huynh. Tránh dùng tên thật. Game tự tạo biệt danh cho bảng xếp hạng.</p><form onsubmit="event.preventDefault();auth62(event.submitter?.value||&quot;login&quot;)"><input id="login62" placeholder="Tên đăng nhập" pattern="[a-zA-Z0-9_]{4,24}" required autocomplete="username"><input id="pw62" type="password" required minlength="10" maxlength="100" placeholder="Mật khẩu từ 10 ký tự"><button class="go" value="login">Đăng nhập</button><button value="register">Đăng ký</button></form>')
  panel62('<div class="banner62"><small>ĐẤU TRƯỜNG 1 ĐẤU 1</small><h2>'+me62.alias+'</h2><button onclick="profile62()">Tài khoản</button></div>'+(me62.inGame?'<button class="go" onclick="room62(0)">Trở lại phòng</button><button onclick="exit62()">Rời phòng</button>':'<button class="go" onclick="room62(1)">⚔ Tạo phòng riêng</button><form onsubmit="event.preventDefault();room62(2)"><input id="invite62" placeholder="Mã phòng của bạn" required maxlength="8"><button>Tham gia</button></form><small>Chỉ gửi mã cho bạn quen. Hai bạn cùng chơi theo lớp và mức độ của chủ phòng.</small>')+'<h2>🏆 Xếp hạng lớp '+grade+'</h2><small>Đúng +1 · Thắng +3 · Hòa có câu đúng +1. Chỉ tính trận hoàn tất.</small><div id="board62"></div>')
  let rows=await rpc62('rank',{grade});if($('board62'))$('board62').innerHTML=rows.map((p,i)=>'<div class="rank62"><b>'+(i+1)+'. '+p.alias+'</b><span>'+p.wins+'/'+p.games+' thắng · '+p.points+' điểm</span></div>').join('')||'<p>Chưa có điểm. Mời bạn mở màn!</p>'
  }catch(e){err62(e)}
@@ -817,7 +875,12 @@ function ground6(R,t,fight){
  let [x,z]=spots6[i],won=quest6().won.includes(i),f=won?'#14ad86':palette[i],y=.66+.075*Math.sin(t*2+i)
  pad(x,.015,z,1.02,.08,.95,shadow);pad(x,.104,z,.92,.078,.86,cream)
  pad(x,.167,z,.79,.052,.76,f);pad(x,.21,z,.67,.037,.64,'#fff0ba')
- if(Math.hypot(quest6().x-x,quest6().z-z)<1.15)continue
+ if(grade===7&&S.harbor70?.lit.includes(i)){
+ let side=x>0?-1:1
+ lamp(x+side*.78,z-.63,.87)
+ for(let j=0;j<3;j++){let a=t*1.5+j*2.094;ball(x+.76*Math.sin(a),.62+.19*Math.cos(2*a),z+.76*Math.cos(a),.041,.081,.041,'#ffe681')}
+}
+if(Math.hypot(quest6().x-x,quest6().z-z)<1.15)continue
  if(i===0){d(1,x,y,z,.46,.29,.31,wood);pad(x,y+.23,z,.5,.16,.37,red);d(1,x,y,z+.32,.13,.14,.04,gold)}
  if(i===1){for(let j of [-1,1]){d(1,x+j*.22,y,z,.24,.055,.36,f,0,j*.26);d(1,x+j*.22,y+.08,z,.21,.05,.33,cream,0,j*.26)}d(4,x,y+.32,z,.12,.18,.12,gold,t)}
  if(i===2){ball(x,y,z,.31,.32,.31,f);post(x,y+.34,z,.17,.13,.17,blue);post(x,y+.49,z,.22,.055,.22,gold);ball(x-.12,y+.13,z+.24,.079,.076,.07,'#fffaff')}
@@ -846,7 +909,7 @@ begin6(near6)
 }
 function begin6(i){
 let a=quest6();if(S.run||i===6&&a.won.length<3)return;
-if(i===6&&a.hp<=0){a.hp=3;a.miss=0}
+if(grade===7&&i<6)return start70(i);if(i===6&&a.hp<=0){a.hp=3;a.miss=0}
 let list=i===6?Array.from({length:3},(_,j)=>a.won[(a.victories+j)%a.won.length]):[i];
 S.run={list,d:level,k:i===6?3-a.hp:0,score:0,earned:0,mission:i,test:false};play()
 }
@@ -1012,8 +1075,223 @@ function encourage63(el){
  box.textContent=['Cứ từ từ, mình đợi bạn.','Sai cũng được, thử lại nhé!','Mỗi lần một câu thôi!'][Math.floor(Math.random()*3)]
  clearTimeout(el.timer);el.timer=setTimeout(()=>box.textContent=box.dataset.orig,3000)
 }
+const islands70=['Bến thủy triều','Cầu đèn lồng','Xưởng làm đèn','Đêm hội hoa đăng','Thuyền chở hàng','Cánh buồm bí mật']
+const verbs70=['Đo mực nước','Sửa cầu','Làm đèn','Thắp sáng phố','Chở hàng','Dựng buồm']
+const order70=[1,3,4,0,2,5]
+function port70(){return S.harbor70||(S.harbor70={lit:[],rounds:[0,0,0,0,0,0],history:[],last:-1})}
+function view70(section,body){
+ show('<div class="harbor70">'+body+(section<0?'':'<div class="dock63">'+['Trang chủ','Hành trình','Lịch ôn','Tài khoản'].map((s,i)=>'<button '+(section===i?'aria-current="page"':'')+' onclick="'+['home()','harbor70(1)','harbor70(2)','account63()'][i]+'">'+icon63(i)+s+'</button>').join('')+'</div>')+'<dialog id="opts63" aria-label="Lớp và độ khó"><div class="between"><h2>Lớp và độ khó</h2><button onclick="this.closest(&quot;dialog&quot;).close()" aria-label="Đóng">✕</button></div></dialog></div>')
+ $('opts63').append(app.querySelector('.picker'))
+}
+function lantern70(x,y,s,col,on=true){
+ return '<g transform="translate('+x+' '+y+') scale('+s+')" opacity="'+(on?1:.38)+'"><path d="M0 -29V37" stroke="#ffc45c" stroke-width="3"/><rect x="-9" y="-23" width="18" height="46" rx="4" fill="#753955"/><ellipse rx="19" ry="21" fill="'+col+'"/><ellipse rx="12" ry="21" fill="#ffbc4a"/><ellipse rx="5" ry="20" fill="#ffdf79"/><path d="M-4 39L0 25L4 39" fill="#ff8459"/></g>'
+}
+function town70(){
+ let lights=port70().lit.length
+ let facades=repeat(10,j=>{
+ let h=[100,81,114,93,78][j%5],x=j*80-12
+ return '<g transform="translate('+x+' '+(236-h)+')"><rect width="81" height="'+h+'" fill="'+['#d87651','#ffb457','#ee8656','#d65e54'][j%4]+'"/><path d="M-12 4L10 -20H65L92 5L86 10H-4Z" fill="#432e58"/><path d="M-6 3H86" stroke="#805171" stroke-width="4"/><path d="M11 '+h+'V51H37V'+h+'" fill="#512f4e"/>'+repeat(3,k=>'<rect x="'+(11+22*k)+'" y="19" width="14" height="19" rx="3" fill="'+(k===1||lights>j%6?'#ffe299':'#813f52')+'"/>')+lantern70(62,61,.52,'#ff474e')+'</g>'
+ })
+ return '<svg aria-hidden="true" viewBox="0 0 760 360" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sky70" x2="0" y2="1"><stop stop-color="#272053"/><stop offset=".46" stop-color="#a05889"/><stop offset=".7" stop-color="#ffac72"/><stop offset="1" stop-color="#ffc399"/></linearGradient><linearGradient id="river70" x2="0" y2="1"><stop stop-color="#29848e"/><stop offset="1" stop-color="#132e51"/></linearGradient></defs><rect width="760" height="360" fill="url(#sky70)"/><circle cx="521" cy="91" r="68" fill="#ffca85" opacity=".14"/><circle cx="521" cy="91" r="47" fill="#ffe6a4"/>'+repeat(45,j=>'<circle class="spark70" cx="'+(j*137%756)+'" cy="'+(j*79%120)+'" r="'+(1+j%3*.55)+'" fill="#fff2ac" style="animation-delay:-'+(j%9)*.43+'s"/>')+'<path d="M0 138Q88 70 207 123T389 115T550 140Q658 71 760 117V236H0" fill="#473563"/>'+facades+'<path d="M0 226H760V360H0Z" fill="url(#river70)"/>'+repeat(60,j=>'<rect x="'+(j*93%760)+'" y="'+(232+j*17%128)+'" width="'+(9+j%5*9)+'" height="3" rx="2" fill="'+['#ffe2ad','#f98766','#7ae3db'][j%3]+'" opacity=".49"/>')+'<g fill="#40294a"><path d="M209 263Q387 141 572 260L572 281Q390 173 209 284Z"/><path d="M208 254Q380 134 570 252" stroke="#ffbe76" stroke-width="6" fill="none"/>'+repeat(8,j=>'<rect x="'+(214+j*50)+'" y="'+(241-60*Math.sin(j*Math.PI/7))+'" width="9" height="40" rx="4"/>')+'</g><path d="M170 17Q410 184 712 -2" fill="none" stroke="#301f44" stroke-width="4"/>'+repeat(6,j=>{let t=(j+1)/7;return lantern70(170+480*t+62*t*t,17+334*t-353*t*t+14,.64,['#fa554a','#ffc150'][j%2],port70().lit.includes(order70[j]))})+'<g class="boat70"><path d="M383 309H529L499 326H410Z" fill="#251e46"/><path d="M392 314H519" stroke="#ffc276" stroke-width="4"/><path d="M445 308Q470 263 506 308" fill="#ff9967"/><path d="M424 308V269L442 260" stroke="#332440" stroke-width="4" fill="none"/>'+lantern70(441,272,.43,'#ff594d')+'</g>'+lantern70(697,15,1.57,'#ff564b')+lantern70(623,38,.93,'#fa4647')+'</svg>'
+}
+function due70(){
+ return order70.filter(i=>S.skills[i].due!=null&&S.skills[i].due<=day()).sort((a,b)=>S.skills[a].due-S.skills[b].due||S.skills[b].misses-S.skills[a].misses)
+}
+function harbor70(tab=0){
+ let h=port70(),r=h.active,due=due70(),today=h.last===day(),i=r?r.list[r.k]:due[0]??order70.find(i=>!h.lit.includes(i))??order70.slice().sort((a,b)=>h.rounds[a]-h.rounds[b])[0]
+ let head='<div class="top70"><div><small>HỘI AN  ·  '+levels[level].toUpperCase()+'</small><h1>'+['Phố đèn của bạn','Hành trình của bạn','Hẹn ngày ôn lại'][tab]+'</h1></div><button class="opt70" onclick="document.getElementById(&quot;opts63&quot;).showModal()">'+icon63(5)+' Lớp 7</button></div>'
+ let next=r?'resume70()':due.length?'review70()':'start70('+i+')'
+ let message=r?'Tiếp tục học':due.length?'Ôn '+Math.min(3,due.length)+' câu':verbs70[i]+' · 3 câu'
+ let cards='<div class="routes70">'+[['Bản đồ 3D',quest6().won.length+'/6 trạm','enter6()',0],['Đấu cùng bạn','Phòng riêng · 1v1','lobby62()',2],['Thành tích',S.stars+' sao','home(2)',3]].map(([a,b,c,n])=>'<button onclick="'+c+'">'+art63(n)+'<span><b>'+a+'</b><small>'+b+'</small></span>'+icon63(4)+'</button>').join('')+'</div>'
+ let legacy=S.run?'<button class="old70" onclick="play()">Tiếp tục lượt cũ · '+names[S.run.list[S.run.k]]+' →</button>':S.pausedQuest?'<button class="old70" onclick="enter6()">Tiếp tục nhiệm vụ 3D →</button>':''
+ let main='<div class="sky70"><div class="vista70">'+town70()+'</div><div class="shade70"></div><div class="guide70">'+art63(4)+'</div><div class="words70"><span>✦  '+h.lit.length+'/6 đèn đã sáng</span><h2>'+(r?.review||!r&&due.length?'Ghé lại phố cũ':islands70[i])+'</h2><p>'+names[i]+' · '+(r?'Câu '+(r.k+1)+'/'+r.list.length+' · '+levels[r.d]:due.length&&!r?'Đến lượt ôn':'Khoảng 3–5 phút')+'</p><button class="gold70" onclick="'+next+'">'+message+' '+icon63(4)+'</button></div></div>'
+ let summary='<button class="note70" onclick="harbor70(2)">'+art63(1)+'<span><b>'+(due.length?due.length+' chủ đề đến hạn':today?'Hôm nay bạn đã hoàn thành một lượt!':'Lịch ôn cùng Mây')+'</b><small>'+(today?'Nghỉ một chút nhé. Tiến độ đã được giữ.':due.length?'Ôn ít một, mỗi lượt tối đa 3 câu.':'Mỗi lần tự giải giúp Mây chọn lịch ôn.')+'</small></span>'+icon63(4)+'</button>'
+ if(!tab)return view70(0,head+main+legacy+summary+'<div class="top70"><h2>Góc khám phá</h2><button onclick="harbor70(1)">6 chặng →</button></div>'+cards)
+ let rows=(tab===1?order70:[...due,...order70.filter(k=>!due.includes(k))]).map(n=>{
+ let skill=S.skills[n],lit=h.lit.includes(n),saved=h.paused?.['m'+n]||h.active?.id==='m'+n
+ return '<button class="stop70" onclick="start70('+n+')"><svg viewBox="-26 -28 52 70" aria-hidden="true">'+lantern70(0,0,1,lit?'#ff5c48':'#9d78cc',lit)+'</svg><span><b>'+(tab===1?islands70[n]:names[n])+'</b><small>'+(tab===1?names[n]+' · '+(saved?'Học tiếp':lit?'Đã thắp đèn':'3 câu'):dateLabel(skill)+' · '+(skill.solo||0)+' lần tự giải')+'</small></span>'+icon63(4)+'</button>'
+ }).join('')
+ let last=h.history.slice(-3).reverse().map(x=>'<div class="line70"><span>'+names[x.i]+'</span><b>'+['Tự giải','Có gợi ý','Đã sửa','Cần ôn'][x.code]+'</b></div>').join('')
+ view70(tab,head+legacy+(h.paused?.mix?'<button class="old70" onclick="review70()">Tiếp tục lượt ôn đang dở</button>':'')+(r?'<button class="primary70" onclick="resume70()">Tiếp tục · '+names[i]+' →</button>':tab===2&&due.length?'<button class="primary70" onclick="review70()">Ôn '+Math.min(3,due.length)+' câu →</button>':'')+(tab===2?'<p>Ôn theo nhịp 1, 3, 7, 14 và 30 ngày. Nếu cần giúp, mình sẽ gặp lại bài vào ngày mai.</p>':'<p>Mỗi chặng có 3 câu. Chọn một chiếc đèn để khám phá.</p>')+rows+(tab===2&&last?'<h2>Ba câu gần nhất</h2>'+last:'')+'<button class="old70" onclick="home(0)">Mở thư viện bài học →</button>')
+}
+function gcd70(x,y){return y?gcd70(y,x%y):Math.abs(x)}
+function frac70(x,y){let g=gcd70(x,y);return y===g?String(x/g):x/g+'/'+y/g}
+function question70(i,k,n,d){
+ let a=2+(n*3+k+d)%5,b=2+(n+k*2)%4,c=1+(n+2*k+d)%6
+ let title,answer,hint,rule,step,extra,count=0,max=12,unit='',kind='dot',wrong='',labels=[]
+ if(i===1){
+ let pairs=[[2,3],[3,4],[2,5],[4,6],[3,5],[2,7],[5,6],[3,8],[4,5],[6,9],[4,7],[5,8]]
+ let [x,y]=pairs[(n+([0,0,3,1,4,6][k])+d*2)%pairs.length]
+ if(k===0&&x*y/gcd70(x,y)>12){x=2;y=4+(n%3)*2}if(n===0&&k<=2){x=k===2?4:2;y=k===2?6:3}
+ let u=k===0?1:n>0&&d===2&&x>=3?2:1
+ let v=k===0?0:1,m=x*y/gcd70(x,y),p=u*m/x,q=v*m/y
+ if(k===3&&n===1){x=3;y=4;u=1;v=1;m=12;p=4;q=3}if(k===5&&n===3){x=5;y=4;u=2;v=1;m=20;p=8;q=5}
+ unit='ô';kind='bridge';max=m;count=k===0?p:0;labels=[p,q,m]
+ title=k===0?'Cầu chia thành '+m+' ô bằng nhau. Cần lát mấy ô để đi được '+u+'/'+x+' cây cầu?':k===1?'Đoạn đầu dài '+u+'/'+x+' cây cầu, đoạn tiếp theo dài '+v+'/'+y+'. Đã ghép được bao nhiêu phần cây cầu?':k===5?'Sáng đọc '+u+'/'+x+' cuốn sách, chiều đọc thêm '+v+'/'+y+'. Đã đọc bao nhiêu phần cuốn sách?':'Tính '+u+'/'+x+' + '+v+'/'+y+'.'
+ answer=k===0?p:frac70(p+q,m)
+ hint=k===0?'Một phần bằng nhau có bao nhiêu ô? Hãy chia '+m+' cho '+x+'.':'Nếu chia thành '+m+' phần bằng nhau, mỗi đoạn chiếm mấy phần?'
+ rule=k===0?'Chia số ô cho mẫu số, rồi nhân với tử số.':'Quy đồng để các phần có cùng kích thước. Cộng tử và giữ mẫu chung.'
+ step=k===0?m+' ÷ '+x+' × '+u+' = '+p+' ô.':u+'/'+x+' = '+p+'/'+m+' và '+v+'/'+y+' = '+q+'/'+m+'. Cộng lại được '+(p+q)+'/'+m+' = '+answer+'.'
+ extra='Ví dụ khác. 1/2 + 1/4 = 2/4 + 1/4 = 3/4.';wrong=k===0?'':frac70(u+v,x+y)
+ }else if(i===3){
+ let base=k===0?2:2+(n+d+k)%3,exp=k===0?2+(n+d)%3:2+(n+k+d)%3,more=k===0||k===1?0:1+d
+ count=k===0?exp:0;max=6;unit='lượt';kind='lights'
+ title=k===0?'Từ 1 đèn, mỗi lượt số đèn tăng gấp đôi. Cần mấy lượt để có '+2**exp+' đèn?':k===1?'Mỗi thuyền có '+base+' dãy đèn. Mỗi dãy có '+base+' đèn.'+(exp>2?' Có '+base**(exp-2)+' thuyền.':' Có 1 thuyền.')+' Tổng cộng có bao nhiêu đèn?':'Tính '+base+'^'+exp+' × '+base+'^'+more+'.'
+ answer=k===0?exp:base**(exp+more)
+ hint=k===0?'Bắt đầu từ 1 rồi nhân đôi sau mỗi lượt.':'Thử viết thành một dãy phép nhân trước.'
+ rule=more?'Nhân hai lũy thừa cùng cơ số thì cộng số mũ.':'Số mũ cho biết số lần cơ số xuất hiện trong tích.'
+ step=Array(exp+more).fill(base).join(' × ')+' = '+base**(exp+more)+'. '+(k===0?'Có '+exp+' lượt.':'Có '+(exp+more)+' thừa số.')
+ extra='Ví dụ khác. 3² × 3 = 3 × 3 × 3 = 27.'
+ }else if(i===4){
+ let per=2+(n*3+k+d)%7,boats=k===0?1:a+2
+ kind='boats';unit='kiện';max=10;count=k===0?per:0
+ title=b+' thuyền chở đều '+(b*per)+' kiện hàng. '+(boats===1?'Một thuyền':boats+' thuyền như thế')+' chở được bao nhiêu kiện?'
+ answer=per*boats;hint='Tìm số kiện trên một thuyền trước.';rule='Chia đều để tìm lượng trên một đơn vị, sau đó nhân với số đơn vị cần tìm.'
+ step=b*per+' ÷ '+b+' = '+per+' kiện mỗi thuyền. '+per+' × '+boats+' = '+answer+' kiện.';extra='Ví dụ khác. 2 thuyền chở 8 kiện thì 3 thuyền chở 12 kiện.'
+ }else if(i===0){
+ let left=-a-(k?d*2:0),up=b+c,down=k?c+d:0
+ kind='tide';max=14;unit='m';count=k===0?up:0
+ title=k===0?'Mực nước ở '+left+' m. Cần dâng thêm mấy mét để đạt '+(left+up)+' m?':'Mực nước ban đầu là '+left+' m, dâng '+up+' m rồi rút '+down+' m. Mực nước cuối cùng là bao nhiêu mét?'
+ answer=k===0?up:left+up-down;hint='Dâng là đi sang phải trên trục số, rút là sang trái.';rule='Lượng thay đổi bằng giá trị cuối trừ giá trị đầu.'
+ step=k===0?(left+up)+' − ('+left+') = '+up+' m.':left+' + '+up+' − '+down+' = '+answer+' m.';extra='Ví dụ khác. Từ −3 m dâng 5 m thì đạt 2 m.'
+ labels=[left]
+ }else if(i===2){
+ let x=k===0?2:a+d,boxes=k===0?b:c+2,loose=k===0?2:b+d
+ max=14;unit='đèn';count=k===0?boxes*x+loose:0;kind='lamp'
+ title=k===0?boxes+' hộp, mỗi hộp '+x+' đèn và '+loose+' đèn rời. Có tất cả mấy đèn?':'Xưởng làm '+boxes+'x + '+loose+' đèn. Với x = '+x+', xưởng làm bao nhiêu đèn?'
+ answer=boxes*x+loose;hint='Thay x bằng số đèn trong một hộp.';rule='Thực hiện nhân trước, cộng sau.';step=boxes+' × '+x+' + '+loose+' = '+answer+' đèn.';extra='Ví dụ khác. Khi x = 3, ta có 2x + 1 = 7.'
+ }else{
+ let x=k===0?30:25+3*a+2*n%24,y=k===0?30+(n+d)%4*10:34+4*b+c
+ kind='sail';unit='°';max=16;count=k===0?(180-x-y)/10:0
+ title='Buồm tam giác có hai góc '+x+'° và '+y+'°. Góc còn lại bằng bao nhiêu độ?'
+ answer=180-x-y;hint='Hai góc đã biết cộng lại bằng bao nhiêu?';rule='Tổng ba góc trong một tam giác bằng 180°.';step='180° − ('+x+'° + '+y+'°) = '+answer+'°.';extra='Ví dụ khác. Hai góc 50° và 60° thì góc còn lại bằng 70°.'
+ labels=[x,y]
+ }
+ return {title,answer:String(answer),step,hint,rule,extra,count,max,kind,unit,wrong,labels}
+}
+function equal70(raw,ans){
+ let v=String(raw).trim().replace(/−/g,'-').replace(/\s*\/\s*/g,'/').replace(',','.')
+ let read=x=>{
+ if(!/^-?\d{1,7}(?:\/\d{1,7}|\.\d{1,6})?$/.test(x))return null
+ if(x.includes('.'))return [Number(x.replace('.','')),10**x.split('.')[1].length]
+ let [p,q='1']=x.split('/');return +q?[+p,+q]:null
+ }
+ let x=read(v),y=read(String(ans));return x&&y?BigInt(x[0])*BigInt(y[1])===BigInt(y[0])*BigInt(x[1]):null
+}
+function task70(){
+ let h=port70(),r=h.active,i=r.list[r.k];return question70(i,r.stages[r.k],r.seeds[r.k],r.d)
+}
+function start70(i,review=false){
+ let h=port70(),id=review?'mix':'m'+i
+ if(h.active?.id===id)return resume70()
+ h.paused=h.paused||{}
+ if(h.active)h.paused[h.active.id]=h.active
+ if(h.paused[id]){h.active=h.paused[id];delete h.paused[id];return resume70()}
+ let list=review?due70().slice(0,3):[i,i,i]
+ if(!list.length)return harbor70(2)
+ h.active={id,list,review,k:0,d:level,codes:[],value:0,stages:list.map((j,k)=>review?Math.min(5,2+Math.max(1,h.rounds[j]||0)):k),seeds:list.map(j=>h.rounds[j]||0)}
+ resume70()
+}
+function review70(){start70(0,true)}
+function scene70(q,v){
+ let items='',label=v+' '+q.unit,n=v
+ if(q.kind==='bridge'){
+ items='<path d="M0 91Q80 79 160 91T320 92V126H0" fill="#50bcc7"/>'+repeat(q.max,j=>'<rect style="cursor:pointer" onclick="change70('+(j+1-v)+')" x="'+(12+296*j/q.max)+'" width="'+(296/q.max-2)+'" y="47" height="33" rx="3" fill="'+(j<v?'#e88f45':'#fffaf1')+'" stroke="#945538"/>')+'<path d="M15 36V96M305 36V96" stroke="#874246" stroke-width="6"/>'+lantern70(16,24,.44,'#f44e53')+lantern70(305,24,.44,'#f44e53')
+ }else if(q.kind==='sail'){
+ let a=v*Math.PI/18;label=v*10+'°'
+ items='<path d="M140 94H232L'+(140+78*Math.cos(a))+' '+(94-78*Math.sin(a))+'Z" fill="#ffba62" stroke="#9a5223" stroke-width="3"/><path d="M94 98H255L233 114H119Z" fill="#475279"/>'
+ }else if(q.kind==='tide'){
+ items=repeat(15,j=>'<circle cx="'+(20+j*20)+'" cy="62" r="4" fill="#568d92"/><text x="'+(20+j*20)+'" y="88" font-size="11" text-anchor="middle">'+(q.labels[0]+j)+'</text>')+'<path d="M20 62H'+(20+20*v)+'" stroke="#117766" stroke-width="5"/>'+lantern70(20+20*v,37,.59,'#ff5477')
+ }else{
+ if(q.kind==='lights'){n=2**v;label=v+' lượt · '+n+' đèn'}
+ let cols=Math.min(n,n>16?16:8),rows=Math.ceil(n/(cols||1))
+ items=repeat(n,j=>{let x=160+(j%cols-(cols-1)/2)*(n>16?18:34),y=57+(Math.floor(j/cols)-(rows-1)/2)*(n>16?27:48)
+ return q.kind==='boats'?'<rect x="'+(x-13)+'" y="'+(y-14)+'" width="26" height="26" fill="#e8aa5d" stroke="#904936" rx="4"/><path d="M'+x+' '+(y-13)+'v25" stroke="#fff3ce" stroke-width="4"/>':lantern70(x,y,n>16?.38:.66,j%2?'#ff6365':'#ff7e36')})
+ }
+ return '<svg viewBox="0 0 320 125" aria-hidden="true">'+items+'</svg><div class="adjust70"><button type="button" aria-label="Giảm" onclick="change70(-1)" '+(!v?'disabled':'')+'>−</button><strong aria-live="polite">'+label+'</strong><button type="button" aria-label="Tăng" onclick="change70(1)" '+(v===q.max?'disabled':'')+'>+</button></div>'
+}
+function active70(){return grade===7&&$('question70')?S.harbor70?.active:null}
+function change70(delta){
+ let r=active70();if(!r||r.done)return
+ let q=task70();r.value=Math.max(0,Math.min(q.max,r.value+delta))
+ $('model70').innerHTML=scene70(q,r.value);$('alert70').textContent='';save()
+}
+function remember70(){
+ let r=active70();if(!r||r.done||!$('entry70'))return
+ r.draft=$('entry70').value.slice(0,20);save()
+}
+function insert70(v){
+ let el=$('entry70');if(!el)return
+ let x=el.value;el.value=v==='-'?(x.startsWith('-')?x.slice(1):'-'+x):x.includes('/')?x:x+'/'
+ el.focus();remember70()
+}
+function resume70(){
+ let h=port70(),r=h.active;if(!r)return home()
+ let q=task70(),i=r.list[r.k],last=r.k===r.list.length-1
+ let input=q.count?'<div id="model70">'+scene70(q,r.value)+'</div>'+(q.kind==='bridge'?'<small>Chạm vào ô cuối cần lát hoặc dùng nút − và +.</small>':''):'<div class="type70"><input aria-label="Đáp án" autocomplete="off" id="entry70" inputmode="decimal" placeholder="'+(q.kind==='bridge'?'Nhập phân số, ví dụ 3/8':'Nhập một số')+'" maxlength="20" oninput="remember70()">'+(q.kind==='bridge'?'<button type="button" onclick="insert70(&quot;/&quot;)" aria-label="Gạch phân số">/</button>':q.kind==='tide'?'<button type="button" onclick="insert70(&quot;-&quot;)" aria-label="Đổi dấu">−</button>':'')+'</div>'
+ let bar='<div class="bar70"><button onclick="home()">Ⅱ Nghỉ</button><div>'+r.list.map((_,j)=>'<i class="'+(j<r.k||j===r.k&&r.done?'filled70':j===r.k?'focus70':'')+'"></i>').join('')+'</div><b>'+(r.k+1)+' / '+r.list.length+'</b></div>'
+ let stage=r.review?'Nhớ lại':['Khám phá','Vận dụng','Tự giải'][r.k]
+ let content='<article class="task70" id="question70"><div class="meta70">'+stage+' · '+levels[r.d]+'</div><h2>'+islands70[i]+'</h2><div class="challenge70">'+formula(q.title).replace(/(\d+)\^(\d+)/g,'$1<sup>$2</sup>')+'</div>'
+ if(!r.done)content+='<form class="math70" onsubmit="event.preventDefault();submit70()">'+input+'<div id="alert70" role="status">'+(r.error||'')+'</div><button class="primary70" type="submit">Kiểm tra '+icon63(4)+'</button></form><div class="aids70"><button onclick="hint70()">✦ Gợi ý từng bước</button><button onclick="submit70(true)">Xem lời giải</button></div>'
+ else content+='<section role="status" class="result70 '+(r.code===3?'later70':'')+'"><b>'+['Tự giải chính xác! +1 sao','Làm được rồi! +1 sao','Bạn đã tự sửa được! +1 sao','Cùng Mây xem cách làm'][r.code]+'</b><p>'+formula(q.step)+'</p><strong>Đáp án · '+formula(q.answer)+'</strong></section><button class="primary70" onclick="next70()">'+(last?'Xem kết quả':'Câu tiếp theo')+' →</button>'
+ view70(-1,'<div class="study70">'+bar+content+'</article>'+(!r.done?tutor().replace('Hỏi Cô Mây','Hỏi Cú Mây'):'')+'</div>')
+ if(!r.done){if($('entry70'))$('entry70').value=r.draft||'';if(r.msg)$('msg').textContent=r.msg}
+}
+function hint70(){
+ let r=active70();if(!r||r.done)return
+ let q=task70();r.help=true;r.hints=Math.min(3,(r.hints||0)+1);r.msg=[q.hint,q.rule,q.step][r.hints-1]
+ $('msg').textContent=r.msg;$('alert70').textContent='';if(q.kind==='bridge'&&!q.count){
+ let [p,v,m]=q.labels
+ $('alert70').innerHTML='<div style="display:flex;gap:2px;margin:5px 0 9px">'+repeat(m,j=>'<i style="height:22px;flex:1;border-radius:3px;background:'+(j<p?'#087768':j<p+v?'#ed8845':'#fff')+'"></i>')+'</div>'+p+' ô xanh và '+v+' ô cam trên '+m+' ô bằng nhau.'
+}save()
+}
+function submit70(skip=false){
+ let r=active70();if(!r||r.done)return
+ let q=task70(),raw=q.count?String(q.kind==='sail'?r.value*10:r.value):$('entry70').value
+ let ok=equal70(raw,q.answer)
+ if(!skip&&ok===null){$('alert70').textContent='Nhập một số hoặc phân số có mẫu khác 0, ví dụ 2/3.';return}
+ if(!skip&&!ok){
+ r.tries=(r.tries||0)+1
+ r.error=q.wrong&&equal70(raw,q.wrong)?'Hai phần chưa cùng kích thước. Mình cần quy đồng trước khi cộng.':r.tries===1?'Thử lại nhé. '+q.hint:q.rule+' Em có thể xem từng bước ở dưới.'
+ $('alert70').textContent=r.error;save();return
+ }
+ r.done=true;r.code=skip?3:r.tries?2:r.help?1:0;r.codes.push(r.code)
+ let h=port70(),i=r.list[r.k],s=S.skills[i],now=day()
+ if(!s.count)s.first=r.code===0
+ s.count++;if(r.code===0)s.solo=(s.solo||0)+1
+ if(r.tries||skip)s.misses++
+ if(!skip)S.stars++
+ h.history.push({i,day:now,code:r.code,mode:r.stages[r.k],level:r.d,seed:r.seeds[r.k],tries:r.tries||0,help:!!r.help})
+ h.history=h.history.slice(-120)
+ if(r.review||r.k===2){
+ let independent=r.review?r.code===0:r.code===0&&r.codes.filter(x=>x===0).length>=2
+ let memory=h.memory||(h.memory={}),m=memory[i]||(memory[i]={streak:0,day:-1})
+ if(!independent)m.streak=0
+ else if(m.day!==now&&(s.due==null||s.due<=now))m.streak=Math.min(5,m.streak+1)
+ m.day=now
+ if(!independent||s.due==null||s.due<=now)s.due=now+[1,1,3,7,14,30][m.streak]
+ if(independent)s.level=Math.max(s.level,Math.max(0,m.streak-1))
+ h.rounds[i]++
+ if(!r.review&&r.codes[2]!==3){
+ if(!h.lit.includes(i))h.lit.push(i)
+ if(!quest6().won.includes(i))quest6().won.push(i)
+ }
+ }
+ save();resume70()
+}
+function next70(){
+ let h=port70(),r=h.active;if(!r||!r.done)return
+ if(r.k+1<r.list.length){
+ r.k++;for(let key of ['done','code','help','tries','error','msg','draft','hints','hinted'])delete r[key]
+ r.value=0;save();return resume70()
+ }
+ h.active=null;h.last=day();save()
+ let list=[...new Set(r.list)],i=list[0],solo=r.codes.filter(x=>x===0).length,gain=r.codes.filter(x=>x!==3).length
+ let lead=r.review?'Ôn xong rồi!':r.code!==3?islands70[i]+' đã sáng!':'Hẹn thử lại cùng Mây'
+ view70(-1,'<div class="study70"><div class="end70"><div class="picture70">'+town70()+'</div><h1>'+lead+'</h1><p>★ +'+gain+' sao · Tự giải '+solo+'/'+r.list.length+' câu</p>'+list.map(j=>'<div class="line70"><b>'+names[j]+'</b><span>'+dateLabel(S.skills[j])+'</span></div>').join('')+'<p>'+(r.code===3?'Thử lại câu cuối để tự kiểm tra nhé.':'Mây đã lưu lại hành trình. Mình nghỉ thôi!')+'</p><button class="primary70" onclick="home()">Về phố đèn</button><button class="old70" onclick="enter6()">Khám phá đảo 3D · '+quest6().won.length+'/6 trạm</button><button class="old70" onclick="harbor70(2)">Xem lịch ôn</button></div></div>')
+}
 function home(tab=-1){setTheme();if(S.parkedQuiz&&!S.run){S.run=S.parkedQuiz;delete S.parkedQuiz;level=S.run.d??level}
-let r=S.run,ready=S.skills.every(s=>s.count),due=names.map((_,i)=>i).filter(i=>S.skills[i].due!=null&&S.skills[i].due<=day()).sort((a,b)=>S.skills[b].misses-S.skills[a].misses),count=S.skills.filter(s=>s.count).length;
+if(grade===7&&tab===-1)return harbor70();let r=S.run,ready=S.skills.every(s=>s.count),due=names.map((_,i)=>i).filter(i=>S.skills[i].due!=null&&S.skills[i].due<=day()).sort((a,b)=>S.skills[b].misses-S.skills[a].misses),count=S.skills.filter(s=>s.count).length;
 let target=r?'play()':!ready?'start([0,1,2,3,4,5],true)':due.length?'start(['+due.slice(0,3)+'])':'explore()';
 let title=theme[0],desc=r?lands[r.list[r.k]]+' · Câu '+(r.k+1)+'/'+r.list.length+'. '+(grade<6?'Cô Mây đã giữ chỗ cho em.':'Tiếp tục khi bạn sẵn sàng.'):due.length?due.length+' chủ đề đến hạn. '+theme[1]:theme[1];
 let cta=r?'Tiếp tục':!ready?(grade<4?'Chơi 6 câu':grade<10?'Bắt đầu hành trình':'Đánh giá 6 câu'):due.length?'Ôn '+Math.min(3,due.length)+' câu':'Chọn chủ đề';
@@ -1726,9 +2004,9 @@ const train=['goi y|giup em|em khong biet lam|bat dau the nao|huong dan|em quen 
 function classify(t){let best=.32,out=-1;let tokens=new Set(clean(t).split(' '));train.forEach((group,i)=>group.split('|').forEach(sample=>{let words=sample.split(' '),score=words.filter(w=>tokens.has(w)).length/Math.sqrt(words.length*tokens.size);if(score>best){best=score;out=i}}));return out}
 function ask(i){
 if(i===4){voice=false;return stop()}
-let q=current(),r=S.run;if(i>=0){if(r.pick==null)r.help=true;if(i===0&&r.hinted)i=1;r.hinted=true}
+let q=current(),r=active70()||S.run;if(i>=0){if(r.pick==null)r.help=true;if(i===0&&r.hinted)i=1;r.hinted=true}
 r.msg=[q.hint,q.step,q.rule,q.extra][i]||'Tớ chưa hiểu. Em thử nói “gợi ý”, “bước tiếp theo”, “vì sao” hoặc “ví dụ” nhé.';$('msg').textContent=r.msg;save();if(voice)speak(r.msg)}
-function basicSend(raw){let t=clean(raw);let a=t.match(/^(?:(?:em )?(?:chon |dap an )(?:la )?)?(a|b|c|d|be|xe|de)$/);if(a&&S.run.pick==null)return pick('abcd'.indexOf(({be:'b',xe:'c',de:'d'})[a[1]]||a[1]));ask(classify(t))}
+function basicSend(raw){let t=clean(raw);let a=t.match(/^(?:(?:em )?(?:chon |dap an )(?:la )?)?(a|b|c|d|be|xe|de)$/);if(a&&!active70()&&S.run?.pick==null)return pick('abcd'.indexOf(({be:'b',xe:'c',de:'d'})[a[1]]||a[1]));ask(classify(t))}
 async function tutorWorker(){
 let pipe;
 self.onmessage=async({data:d})=>{
@@ -1787,14 +2065,14 @@ $('msg').textContent='AI có thể nhầm. Bấm Từng bước để đối chi
 }catch{closeAI('Thiết bị chưa hỗ trợ AI · Gợi ý có sẵn')}
 }
 function guided(){
-if(busy){seq++;busy=false;clearTimeout(watch);historyAI.pop()}halt();let r=S.run,q=current();if(r.pick==null)r.help=true;save();
+if(busy){seq++;busy=false;clearTimeout(watch);historyAI.pop()}halt();let r=active70()||S.run,q=current();if(r.pick==null)r.help=true;save();
 let steps=[q.hint,q.rule,q.step,'Kết quả là '+q.answer+'. Em thử nói lại cách làm bằng lời của mình nhé.'];
 let reply='Bước '+(stage+1)+'/4 · '+steps[stage];stage=(stage+1)%4;
 $('msg').textContent=reply;$('step').textContent=stage?'Bước tiếp →':'Từng bước';if(voice)speak(reply)
 }
 function converse(t){
 if(busy){statusText('Chờ Cú Mây trả lời nhé.');return}
-let q=current(),r=S.run;
+let q=current(),r=active70()||S.run;
 if(r.pick==null)r.help=true;save();
 let context='Bạn là Cú Mây, gia sư Toán lớp '+grade+', mức '+levels[r.answeredLevel??level]+'. Chỉ trả lời bằng tiếng Việt, thân thiện, gọn 2 câu. Mỗi lượt giải thích đúng một bước rồi hỏi một câu nhỏ. Nếu em chưa hiểu, đổi ví dụ đời thường. Không yêu cầu thông tin riêng. Nếu ngoài bài học hãy nhẹ nhàng quay lại Toán. Đề: '+q.title+'. Dữ kiện chuẩn: '+q.rule+' '+q.step+' Đáp số: '+q.answer+'. '+(r.pick==null?'Chưa nói đáp số ngay.':'Em vừa chọn '+(r.pick===-1?'chưa biết':q.options[r.order[r.pick]])+'. Giúp em hiểu lời giải.');
 historyAI.push({role:'user',content:t.slice(0,350)});busy=true;paint();$('msg').textContent='Cú Mây đang nghĩ…';let id=++seq;
